@@ -19,7 +19,9 @@
 #   studio-next.sh report   … 投稿せず、紹介ごとの文言といいね数の成績を表示する
 #
 # 文言の育て方（2026-10-12〜）:
-#   intros.json の各紹介には文言が A・B・C の3パターンある（variants）。
+#   intros.json の各紹介には文言が2〜3パターンある（variants）。
+#   2026-11-30〜は「こんなとき、困っていませんか？」から入る P・Q の2つ。
+#   文言ごとに別のサムネ（variants[].image。studio-next/make_thumbs.py で作る）を付けて投稿する。
 #   同じ紹介の番が回ってきたら、前回その紹介に付いた「いいね＋リステック」を見て、
 #     ・直近12投稿の中央値以上（かつ1以上）なら → 同じ文言のまま
 #     ・少なかったら → まだ試していない文言へ。全部試したら平均がいちばん良い文言へ
@@ -393,7 +395,10 @@ read -r -d '' js <<EOF || true
     .then(function (list) {
       for (var i = 0; i < list.length; i++) if (list[i].id === ID) item = list[i];
       if (!item) throw new Error("紹介 " + ID + " が見つかりませんでした");
-      return fetch(BASE + item.image)
+      // 文言ごとにサムネがあればそれを使う（困りごとの文言とサムネをそろえるため。2026-11-30〜）
+      var image = item.image;
+      (item.variants || []).forEach(function (v) { if (v.key === VARIANT && v.image) image = v.image; });
+      return fetch(BASE + image)
         .then(function (r) { if (!r.ok) throw new Error("画像 " + r.status); return r.blob(); })
         .then(toDataURL)
         .then(function (dataUrl) { return post("/api/v1/image", { image: dataUrl }); })
