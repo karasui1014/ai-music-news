@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-11-29T11:34:10.395Z",
+  "generatedAt": "2026-11-29T17:29:00.977Z",
   "count": 400,
-  "newCount": 31,
-  "translatedCount": 1,
+  "newCount": 28,
+  "translatedCount": 0,
   "ranking": [
     "a006273821c4bf5b",
     "06beed1b03791144",
     "15c3e775946ea485",
     "0e9c5cd45da2c255",
     "942383c947c69e66",
-    "03999c6aca691f00",
     "e99f1c9dc7cf8476",
     "7ebd58d621053e02",
+    "287ca5c6d0352596",
     "b45b56b89f537671",
     "a9ea2ac71b6f62e3"
   ],
@@ -22,7 +22,7 @@
       "category": "jp",
       "ok": true,
       "fetched": 40,
-      "matched": 33,
+      "matched": 35,
       "error": null
     },
     {
@@ -30,8 +30,8 @@
       "name": "Googleニュース（Suno/生成AI作曲）",
       "category": "jp",
       "ok": true,
-      "fetched": 35,
-      "matched": 35,
+      "fetched": 37,
+      "matched": 37,
       "error": null
     },
     {
@@ -121,7 +121,7 @@
       "category": "global",
       "ok": true,
       "fetched": 40,
-      "matched": 4,
+      "matched": 3,
       "error": null
     },
     {
@@ -297,6 +297,20 @@
   ],
   "items": [
     {
+      "id": "4dbaa0c7901aad8d",
+      "title": "ロク１１１ (@Koudesuto) on X",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB5TmNyMkJ5R2lsRTlQQ0FTdElFRC04R21nNWU1Z0dqX2tvYUl1bmJjamYxbWNtSkRhMGY4?oc=5",
+      "summary": "",
+      "published": "2026-11-29T09:30:20.000Z",
+      "source": "Howl.Link",
+      "sourceId": "gnews-ja-suno",
+      "via": "Googleニュース",
+      "category": "jp",
+      "lang": "ja",
+      "coverage": 1,
+      "score": 15
+    },
+    {
       "id": "053ef0a7ff6514f7",
       "title": "AIで誰でも曲が作れる時代に、なぜ社歌制作を依頼するのか【経営と音楽のあいだ1】｜橋本貢",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OSDNzLTc5LUlBUGItNjY5T3VIVjlSTUVQejhQMDBqTTNIZllESGhaZElSTHdzd3V6bDBsUnNxOWVfVEc1Y2tSWFJaWWZEcmFPVGhwcE1mLTJ2SGFza3FNTF9ialQ?oc=5",
@@ -324,7 +338,7 @@
       "coverage": 1,
       "titleJa": "The Chicks、ウィリー・コロン、カール・クレイグなどが、Sunoに対する集団訴訟に参加したアーティストに含まれています。",
       "summaryJa": "ウィリー・コロン、ザ・チックス、カール・クレイグなどが訴訟に参加",
-      "score": 21
+      "score": 16
     },
     {
       "id": "b3fe74d2686e982b",
@@ -501,7 +515,7 @@
       "coverage": 1,
       "titleJa": "touskiがジェネレーティブ・スライス・サンプラー「ChanceBloom」をリリース",
       "summaryJa": "touskiのChanceBloomは、macOSおよびWindows用のジェネレーティブ・スライス・サンプラーです。ループをテンポ同期パターンに変換し、バリエーションの調整、ステップ・シーケンサー、ドラッグ＆ドロップによるWAVエクスポートが可能です。",
-      "score": 18
+      "score": 14
     },
     {
       "id": "d372b925e53de9e3",
@@ -517,7 +531,7 @@
       "coverage": 1,
       "titleJa": "Sunoに対するアーティストの集団訴訟にさらに多くの原告が参加",
       "summaryJa": "ザ・チックス、カール・クレイグ、エズラ・ファーマンの組み合わせは、音楽的なコラボレーションとしてはありそうにないように聞こえます。しかし、いいえ、これは『グランド・セフト・オート VI』のサウンドトラックから飛び出した最新曲ではありません。この投稿はMusic Allyからのものです。",
-      "score": 16
+      "score": 12
     },
     {
       "id": "7205fe9d21c61724",
@@ -533,7 +547,7 @@
       "coverage": 1,
       "titleJa": "このEQはAIを使用してミックスの問題をインテリジェントに修正します。ブラックフライデーならわずか44ポンドです。",
       "summaryJa": "sonibleのsmart:EQ 4は、不要な周波数の検出を容易にします。",
-      "score": 7
+      "score": 3
     },
     {
       "id": "a07b965be2422a84",
@@ -547,7 +561,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 17
+      "score": 13
     },
     {
       "id": "fd1e6242f3c86455",
@@ -563,7 +577,7 @@
       "coverage": 1,
       "titleJa": "ElevenLabs、330億ドル（約5兆円）の評価額で資金調達を目指す初期段階の交渉中。AI音楽分野の競合企業Sunoの6倍超（報道）",
       "summaryJa": "ElevenLabsの年間経常収益は、9月の6億ドルから7億ドルに達したと報告されています。",
-      "score": 8
+      "score": 4
     },
     {
       "id": "6b47ea7be944f4ed",
@@ -618,7 +632,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 13,
+      "coverage": 14,
       "score": 39
     },
     {
@@ -702,7 +716,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 12,
+      "coverage": 13,
       "titleJa": "The Chicksが、Sunoに対するジェイソン・イズベルの集団訴訟に参加。修正された訴状には16人の原告が追加され、v6を対象としている。",
       "summaryJa": "イズベルは8月31日に、デビッド・ロウリー、ガイ・フォーサイス、エドゥアルド・カレーとともに最初の訴訟を起こしました。",
       "score": 36
@@ -764,10 +778,10 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 2,
+      "coverage": 3,
       "titleJa": "このような友人たちと共に：SunoとMiniMaxがタッグを組む",
       "summaryJa": "以下のMBWの論説は、ARIAM（芸術・メディアにおける責任あるイノベーションのためのアライアンス）のエグゼクティブディレクター兼CEOであるVictoria Furniss氏によるものです。",
-      "score": 20
+      "score": 28
     },
     {
       "id": "ec6fe0e743e237d1",
@@ -888,7 +902,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 32,
+      "coverage": 34,
       "score": 48
     },
     {
@@ -917,7 +931,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 16,
+      "coverage": 17,
       "score": 30
     },
     {
@@ -931,7 +945,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 19,
+      "coverage": 20,
       "score": 48
     },
     {
@@ -945,7 +959,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 24,
+      "coverage": 25,
       "score": 48
     },
     {
@@ -959,7 +973,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 10,
+      "coverage": 11,
       "score": 37
     },
     {
@@ -1002,7 +1016,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 18,
+      "coverage": 19,
       "score": 30
     },
     {
@@ -1548,7 +1562,7 @@
       "coverage": 6,
       "titleJa": "The Binding of Isaacの開発者がRepentance PlusからAI音楽を削除",
       "summaryJa": "『The Binding of Isaac: Repentance Plus』は、ゲームの特定のセクションでAI音楽が使用されていることが判明した後、ここ数日間Steamでレビュー爆撃を受けています。RedditユーザーのShweetsStuffさんが、グランド・セフト・オートをテーマにしたセクションで使用されている楽曲を発見しました。Sunoのメタデータを含む複数の音声ファイルが見つかり、それらは",
-      "score": 36
+      "score": 27
     },
     {
       "id": "34db7e6c1f0a0254",
@@ -1563,7 +1577,7 @@
       "lang": "en",
       "coverage": 1,
       "titleJa": "YouTube動画にAI音楽を採用した理由",
-      "score": 3
+      "score": -6
     },
     {
       "id": "f2b3f422046ae417",
@@ -1623,6 +1637,20 @@
       "score": -3
     },
     {
+      "id": "498e4dbdb7d2c8c0",
+      "title": "AI楽曲が韓国で1位に――AIの歌声になぜ人は感動するのか？（塚越健司） - エキスパート",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb3FwTks2akJ4RTZCam5XNUE1aVZNYmdFTnVlVmZPVlVDT09ocGk1MW81TDF3dUdlZ1p3RU9ES0NydnQ3NS1tWjd0WEk2Z3dyQTlZMmlqSER0M1Q0N3lBSk1FOEQ4OUJEWnBGZFN2ZGJfMHJTcjQ3SFdsYUlPMFJ0T1FzRjZUNVZY?oc=5",
+      "summary": "",
+      "published": "2026-11-21T08:00:00.000Z",
+      "source": "Yahoo!ニュース",
+      "sourceId": "gnews-ja-aimusic",
+      "via": "Googleニュース",
+      "category": "jp",
+      "lang": "ja",
+      "coverage": 1,
+      "score": -3
+    },
+    {
       "id": "d63a8b69a09f95c9",
       "title": "「生成AI」の進化で賞やコンテストはどうなる?（4）音楽編〜「レコ大」や「MAJ」に聞く〜【調査情報デジタル】",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GS2w5c0w5bHlLeWhiWV9ZSGpncHIwQ2s4WF94OWRNNzlFcDhjdWpaRVVuX001T20wYU91QXdEYTUxNjZIc1gyMHF4eU9NNDFVTGxsU01yMmpCRy02VzA1THpjQ2VtWEpoVEJ4UzBRTUtwOG5TMjczUHNXME5uTDg?oc=5",
@@ -1635,20 +1663,6 @@
       "lang": "ja",
       "coverage": 25,
       "score": 21
-    },
-    {
-      "id": "498e4dbdb7d2c8c0",
-      "title": "AI楽曲が韓国で1位に――AIの歌声になぜ人は感動するのか？（塚越健司） - エキスパート",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb3FwTks2akJ4RTZCam5XNUE1aVZNYmdFTnVlVmZPVlVDT09ocGk1MW81TDF3dUdlZ1p3RU9ES0NydnQ3NS1tWjd0WEk2Z3dyQTlZMmlqSER0M1Q0N3lBSk1FOEQ4OUJEWnBGZFN2ZGJfMHJTcjQ3SFdsYUlPMFJ0T1FzRjZUNVZY?oc=5",
-      "summary": "",
-      "published": "2026-11-20T23:01:15.000Z",
-      "source": "Yahoo!ニュース",
-      "sourceId": "gnews-ja-aimusic",
-      "via": "Googleニュース",
-      "category": "jp",
-      "lang": "ja",
-      "coverage": 1,
-      "score": -3
     },
     {
       "id": "8d620241f4f12859",
@@ -1974,7 +1988,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 52,
+      "coverage": 54,
       "score": 41
     },
     {
@@ -1988,7 +2002,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 39,
+      "coverage": 40,
       "titleJa": "UMGとソニーが、Sunoの訴訟でディストリビューターがAI検出文書を提出した後、DistroKidに対する召喚状請求を撤回",
       "summaryJa": "レーベルは、AI生成とフラグ付けされたDistroKidの楽曲の数、Sunoに帰属された楽曲の数、およびそれらの楽曲がどれだけの収益を上げたかに関するデータを求めていました。",
       "score": 27
@@ -2184,7 +2198,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 85,
+      "coverage": 87,
       "score": 41
     },
     {
@@ -2306,7 +2320,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 45,
+      "coverage": 46,
       "titleJa": "各音楽聴取プラットフォームがAI音楽をどのように扱っているか（更新中）",
       "summaryJa": "BandcampのAI音楽の全面禁止からSpotifyの「AIペルソナ」アプローチまで、すべての音楽プラットフォームがAI生成コンテンツの氾濫にどのように対処しているかをご紹介します。",
       "score": 18
@@ -2521,7 +2535,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 47,
+      "coverage": 48,
       "score": 28
     },
     {
@@ -2685,7 +2699,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 47,
+      "coverage": 48,
       "titleJa": "Sunoが、AIステムをAbleton Liveにドロップするアプリ「Bridge」をリリース",
       "summaryJa": "リリース時点では、Mac上のAbleton Live 12でのみ動作し、Suno Premierのサブスクリプションが必要です。",
       "score": 38
@@ -2772,7 +2786,7 @@
       "summary": "",
       "published": "2026-11-16T08:00:00.000Z",
       "source": "조선일보",
-      "sourceId": "gnews-ja-suno",
+      "sourceId": "gnews-ja-aimusic",
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
@@ -2833,7 +2847,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 114,
+      "coverage": 116,
       "score": 38
     },
     {
@@ -2861,7 +2875,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 8,
+      "coverage": 9,
       "score": 21
     },
     {
@@ -2933,7 +2947,7 @@
       "via": "Googleニュース",
       "category": "global",
       "lang": "en",
-      "coverage": 58,
+      "coverage": 59,
       "titleJa": "AI音楽とそのクリエイターを称える新しいアワードショー",
       "score": 18
     },
@@ -3020,7 +3034,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 23,
+      "coverage": 24,
       "titleJa": "Reservoir、SunoとAnthropicに対する著作権訴訟を合わせて2,500曲以上に拡大",
       "summaryJa": "Reservoirは10月に2つのAI企業を最初に訴えました",
       "score": 34
@@ -3955,7 +3969,7 @@
       "via": "Googleニュース",
       "category": "global",
       "lang": "en",
-      "coverage": 75,
+      "coverage": 76,
       "titleJa": "エルビス・プレスリーの著作権所有者がAIミュージックジェネレーターをライセンス、著作権侵害で訴える",
       "score": 25
     },
@@ -4132,7 +4146,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 64,
+      "coverage": 65,
       "score": 30
     },
     {
@@ -4189,7 +4203,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 81,
+      "coverage": 82,
       "titleJa": "エルビスとエミネムの権利所有者がスノを訴えている",
       "summaryJa": "Sunoはさらに別の訴訟に直面しています。エルヴィス・プレスリーの音楽の著作権者のグループとエミネムの最大のレコードのいくつかの出版社は、AI音楽会社がそれらのアーティストを模倣した音楽と歌詞を違法に生成していると主張して訴えている。Presley訴訟の弁護士は、Sunoがテネシー州の",
       "score": 34
@@ -5429,7 +5443,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 98,
+      "coverage": 99,
       "titleJa": "スノは、アーティストの「アイデンティティ」をめぐるジェイソン・イズベル訴訟は却下されなければならないと語る：「それについて違法なことは何もない」",
       "summaryJa": "AI音楽会社は、ミュージシャンの肖像権を侵害していると非難する新しい訴訟に対して、最初の主要な対応を提出しました。",
       "score": 34
@@ -6197,20 +6211,6 @@
       "lang": "ja",
       "coverage": 1,
       "score": 6
-    },
-    {
-      "id": "77242c9d62d8d024",
-      "title": "【AI音楽♪(歌有)】回れ、タイムカードの針よ！",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhREJHNDJIYUpxSTNXZUtES0UwWExqRUE0UkQ5VXpWekEwcEY3d0wtbE1PbVRDb196TFU2UnBRVC1mTDVpUGpUTklyY3h4c3lqakJPTkRDWlNjMWFL?oc=5",
-      "summary": "",
-      "published": "2026-10-30T07:00:00.000Z",
-      "source": "YouTube",
-      "sourceId": "gnews-ja-aimusic",
-      "via": "Googleニュース",
-      "category": "jp",
-      "lang": "ja",
-      "coverage": 1,
-      "score": -3
     }
   ]
 }
