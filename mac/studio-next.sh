@@ -1,9 +1,9 @@
 #!/bin/bash
 # スタジオネクストのツール紹介 自動投稿（Mac用）
 #
-# 毎日 21:00 に（2026-11-26までは1日4回）、studio-next/intros.json の12個の紹介から1つを選び、
+# 毎日 12:00・18:00・21:00 に（11/26〜29は21時だけ、それ以前は1日4回）、studio-next/intros.json の紹介から1つを選び、
 # Safari で substack.com を開いて「紹介文＋画像＋スタジオネクストへのリンク」をノートに投稿します。
-# 12個をランダムな順番で一巡するまで、同じ紹介は出しません（一巡したら、また並べ直します）。
+# 紹介×文言の組み合わせ（36通り）をランダムな順番で出し切るまで、同じ組み合わせは出しません（出し切ったら並べ直します）。
 # Safari でログインしている状態をそのまま使うので、合言葉（Cookie）のコピーはいりません。
 #
 # 必要な設定（おはスタと同じ）:
@@ -13,19 +13,20 @@
 # Substack 側の変更で、ある日動かなくなる可能性があります。
 #
 # 使い方:
-#   studio-next.sh          … 投稿する（12時台〜は「昼」、15時〜「午後」、18時〜「夕方」、21時〜「夜」の分。同じ枠は1日1回だけ）
+#   studio-next.sh          … 投稿する（12時台〜は「昼」、18時〜「夕方」、21時〜「夜」の分。同じ枠は1日1回だけ）
 #   studio-next.sh check    … 投稿せず、Safari を操作できるかだけ確かめる
 #   studio-next.sh force    … 時間や回数に関係なく、いま1回投稿する
 #   studio-next.sh report   … 投稿せず、紹介ごとの文言といいね数の成績を表示する
 #
-# 文言の育て方（2026-10-12〜）:
-#   intros.json の各紹介には文言が2〜3パターンある（variants）。
-#   2026-11-30〜は「こんなとき、困っていませんか？」から入る P・Q の2つ。
-#   文言ごとに別のサムネ（variants[].image。studio-next/make_thumbs.py で作る）を付けて投稿する。
-#   同じ紹介の番が回ってきたら、前回その紹介に付いた「いいね＋リステック」を見て、
-#     ・直近12投稿の中央値以上（かつ1以上）なら → 同じ文言のまま
-#     ・少なかったら → まだ試していない文言へ。全部試したら平均がいちばん良い文言へ
-#   投稿の記録は $DIR/history.tsv（日付・紹介・文言・ノートID）に残る。
+# 文言とサムネの回し方（2026-11-30〜）:
+#   intros.json の各紹介には文言が3つある（variants）。どれも文言ごとに別のサムネ付き
+#   （variants[].image。studio-next/make_thumbs.py で作る）。
+#     P・Q … 「こんなとき、困っていませんか？」＋困りごと1つ（明るい吹き出しのサムネ）
+#     R    … 「こんなこと、ありませんか？」＋困りごと3つのチェック（紺のボードのサムネ）
+#   12ツール×3＝36通りをランダムに並べて順に出す。出し切るまで同じ組み合わせは出ないので、
+#   1日3回でも12日間はサムネも文言も毎回ちがう。同じツールは同じ日に出さない。
+#   （〜2026-11-29は、前回のいいね数を見て文言を選び直していた）
+#   投稿の記録は $DIR/history.tsv（日付・紹介・文言・ノートID）に残り、report で成績を見られる。
 # 設定のときは、$DIR/run-check や $DIR/run-force があれば、それぞれ check / force として動く（launchd 経由で確認するため）
 
 set -u
@@ -235,6 +236,36 @@ def latest_note_id():
         return str(c["id"])
     return ""
 
+def combos(d):
+    """紹介×文言の組み合わせ（01:P のような形）をすべて返す"""
+    return ["%s:%s" % (i["id"], k) for i in load_items(d) for k in keys_of(i)]
+
+def shuffle(d):
+    """組み合わせを全部ランダムに並べる。
+    ・同じツールは5投稿以内に続けない（1日3回なので、同じ日に同じツールが出ない）
+    ・同じ文言の形（P/Q/R）は2回続けない（見た目が続かないように）
+    ・並べ直した直後も、最近出たツールから始めない"""
+    import random
+    all_c = combos(d)
+    recent = [h["id"] for h in load_hist(d)[-5:]]
+    for _ in range(2000):
+        pool = all_c[:]
+        random.shuffle(pool)
+        out = []
+        while pool:
+            tail = (recent + [c.split(":")[0] for c in out])[-5:]
+            last_key = out[-1].split(":")[1] if out else ""
+            ok = [c for c in pool if c.split(":")[0] not in tail and c.split(":")[1] != last_key]
+            if not ok:
+                break
+            c = ok[0]
+            out.append(c)
+            pool.remove(c)
+        if not pool:
+            return out
+    random.shuffle(all_c)
+    return all_c
+
 def report(d):
     hist = load_hist(d)
     print("紹介ごとの成績（いいね＋リステック）")
@@ -255,6 +286,10 @@ if __name__ == "__main__":
     if mode == "choose":
         k, why = choose(d, sys.argv[3])
         print(k + "\t" + why)
+    elif mode == "combos":
+        print("\n".join(combos(d)))
+    elif mode == "shuffle":
+        print("\n".join(shuffle(d)))
     elif mode == "latest":
         print(latest_note_id())
     elif mode == "report":
@@ -269,7 +304,7 @@ fi
 today=$(date +%Y-%m-%d)
 hour=$((10#$(date +%H)))
 
-# どの枠（昼／午後／夕方／夜）の投稿かを決める（2026-10-12に15時・21時を追加）
+# どの枠（昼／夕方／夜）の投稿かを決める（2026-11-30〜 12時・18時・21時の1日3回）
 slot=manual
 slot_ja=手動
 if [ "$MODE" = post ]; then
@@ -277,8 +312,6 @@ if [ "$MODE" = post ]; then
     slot=night; slot_ja=夜
   elif [ "$hour" -ge 18 ]; then
     slot=evening; slot_ja=夕方
-  elif [ "$hour" -ge 15 ]; then
-    slot=afternoon; slot_ja=午後
   elif [ "$hour" -ge 12 ]; then
     slot=noon; slot_ja=昼
   else
@@ -314,41 +347,33 @@ else
 fi
 [ -f "$DIR/intros.json" ] || fail '紹介のリストがありません。'
 
-all_ids=$(grep -oE '"id"[[:space:]]*:[[:space:]]*"[0-9A-Za-z_-]+"' "$DIR/intros.json" \
-  | sed -E 's/.*"([0-9A-Za-z_-]+)"$/\1/')
-[ -n "$all_ids" ] || fail 'intros.json に紹介が1つもありません。'
+# 順番待ちの列（queue）には「紹介:文言」（01:P など）の組み合わせが並ぶ（2026-11-30〜）。
+# 全部の組み合わせ（12ツール×3＝36）を出し切るまで同じものは出ないので、
+# 1日3回でも12日間は、サムネと文言が毎回ちがう。
+all_combos=$(/usr/bin/python3 "$DIR/variant.py" combos "$DIR" 2>/dev/null || true)
+[ -n "$all_combos" ] || fail 'intros.json に紹介が1つもありません。'
 
-# 順番待ちの列（queue）から、今もリストにある紹介だけを残す
+# 今もリストにある組み合わせだけを残す（前の形の「11」のような行は消える）
 QUEUE="$DIR/queue"
 touch "$QUEUE"
-printf '%s\n' "$all_ids" > "$DIR/all-ids"
+printf '%s\n' "$all_combos" > "$DIR/all-ids"
 grep -xF -f "$DIR/all-ids" "$QUEUE" > "$QUEUE.tmp" || true
 mv "$QUEUE.tmp" "$QUEUE"
 
-# 列が空になったら、全部をランダムに並べ直す（前回と同じ紹介が続かないようにする）
+# 列が空になったら、全部を並べ直す（同じツールが同じ日に出ないように）
 if [ ! -s "$QUEUE" ]; then
-  last=$(cat "$DIR/last-id" 2>/dev/null || true)
-  printf '%s\n' "$all_ids" | awk 'BEGIN { srand() } { print rand() "\t" $0 }' | sort -n | cut -f2 > "$QUEUE"
-  if [ -n "$last" ] && [ "$(head -n 1 "$QUEUE")" = "$last" ] && [ "$(wc -l < "$QUEUE" | tr -d ' ')" -gt 1 ]; then
-    { tail -n +2 "$QUEUE"; echo "$last"; } > "$QUEUE.tmp" && mv "$QUEUE.tmp" "$QUEUE"
-  fi
+  /usr/bin/python3 "$DIR/variant.py" shuffle "$DIR" > "$QUEUE.tmp" && mv "$QUEUE.tmp" "$QUEUE"
+  [ -s "$QUEUE" ] || printf '%s\n' "$all_combos" > "$QUEUE"
   log "🔀 紹介の順番を並べ直しました: $(tr '\n' ' ' < "$QUEUE")"
 fi
 
-id=$(head -n 1 "$QUEUE")
+entry=$(head -n 1 "$QUEUE")
+id=${entry%%:*}
+variant=${entry#*:}
 # 変数の直後に全角文字が来るときは必ず ${ } で囲む。
 # Mac の古い bash（3.2）は「$id（」の「（」の一部まで変数名として読んでしまい、
 # set -u のせいで「unbound variable」で黙って止まる（2026-10-11 に実際に起きた）
-log "🧰 今回の紹介: ${id}（${slot_ja}）"
-
-# 前回の反応を見て、今回の文言（A/B/C）を決める。判断できなければ A
-variant=A
-reason=判断できなかったので文言A
-if out=$(/usr/bin/python3 "$DIR/variant.py" choose "$DIR" "$id" 2>/dev/null) && [ -n "$out" ]; then
-  variant=$(printf '%s' "$out" | cut -f1)
-  reason=$(printf '%s' "$out" | cut -f2-)
-fi
-log "✍️ 文言${variant}を使います（${reason}）"
+log "🧰 今回の紹介: ${id}・文言${variant}（${slot_ja}）"
 
 # Safari の中で動かす JavaScript。
 # 1) 紹介文と画像を GitHub から読む → 2) 画像を Substack に上げる → 3) 紹介文＋画像＋リンクでノートを投稿

@@ -59,6 +59,10 @@ def make(item, v, out):
     img.paste(src, (0, 0), mask)
     d = ImageDraw.Draw(img)
     cx = (LEFT + RIGHT) // 2
+    if t.get("style") == "check":
+        draw_check(img, d, item, t, cx)
+        img.save(out, quality=88)
+        return
 
     # 1) こんなとき、困ってない？
     f = font(8, 46)
@@ -116,6 +120,52 @@ def make(item, v, out):
     d.text((bx1 - (bw + 64) / 2, by1 - 35), b, font=bf, fill="white", anchor="mm")
 
     img.save(out, quality=88)
+
+
+NAVY = (36, 48, 66)
+
+
+def draw_check(img, d, item, t, cx):
+    """文言R用：紺のボードに「こんなこと、ありませんか？」と3つのチェック（2026-11-30〜）"""
+    top, bot = 40, H - 40
+    d.rounded_rectangle([LEFT - 10, top, RIGHT, bot], radius=40, fill=NAVY)
+    # 見出し
+    hf = font(8, 50)
+    head = "こんなこと、ありませんか？"
+    d.text((cx, top + 70), head, font=hf, fill="white", anchor="mm")
+    hw = d.textlength(head, font=hf)
+    d.line([(cx - hw / 2, top + 112), (cx + hw / 2, top + 112)], fill=YELLOW, width=4)
+    # チェック3つ
+    rows = t["pains"]
+    rf = None
+    for r in rows:
+        g = fit(d, r, 6, 50, RIGHT - LEFT - 170)
+        rf = g if rf is None or g.size < rf.size else rf
+    x0, y = LEFT + 50, top + 190
+    for r in rows:
+        bx = x0
+        d.rounded_rectangle([bx, y - 26, bx + 52, y + 26], radius=10, outline=YELLOW, width=5)
+        d.line([(bx + 11, y), (bx + 23, y + 13), (bx + 44, y - 16)], fill=YELLOW, width=8, joint="curve")
+        d.text((bx + 80, y), r, font=rf, fill="white", anchor="lm")
+        y += 92
+    # 区切り
+    y += 6
+    d.line([(LEFT + 50, y), (RIGHT - 60, y)], fill=(90, 104, 124), width=2)
+    # ツール名（黄色）と解決（白）
+    tool = item["title"]
+    tf = fit(d, tool, 8, 74, RIGHT - LEFT - 100)
+    ty = y + 30 + tf.size // 2
+    d.text((cx, ty), tool, font=tf, fill=YELLOW, anchor="mm")
+    ff = fit(d, t["fix"], 6, 50, RIGHT - LEFT - 100)
+    fy = ty + tf.size // 2 + 24 + ff.size // 2
+    d.text((cx, fy), t["fix"], font=ff, fill="white", anchor="mm")
+    # プランのバッジ
+    b = t["badge"]
+    bf = font(6, 34)
+    bw = d.textlength(b, font=bf)
+    bx1, by1 = RIGHT - 30, bot - 28
+    d.rounded_rectangle([bx1 - bw - 56, by1 - 62, bx1, by1], radius=31, fill=BADGE.get(b, TEAL))
+    d.text((bx1 - (bw + 56) / 2, by1 - 31), b, font=bf, fill="white", anchor="mm")
 
 
 def main(only):
