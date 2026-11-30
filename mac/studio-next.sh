@@ -241,28 +241,39 @@ def combos(d):
     return ["%s:%s" % (i["id"], k) for i in load_items(d) for k in keys_of(i)]
 
 def shuffle(d):
-    """組み合わせを全部ランダムに並べる。
+    """組み合わせを全部並べる。12投稿をひと回りとして、ひと回りの中に各ツールが1回ずつ出る
+    （1週間＝21投稿で、どのツールも1〜2回ずつ出る）。各ツールの文言は回ごとに別のものになる。
     ・同じツールは5投稿以内に続けない（1日3回なので、同じ日に同じツールが出ない）
     ・同じ文言の形（P/Q/R）は2回続けない（見た目が続かないように）
     ・並べ直した直後も、最近出たツールから始めない"""
     import random
-    all_c = combos(d)
+    items = load_items(d)
+    ids = [i["id"] for i in items]
+    keys = {i["id"]: keys_of(i) for i in items}
+    rounds = max(len(k) for k in keys.values())
     recent = [h["id"] for h in load_hist(d)[-5:]]
-    for _ in range(2000):
-        pool = all_c[:]
-        random.shuffle(pool)
+    for _ in range(5000):
+        order = {i: random.sample(keys[i], len(keys[i])) for i in ids}
         out = []
-        while pool:
-            tail = (recent + [c.split(":")[0] for c in out])[-5:]
-            last_key = out[-1].split(":")[1] if out else ""
-            ok = [c for c in pool if c.split(":")[0] not in tail and c.split(":")[1] != last_key]
-            if not ok:
+        good = True
+        for r in range(rounds):
+            todo = [i for i in ids if r < len(order[i])]
+            random.shuffle(todo)
+            while todo:
+                tail = (recent + [c.split(":")[0] for c in out])[-5:]
+                last_key = out[-1].split(":")[1] if out else ""
+                ok = [i for i in todo if i not in tail and order[i][r] != last_key]
+                if not ok:
+                    good = False
+                    break
+                i = ok[0]
+                out.append("%s:%s" % (i, order[i][r]))
+                todo.remove(i)
+            if not good:
                 break
-            c = ok[0]
-            out.append(c)
-            pool.remove(c)
-        if not pool:
+        if good:
             return out
+    all_c = combos(d)
     random.shuffle(all_c)
     return all_c
 
