@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-11-30T12:59:09.027Z",
+  "generatedAt": "2026-11-30T22:07:35.507Z",
   "count": 400,
-  "newCount": 31,
-  "translatedCount": 0,
+  "newCount": 28,
+  "translatedCount": 2,
   "ranking": [
     "a006273821c4bf5b",
     "06beed1b03791144",
     "15c3e775946ea485",
     "0e9c5cd45da2c255",
+    "1495b1e793a2bb8f",
     "7ebd58d621053e02",
     "287ca5c6d0352596",
-    "1495b1e793a2bb8f",
     "b45b56b89f537671",
     "c4f5d1d41847f715",
-    "6ddf32884f63e264"
+    "7b665408c6c0182a"
   ],
   "sources": [
     {
@@ -85,7 +85,7 @@
       "category": "global",
       "ok": true,
       "fetched": 10,
-      "matched": 1,
+      "matched": 0,
       "error": null
     },
     {
@@ -103,7 +103,7 @@
       "category": "global",
       "ok": true,
       "fetched": 10,
-      "matched": 4,
+      "matched": 2,
       "error": null
     },
     {
@@ -297,12 +297,72 @@
   ],
   "items": [
     {
+      "id": "597a2b988f985f61",
+      "title": "The MBW Podcast: Warner’s Big Year, Tidal’s AI Ban, and What 2027 Holds",
+      "url": "https://www.musicbusinessworldwide.com/the-mbw-podcast-ep-1-2026/",
+      "summary": "It's available to watch/listen to right here, or on your favorite podcast platform now (Spotify, YouTube, Apple Podcasts, etc.)",
+      "published": "2026-11-30T15:35:10.000Z",
+      "source": "Music Business Worldwide",
+      "sourceId": "mbw",
+      "via": null,
+      "category": "global",
+      "lang": "en",
+      "coverage": 1,
+      "titleJa": "MBWポッドキャスト：ワーナーの素晴らしい1年、TidalのAI禁止、そして2027年の展望",
+      "summaryJa": "今すぐこちら、またはお好みのポッドキャストプラットフォーム（Spotify、YouTube、Apple Podcastsなど）で視聴/聴取できます。",
+      "score": 12
+    },
+    {
+      "id": "7b665408c6c0182a",
+      "title": "Dutch PRO BumaStemra is set to sue AI-music firm YourNeuroTune",
+      "url": "https://musically.com/2026/11/30/dutch-pro-bumastemra-is-set-to-sue-ai-music-firm-yourneurotune/",
+      "summary": "The latest AI-music lawsuit has been brewing in the Netherlands, where collecting society BumaStemra is set to do battle with startup YourNeuroTune. The post is from Music Ally .",
+      "published": "2026-11-30T14:45:00.000Z",
+      "source": "Music Ally",
+      "sourceId": "musically",
+      "via": null,
+      "category": "global",
+      "lang": "en",
+      "coverage": 1,
+      "titleJa": "オランダの著作権管理団体（PRO）BumaStemraが、AI音楽企業YourNeuroTuneを訴える予定",
+      "summaryJa": "最新のAI音楽訴訟がオランダで持ち上がっています。著作権管理団体のBumaStemraが、スタートアップ企業のYourNeuroTuneと争うことになっています。この記事はMusic Allyからのものです。",
+      "score": 19
+    },
+    {
+      "id": "e5f185c1863299ee",
+      "title": "【ヤフコメで話題】「ミセスのファッションや身長への注目」「AI音楽と人間アーティストの価値観」 - Mrs. GREEN APPLEを巡る多様な視点",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOclpnV0hGdFZWQ2k3ZjFNRUZ1WFpObEtQZzRlSmhqeUdWWEREN2FzR3ZVcmFDQndrSk5aNUF4ZHNtNGs1Ui1DX2FtbVRDd1lYaWFKcDYyTzdVaGEyUzNpS0ppbmtKWG9qZmYyOUU5OVdsQmU5YTJJbThqTlMxSVpDWGpZRUk1aFllbFNfZUFR?oc=5",
+      "summary": "",
+      "published": "2026-11-30T08:23:57.000Z",
+      "source": "Yahoo!ニュース",
+      "sourceId": "gnews-ja-aimusic",
+      "via": "Googleニュース",
+      "category": "jp",
+      "lang": "ja",
+      "coverage": 1,
+      "score": 15
+    },
+    {
       "id": "b8791afbfd8bfa27",
       "title": "韓国でAI歌手MEOMURUが地上波音楽番組で初の1位…受賞者不在の授賞に歌謡界騒然",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sbXZjeFB0aGVrRDBwRmVLSl91NDREY0lHbDB2ekVYMV9EeXhoZGxFdHlfMW1MSDFoeDJjMGNoT0l2d2pkUk9Pb2dFMmpTYXQtaERZLTl6dUtucDVoeWtJUFJITlRxeGVyc0xRR2pESHF4Smxv?oc=5",
       "summary": "",
       "published": "2026-11-30T08:05:00.000Z",
       "source": "BigGo ファイナンス",
+      "sourceId": "gnews-ja-aimusic",
+      "via": "Googleニュース",
+      "category": "jp",
+      "lang": "ja",
+      "coverage": 1,
+      "score": 15
+    },
+    {
+      "id": "8c6aaf412b1e6bc8",
+      "title": "「これが正常な音楽番組ですか？」AI楽曲が韓国で1位の“異例事態”に視聴者怒り…日本でも大物歌手が“危機感”語る",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1acDlVM0JQMlhZZ19kWllxQUlRaXkxcEhITzlIRHVKY0lNOWM5dFFvM1NyMjhaTGdybU0tZkdkbFBhSzJMM2JRTGtqZlBZNjM2alJNY2xHVTFMVXE1VnNUdkQ0YnRjbEhFWk9rTzhVaFB0LTYtU0NpV1ZJSmxBTzg?oc=5",
+      "summary": "",
+      "published": "2026-11-30T06:00:09.000Z",
+      "source": "Yahoo!ニュース",
       "sourceId": "gnews-ja-aimusic",
       "via": "Googleニュース",
       "category": "jp",
@@ -321,8 +381,8 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 2,
-      "score": 23
+      "coverage": 3,
+      "score": 31
     },
     {
       "id": "934d74a56c823650",
@@ -335,8 +395,8 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 1,
-      "score": 15
+      "coverage": 2,
+      "score": 23
     },
     {
       "id": "4dbaa0c7901aad8d",
@@ -410,7 +470,7 @@
       "lang": "en",
       "coverage": 1,
       "titleJa": "AI音楽はそもそも合法ですか？ | メディアについて",
-      "score": 7
+      "score": 3
     },
     {
       "id": "0809cc1ed7d8ed23",
@@ -425,7 +485,7 @@
       "lang": "en",
       "coverage": 1,
       "titleJa": "TidalがAI音楽を禁止し、2,900万曲の低品質な楽曲を削除へ",
-      "score": 7
+      "score": 3
     },
     {
       "id": "ee0806eda3d97821",
@@ -441,7 +501,7 @@
       "coverage": 1,
       "titleJa": "ワーナーミュージックのYouTubeからの10億ドル（約1,500億円）の windfall、TidalがAI音楽を禁止…MBWのウィークリーラウンドアップ",
       "summaryJa": "ここ数日の主な見出し...",
-      "score": 7
+      "score": 3
     },
     {
       "id": "2a663b38a3496191",
@@ -674,7 +734,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 17,
+      "coverage": 18,
       "score": 39
     },
     {
@@ -758,7 +818,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 15,
+      "coverage": 16,
       "titleJa": "The Chicksが、Sunoに対するジェイソン・イズベルの集団訴訟に参加。修正された訴状には16人の原告が追加され、v6を対象としている。",
       "summaryJa": "イズベルは8月31日に、デビッド・ロウリー、ガイ・フォーサイス、エドゥアルド・カレーとともに最初の訴訟を起こしました。",
       "score": 36
@@ -944,7 +1004,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 40,
+      "coverage": 42,
       "score": 48
     },
     {
@@ -987,7 +1047,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 24,
+      "coverage": 25,
       "score": 48
     },
     {
@@ -1001,7 +1061,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 29,
+      "coverage": 30,
       "score": 48
     },
     {
@@ -1058,7 +1118,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 22,
+      "coverage": 23,
       "score": 30
     },
     {
@@ -1392,7 +1452,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 30,
+      "coverage": 31,
       "score": 41
     },
     {
@@ -1466,7 +1526,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 6
+      "score": -3
     },
     {
       "id": "dbba22534e52778f",
@@ -2044,7 +2104,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 58,
+      "coverage": 59,
       "score": 41
     },
     {
@@ -2058,7 +2118,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 43,
+      "coverage": 44,
       "titleJa": "UMGとソニーが、Sunoの訴訟でディストリビューターがAI検出文書を提出した後、DistroKidに対する召喚状請求を撤回",
       "summaryJa": "レーベルは、AI生成とフラグ付けされたDistroKidの楽曲の数、Sunoに帰属された楽曲の数、およびそれらの楽曲がどれだけの収益を上げたかに関するデータを求めていました。",
       "score": 27
@@ -2254,7 +2314,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 93,
+      "coverage": 95,
       "score": 41
     },
     {
@@ -2376,7 +2436,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 49,
+      "coverage": 50,
       "titleJa": "各音楽聴取プラットフォームがAI音楽をどのように扱っているか（更新中）",
       "summaryJa": "BandcampのAI音楽の全面禁止からSpotifyの「AIペルソナ」アプローチまで、すべての音楽プラットフォームがAI生成コンテンツの氾濫にどのように対処しているかをご紹介します。",
       "score": 18
@@ -2443,20 +2503,6 @@
     {
       "id": "07207ed41d9db846",
       "title": "Suno、AI生成のリリックビデオやアルバムアート向け「ビジュアル機能」を公開",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbFNJUkhwUk9ubkppZ1RmZlVyZnlMRzFsdTdjT1YzOFhDRzRrN0pzNTFlVjJvWDdFai16cVRYc2ltYnpUeDRiMUIwX0Vjd3dVWHF2N0Nsa0ZlMGc5ODlIdDdpSk5TTFpyS0t4N1lPaW5ncEJPUjRlRnRmWHF5MDlZTEhaVllZRHE4Z1JhTzlPTTltQkxC?oc=5",
-      "summary": "",
-      "published": "2026-11-17T15:43:03.000Z",
-      "source": "Unite.AI",
-      "sourceId": "gnews-ja-suno",
-      "via": "Googleニュース",
-      "category": "jp",
-      "lang": "ja",
-      "coverage": 1,
-      "score": 17
-    },
-    {
-      "id": "235736912f038b79",
-      "title": "Suno、AI生成のリリックビデオやアルバムアートを作成できるビジュアル機能を公開",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbFNJUkhwUk9ubkppZ1RmZlVyZnlMRzFsdTdjT1YzOFhDRzRrN0pzNTFlVjJvWDdFai16cVRYc2ltYnpUeDRiMUIwX0Vjd3dVWHF2N0Nsa0ZlMGc5ODlIdDdpSk5TTFpyS0t4N1lPaW5ncEJPUjRlRnRmWHF5MDlZTEhaVllZRHE4Z1JhTzlPTTltQkxC?oc=5",
       "summary": "",
       "published": "2026-11-17T15:43:03.000Z",
@@ -2591,8 +2637,22 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 51,
+      "coverage": 52,
       "score": 28
+    },
+    {
+      "id": "235736912f038b79",
+      "title": "Suno、AI生成のリリックビデオやアルバムアートを作成できるビジュアル機能を公開",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbFNJUkhwUk9ubkppZ1RmZlVyZnlMRzFsdTdjT1YzOFhDRzRrN0pzNTFlVjJvWDdFai16cVRYc2ltYnpUeDRiMUIwX0Vjd3dVWHF2N0Nsa0ZlMGc5ODlIdDdpSk5TTFpyS0t4N1lPaW5ncEJPUjRlRnRmWHF5MDlZTEhaVllZRHE4Z1JhTzlPTTltQkxC?oc=5",
+      "summary": "",
+      "published": "2026-11-17T08:00:00.000Z",
+      "source": "Unite.AI",
+      "sourceId": "gnews-ja-suno",
+      "via": "Googleニュース",
+      "category": "jp",
+      "lang": "ja",
+      "coverage": 1,
+      "score": 17
     },
     {
       "id": "7993a3fd399c93da",
@@ -2755,7 +2815,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 51,
+      "coverage": 52,
       "titleJa": "Sunoが、AIステムをAbleton Liveにドロップするアプリ「Bridge」をリリース",
       "summaryJa": "リリース時点では、Mac上のAbleton Live 12でのみ動作し、Suno Premierのサブスクリプションが必要です。",
       "score": 38
@@ -2897,13 +2957,13 @@
       "title": "「著作権料0ウォン」のAI楽曲、韓国音楽チャートで3日連続1位（中央日報日本語版）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBobl81a0RxZVdpRk90Qnd0Q2JMWXF5UHcyb0tKQjk5N2JCY3BtU0NIRTRucDJBYS1lUEUwdjBIRzZmTVpCM08yb3ZUS3RRODM0T3NjX24wZVhfQklHQkZJSUZmZmk4ODhrUU5QaGRCOXo0THBlVUJFNUpLYmQyWEk?oc=5",
       "summary": "",
-      "published": "2026-11-16T05:10:07.000Z",
+      "published": "2026-11-16T08:00:00.000Z",
       "source": "Yahoo!ニュース",
       "sourceId": "gnews-ja-aimusic",
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 123,
+      "coverage": 124,
       "score": 38
     },
     {
@@ -3003,7 +3063,7 @@
       "via": "Googleニュース",
       "category": "global",
       "lang": "en",
-      "coverage": 62,
+      "coverage": 63,
       "titleJa": "AI音楽とそのクリエイターを称える新しいアワードショー",
       "score": 18
     },
@@ -3090,7 +3150,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 27,
+      "coverage": 28,
       "titleJa": "Reservoir、SunoとAnthropicに対する著作権訴訟を合わせて2,500曲以上に拡大",
       "summaryJa": "Reservoirは10月に2つのAI企業を最初に訴えました",
       "score": 34
@@ -4025,7 +4085,7 @@
       "via": "Googleニュース",
       "category": "global",
       "lang": "en",
-      "coverage": 79,
+      "coverage": 80,
       "titleJa": "エルビス・プレスリーの著作権所有者がAIミュージックジェネレーターをライセンス、著作権侵害で訴える",
       "score": 25
     },
@@ -4202,7 +4262,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 68,
+      "coverage": 69,
       "score": 30
     },
     {
@@ -4259,7 +4319,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 85,
+      "coverage": 86,
       "titleJa": "エルビスとエミネムの権利所有者がスノを訴えている",
       "summaryJa": "Sunoはさらに別の訴訟に直面しています。エルヴィス・プレスリーの音楽の著作権者のグループとエミネムの最大のレコードのいくつかの出版社は、AI音楽会社がそれらのアーティストを模倣した音楽と歌詞を違法に生成していると主張して訴えている。Presley訴訟の弁護士は、Sunoがテネシー州の",
       "score": 34
@@ -5499,7 +5559,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 102,
+      "coverage": 103,
       "titleJa": "スノは、アーティストの「アイデンティティ」をめぐるジェイソン・イズベル訴訟は却下されなければならないと語る：「それについて違法なことは何もない」",
       "summaryJa": "AI音楽会社は、ミュージシャンの肖像権を侵害していると非難する新しい訴訟に対して、最初の主要な対応を提出しました。",
       "score": 34
@@ -6151,66 +6211,6 @@
       "titleJa": "Sunoは、Apple MusicがUMGとソニーなしで生き残ることができるかどうかについてAppleに証言させるために戦い、メジャーが反AIの譲歩を勝ち取るために彼らのカタログを「棍棒として」使用していると主張している",
       "summaryJa": "Sunoはまた、Apple Musicの両方のメジャーとのAppleの現在のライセンス交渉とストリーミング詐欺についてAppleの目撃者が証言することを望んでいる。",
       "score": 27
-    },
-    {
-      "id": "63b2101c6004766f",
-      "title": "Suno’s new MCP tool lets users make songs inside ChatGPT, Claude, and Gemini – as its developer API gets a sign-in portal but remains in beta",
-      "url": "https://www.musicbusinessworldwide.com/sunos-new-mcp-tool-lets-users-make-songs-inside-chatgpt-claude-and-gemini-as-its-developer-api-gets-a-sign-in-portal-but-remains-in-beta/",
-      "summary": "Suno has unveiled a tool that lets users create songs from inside AI assistants including ChatGPT, Claude, and Gemini. The tool, Suno MCP, is in beta and was announced in Suno’s release notes on Wednesday (October 28). Separately, MBW has spotted a sign-in portal for Suno’s developer API, which the company said remains in beta. … Continued",
-      "published": "2026-10-30T08:47:23.000Z",
-      "source": "Music Business Worldwide",
-      "sourceId": "mbw",
-      "via": null,
-      "category": "global",
-      "lang": "en",
-      "coverage": 72,
-      "titleJa": "Sunoの新しいMCPツールを使用すると、ユーザーはChatGPT、Claude、Gemini内で曲を作ることができます。開発者APIはサインインポータルを取得しますが、ベータ版のままです",
-      "summaryJa": "Sunoは、ユーザーがChatGPT、Claude、GeminiなどのAIアシスタントから曲を作成できるツールを発表しました。このツール、Suno MCPはベータ版であり、水曜日（ 10月28日）のSunoのリリースノートで発表されました。これとは別に、MBWはSunoの開発者APIのサインインポータルを発見した。同社によると、このポータルはベータ版のままだという。…続きを読む",
-      "score": 38
-    },
-    {
-      "id": "2f442abb81984688",
-      "title": "Spotify plans Q1 2027 launch for AI covers and remixes tool, weighing $4–$5 monthly price (report)",
-      "url": "https://www.musicbusinessworldwide.com/spotify-plans-q1-2027-launch-for-ai-covers-and-remixes-tool-weighing-4-5-monthly-price-report/",
-      "summary": "Spotify plans to launch its AI-powered covers and remixes tool in the first quarter of 2027. That’s according to the Financial Times, which reported the timeline on Friday (October 30), citing people familiar with the plans. The company is weighing a price of USD $4 to $5 per month for the tool, on top of … Continued",
-      "published": "2026-10-30T08:41:41.000Z",
-      "source": "Music Business Worldwide",
-      "sourceId": "mbw",
-      "via": null,
-      "category": "global",
-      "lang": "en",
-      "coverage": 1,
-      "titleJa": "Spotifyは、AIカバーとリミックスツールのための2027年第1四半期の発売を計画しています。月額4〜5ドル（レポート）",
-      "summaryJa": "Spotifyは、2027年第1四半期にAI搭載のカバーとリミックスツールをリリースする予定です。これは、金曜日（ 10月30日）にタイムラインを報告し、計画に精通している人々を引用したフィナンシャル・タイムズによる。同社は、ツールの月額価格を$ 4〜$ 5 $と見積もっています。続きを読む",
-      "score": 5
-    },
-    {
-      "id": "f4e709de4892c9f8",
-      "title": "AI音楽レーベル「IRECORDS」、AIアイドルプロジェクトの展開を発表",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jUFNJWlVkLTIxOEZwenViSm15Y2VINVJlQWlodG5QZUdPQXpiSG9VeEdOazlUaWp0SDZud0xqLU1YcFhYb25LZVY5QzhFMjJ5ZFd5YXVQZmRBaHNDQjZxajBoWGVWMkNrdDZlZEZR?oc=5",
-      "summary": "",
-      "published": "2026-10-30T08:22:25.000Z",
-      "source": "Game*Spark",
-      "sourceId": "gnews-ja-aimusic",
-      "via": "Googleニュース",
-      "category": "jp",
-      "lang": "ja",
-      "coverage": 4,
-      "score": 32
-    },
-    {
-      "id": "b77247995eecb304",
-      "title": "Spotify、AIでカバー曲作成可能に 収益は原曲アーティストに還元",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xVUliUFNiZTJaelRyOWt2XzlpN3JuSlhtbVBOdktCOFJ1SGM1UmN0Qnl3eGQzSWJmMHExVGNiTlRSUU1HeXUtNFJYTjNkcVJlVTZuTjZhaUJKRmQtTlB0SHVKalR0aWhXMXFDTQ?oc=5",
-      "summary": "",
-      "published": "2026-10-30T07:00:00.000Z",
-      "source": "日本経済新聞",
-      "sourceId": "gnews-ja-aimusic",
-      "via": "Googleニュース",
-      "category": "jp",
-      "lang": "ja",
-      "coverage": 1,
-      "score": -3
     }
   ]
 }
