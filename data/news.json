@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-02T06:39:21.788Z",
+  "generatedAt": "2026-12-02T11:29:52.638Z",
   "count": 400,
-  "newCount": 36,
-  "translatedCount": 2,
+  "newCount": 28,
+  "translatedCount": 1,
   "ranking": [
-    "a006273821c4bf5b",
+    "01e55ebca87bdbf1",
     "15c3e775946ea485",
     "0e9c5cd45da2c255",
-    "1495b1e793a2bb8f",
+    "f053d6b6c2f6dc59",
+    "8038855823bb0a8e",
     "2d5f0267102fa928",
     "287ca5c6d0352596",
     "b209897c4fec123d",
     "f91b07a1fcecd0e1",
-    "b45b56b89f537671",
-    "4415b90561a1ac6d"
+    "b45b56b89f537671"
   ],
   "sources": [
     {
@@ -103,7 +103,7 @@
       "category": "global",
       "ok": true,
       "fetched": 10,
-      "matched": 1,
+      "matched": 2,
       "error": null
     },
     {
@@ -202,7 +202,7 @@
       "category": "jp",
       "ok": true,
       "fetched": 30,
-      "matched": 3,
+      "matched": 2,
       "error": null
     },
     {
@@ -297,12 +297,56 @@
   ],
   "items": [
     {
+      "id": "8038855823bb0a8e",
+      "title": "Udio ordered to hand Sony Music a sample of its ‘prompt and output logs’ by December 18",
+      "url": "https://www.musicbusinessworldwide.com/udio-ordered-to-hand-sony-music-a-sample-of-its-prompt-and-output-logs-by-december-18/",
+      "summary": "The records of user prompts and the tracks the AI platform generated are the latest evidence in Sony Music's copyright fight with Udio.",
+      "published": "2026-12-02T11:18:09.000Z",
+      "source": "Music Business Worldwide",
+      "sourceId": "mbw",
+      "via": null,
+      "category": "global",
+      "lang": "en",
+      "coverage": 1,
+      "titleJa": "Udioは、12月18日までに「プロンプトと出力ログ」のサンプルをSony Musicに提出するよう命じられました",
+      "summaryJa": "ユーザープロンプトの記録とAIプラットフォームが生成したトラックは、ソニー・ミュージックがUdioと繰り広げる著作権訴訟における最新の証拠です。",
+      "score": 28
+    },
+    {
+      "id": "1c35def63b4f6f6c",
+      "title": "音楽生成AI「Suno」、ジェイソン・イズベルらが訴訟拡大 裁判所は却下申し立て退ける",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tWFNZQ1Z3ZDFqLWVHVWlWTVJObXMtMUstQTBpUkp1WUdLU3FWLU13aUhJUi15dTJpQzA3S3hJWUFlcVRRVVlHZFB6dk5xY2VYSEtXTg?oc=5",
+      "summary": "",
+      "published": "2026-12-02T09:19:05.000Z",
+      "source": "音楽業界総合情報サイト",
+      "sourceId": "gnews-ja-suno",
+      "via": "Googleニュース",
+      "category": "jp",
+      "lang": "ja",
+      "coverage": 1,
+      "score": 24
+    },
+    {
       "id": "54695c7af0d29b93",
       "title": "AI製楽曲が1位、ざわつく韓国音楽界 文学賞でも存在感 人間の芸術性は本当に奪われない領域か？ #エキスパートトピ",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX21vS0dRUXdGNmVnZ2E0VGVhb2I2OEFHQ1prc3JaX05odzVYX3pVeElhVFJDX01wOTV6VGlpbWotc1BBc3hzTE5aRzRfZ1AzNUxHbXpKVVdJRWI2bFVXclN6S1MxMnhMaVpGYWtUYW5zLUp3azVjMUVUUXpicEpINFBxTTJFM0xM?oc=5",
       "summary": "",
       "published": "2026-12-02T03:15:25.000Z",
       "source": "Yahoo!ニュース",
+      "sourceId": "gnews-ja-aimusic",
+      "via": "Googleニュース",
+      "category": "jp",
+      "lang": "ja",
+      "coverage": 1,
+      "score": 15
+    },
+    {
+      "id": "e48a409e3107457c",
+      "title": "「人気歌謡」AI楽曲の1位獲得をめぐる論争にコメント“特定の音源を除外することはできない”",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tVHh0OTVwT1ZJWl9PY0FvR1ptOTkzeHJ1UEdTYTVmLXgyejJWdWF4TzdEbjM1UnVOa0VvMFZONTFPR2VjaDNUaDFJSXR5d1dBeWVyOE5xakdyTXVF?oc=5",
+      "summary": "",
+      "published": "2026-12-02T01:48:00.000Z",
+      "source": "Kstyle",
       "sourceId": "gnews-ja-aimusic",
       "via": "Googleニュース",
       "category": "jp",
@@ -382,7 +426,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 15
+      "score": 10
     },
     {
       "id": "0f0c4b0a2de4c6c0",
@@ -396,7 +440,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 15
+      "score": 10
     },
     {
       "id": "f053d6b6c2f6dc59",
@@ -409,8 +453,8 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 3,
-      "score": 31
+      "coverage": 4,
+      "score": 34
     },
     {
       "id": "95d3d1869bfb3e8a",
@@ -424,7 +468,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 16
+      "score": 11
     },
     {
       "id": "656695d5a70d17b0",
@@ -439,6 +483,20 @@
       "lang": "ja",
       "coverage": 1,
       "score": 10
+    },
+    {
+      "id": "4109f84d8483e5de",
+      "title": "【ミュージックビデオ・お気に入り曲集】自分の作詞＋AI（Created with Suno）作曲で創った楽曲のミュージックビデオ",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tRlBvSnRDUU55LUhyVzA2T0x0VFZYUFlmS1pMVjYzSnEyMXZwYTFhNjE0ZzhwMVh5cGNzUVgwLVl5bFRYRzFHRFZ1NDllUjBRbEJ3OENLci1tNHBp?oc=5",
+      "summary": "",
+      "published": "2026-12-01T05:56:37.000Z",
+      "source": "YouTube",
+      "sourceId": "gnews-ja-suno",
+      "via": "Googleニュース",
+      "category": "jp",
+      "lang": "ja",
+      "coverage": 1,
+      "score": 19
     },
     {
       "id": "3b7a6b48f9da89ef",
@@ -609,7 +667,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 8,
+      "coverage": 9,
       "score": 34
     },
     {
@@ -638,7 +696,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 10
+      "score": 6
     },
     {
       "id": "053ef0a7ff6514f7",
@@ -962,7 +1020,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 22,
+      "coverage": 23,
       "score": 39
     },
     {
@@ -1203,7 +1261,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 13
+      "score": 4
     },
     {
       "id": "cf383ea0142d382c",
@@ -1219,7 +1277,7 @@
       "coverage": 1,
       "titleJa": "Tidalが「完全に」AI生成の楽曲をすべて禁止 - その数は2,700万曲で、さらに増え続けています",
       "summaryJa": "この動きは、SpotifyやApple Musicよりも一歩先を行っています。",
-      "score": 3
+      "score": -6
     },
     {
       "id": "a006273821c4bf5b",
@@ -1232,8 +1290,8 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 50,
-      "score": 48
+      "coverage": 52,
+      "score": 39
     },
     {
       "id": "4e386fa591cd75d9",
@@ -1289,7 +1347,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 34,
+      "coverage": 35,
       "score": 39
     },
     {
@@ -2362,7 +2420,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 63,
+      "coverage": 65,
       "score": 41
     },
     {
@@ -2376,7 +2434,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 48,
+      "coverage": 49,
       "titleJa": "UMGとソニーが、Sunoの訴訟でディストリビューターがAI検出文書を提出した後、DistroKidに対する召喚状請求を撤回",
       "summaryJa": "レーベルは、AI生成とフラグ付けされたDistroKidの楽曲の数、Sunoに帰属された楽曲の数、およびそれらの楽曲がどれだけの収益を上げたかに関するデータを求めていました。",
       "score": 27
@@ -2466,7 +2524,7 @@
       "summary": "",
       "published": "2026-11-18T10:44:28.000Z",
       "source": "財務省",
-      "sourceId": "gnews-ja-suno",
+      "sourceId": "gnews-ja-aimusic",
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
@@ -2586,7 +2644,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 103,
+      "coverage": 105,
       "score": 41
     },
     {
@@ -2600,7 +2658,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 40,
+      "coverage": 41,
       "titleJa": "DistroKid、Sunoの著作権訴訟を受けてUMGとSonyにAIアップロードデータを提出。当初は拒否",
       "summaryJa": "大手DIYディストリビューターは、UMGとSonyがコンプライアンスを強制するために法的措置を講じた後、データを請求する召喚状に応じました。",
       "score": 34
@@ -2694,7 +2752,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 54,
+      "coverage": 55,
       "titleJa": "各音楽聴取プラットフォームがAI音楽をどのように扱っているか（更新中）",
       "summaryJa": "BandcampのAI音楽の全面禁止からSpotifyの「AIペルソナ」アプローチまで、すべての音楽プラットフォームがAI生成コンテンツの氾濫にどのように対処しているかをご紹介します。",
       "score": 18
@@ -2710,7 +2768,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 32,
+      "coverage": 33,
       "titleJa": "ユニバーサルとソニーが、Sunoによる2件目の訴訟を凍結する動きに異議を唱え、Sunoの最新のAIモデルが少なくとも2028年までは審査を免れる可能性があると警告",
       "summaryJa": "レーベル各社は、6万件を超える録音物の所有権の証明を延期することを申し出ましたが、v6がどのようにトレーニングされたかについての証拠開示を今すぐ開始することを望んでいます。",
       "score": 27
@@ -2895,7 +2953,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 56,
+      "coverage": 57,
       "score": 28
     },
     {
@@ -3088,7 +3146,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 56,
+      "coverage": 57,
       "titleJa": "Sunoが、AIステムをAbleton Liveにドロップするアプリ「Bridge」をリリース",
       "summaryJa": "リリース時点では、Mac上のAbleton Live 12でのみ動作し、Suno Premierのサブスクリプションが必要です。",
       "score": 38
@@ -3175,7 +3233,7 @@
       "summary": "",
       "published": "2026-11-16T08:00:00.000Z",
       "source": "조선일보",
-      "sourceId": "gnews-ja-suno",
+      "sourceId": "gnews-ja-aimusic",
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
@@ -3236,7 +3294,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 127,
+      "coverage": 128,
       "score": 38
     },
     {
@@ -3336,7 +3394,7 @@
       "via": "Googleニュース",
       "category": "global",
       "lang": "en",
-      "coverage": 67,
+      "coverage": 68,
       "titleJa": "AI音楽とそのクリエイターを称える新しいアワードショー",
       "score": 18
     },
@@ -3423,7 +3481,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 32,
+      "coverage": 33,
       "titleJa": "Reservoir、SunoとAnthropicに対する著作権訴訟を合わせて2,500曲以上に拡大",
       "summaryJa": "Reservoirは10月に2つのAI企業を最初に訴えました",
       "score": 34
@@ -3555,7 +3613,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 4,
+      "coverage": 5,
       "score": 21
     },
     {
@@ -4282,7 +4340,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 9,
+      "coverage": 10,
       "titleJa": "エルビス・プレスリーの権利者は、そのAIが王の声を模倣していると主張して、スノーを訴えます。Eight Mile Styleは、269曲のEminemの曲について別の訴訟を提起した。",
       "summaryJa": "プレスリーの訴状は、テネシー州のエルビス法が汎用AI音楽ジェネレーターに到達できるかどうかをテストしている。",
       "score": 34
@@ -4358,7 +4416,7 @@
       "via": "Googleニュース",
       "category": "global",
       "lang": "en",
-      "coverage": 84,
+      "coverage": 85,
       "titleJa": "エルビス・プレスリーの著作権所有者がAIミュージックジェネレーターをライセンス、著作権侵害で訴える",
       "score": 25
     },
@@ -4592,7 +4650,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 90,
+      "coverage": 91,
       "titleJa": "エルビスとエミネムの権利所有者がスノを訴えている",
       "summaryJa": "Sunoはさらに別の訴訟に直面しています。エルヴィス・プレスリーの音楽の著作権者のグループとエミネムの最大のレコードのいくつかの出版社は、AI音楽会社がそれらのアーティストを模倣した音楽と歌詞を違法に生成していると主張して訴えている。Presley訴訟の弁護士は、Sunoがテネシー州の",
       "score": 34
@@ -5611,7 +5669,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 41,
+      "coverage": 42,
       "titleJa": "Sunoは、裁判所にJason Isbellの広報権の集団訴訟を却下するよう依頼します。アーティストの名前は音楽ジャンルの「速記」であると主張しています。",
       "summaryJa": "AI音楽会社は、火曜日（ 11月3日）に動議を提出しました",
       "score": 27
@@ -6144,62 +6202,6 @@
       "source": "AV Watch",
       "sourceId": "av-watch",
       "via": null,
-      "category": "jp",
-      "lang": "ja",
-      "coverage": 1,
-      "score": -3
-    },
-    {
-      "id": "d061313ba87fe0ee",
-      "title": "韓国語音源の歌声データベース『Synthesizer V 2 AI Selvi』『Synthesizer V 2 AI Kaion』発売",
-      "url": "https://ascii.jp/elem/000/004/447/4447951/?rss",
-      "summary": "韓国語音源の歌声データベース『Synthesizer V 2 AI Selvi』『Synthesizer V 2 AI Kaion』発売",
-      "published": "2026-11-02T08:07:01.000Z",
-      "source": "ASCII.jp",
-      "sourceId": "ascii",
-      "via": null,
-      "category": "jp",
-      "lang": "ja",
-      "coverage": 1,
-      "score": -3
-    },
-    {
-      "id": "b284f489c8d07f70",
-      "title": "生成AI時代に、「オリジナル」と「カバー」の関係はどのように変わる？｜川田十夢「拡張の教科書」第4回「表記と永遠」",
-      "url": "https://www.snrec.jp/entry/ex/column/tomkawada_AR4",
-      "summary": "開発ユニット「AR三兄弟」の長男としても知られる川田十夢が、生成AIと創作をテーマにした連載の第4回。自身の制作した2曲をもとに、生成AI時代における「オリジナル」と「カバー」の関係を問い直す。川田がナビゲーターを務めるラジオ番組、J-WAVE「SYNCREATE」とのコラボ企画。",
-      "published": "2026-11-02T08:00:20.000Z",
-      "source": "サンレコ",
-      "sourceId": "snrec",
-      "via": null,
-      "category": "jp",
-      "lang": "ja",
-      "coverage": 1,
-      "score": -3
-    },
-    {
-      "id": "d1cad4fef6e7b662",
-      "title": "【AI生成曲紹介】灰色レールに贈る色 MV/ Suno AI #sunoai",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLR1YwcHg2TlZHXzFvLUlGdXBUYkZyWk9hRTNnYzVodEtuTDFSZFlJaFUydHVaV2FBbGRwV00xZzVLR0VvWVVodHZvdkRTSFllUFJqSkZicV83UGpT?oc=5",
-      "summary": "",
-      "published": "2026-11-02T08:00:00.000Z",
-      "source": "YouTube",
-      "sourceId": "gnews-ja-suno",
-      "via": "Googleニュース",
-      "category": "jp",
-      "lang": "ja",
-      "coverage": 1,
-      "score": 6
-    },
-    {
-      "id": "88872258d337467e",
-      "title": "AI音楽が音源チャートのトップに、韓国は静観",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KWkpuWENrNlZYTDhFZXI5TTAtbXFvZk85NVZQcURQNXNEamQxdHRqNGlCSFB6NWJKcmxLa3FQcGNMalp0MFU0MU5XejAyMzRacGFLc2NmS0Zwam8?oc=5",
-      "summary": "",
-      "published": "2026-11-02T08:00:00.000Z",
-      "source": "亜州日報",
-      "sourceId": "gnews-ja-aimusic",
-      "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
