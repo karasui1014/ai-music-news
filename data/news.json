@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-04T03:56:08.263Z",
+  "generatedAt": "2026-12-04T10:28:10.950Z",
   "count": 400,
-  "newCount": 33,
-  "translatedCount": 0,
+  "newCount": 34,
+  "translatedCount": 2,
   "ranking": [
     "e1565a8fca745777",
     "c8fc138652ab66c6",
     "2071722c55b3da91",
-    "e48a409e3107457c",
-    "f053d6b6c2f6dc59",
-    "78cf7ced39cd3124",
     "f66487200d7fdcd9",
-    "c484f7f83cf67ff5",
+    "e48a409e3107457c",
+    "78cf7ced39cd3124",
+    "f053d6b6c2f6dc59",
+    "416aeb2c14055357",
     "6dfa5290230117c3",
     "e532d4eddbe2a792"
   ],
@@ -22,7 +22,7 @@
       "category": "jp",
       "ok": true,
       "fetched": 40,
-      "matched": 34,
+      "matched": 37,
       "error": null
     },
     {
@@ -297,6 +297,21 @@
   ],
   "items": [
     {
+      "id": "416aeb2c14055357",
+      "title": "PRS for Music Joins Koda Copyright Suit Against 'Parasitic' Suno",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCQzVILWhCQTVVTnBaeHZYUkdsV2xBSFlaRk95dGRpNm9pZUVqQ3Rsak9qNks1dXhoc1c4OG9rRjlCbFRnRThkY3ctRlVEdTVzZmhqYk5EQUl3b3R6RFhaSEJSN0dGdnFuWno4UlpfYlFuOVM3eEtXTDFQRDhIUQ?oc=5",
+      "summary": "",
+      "published": "2026-12-04T01:08:58.000Z",
+      "source": "Digital Music News",
+      "sourceId": "gnews-en-aimusic",
+      "via": "Googleニュース",
+      "category": "global",
+      "lang": "en",
+      "coverage": 1,
+      "titleJa": "PRS for Musicが「寄生的な」Sunoに対するKodaの著作権訴訟に参加",
+      "score": 28
+    },
+    {
       "id": "6dfa5290230117c3",
       "title": "アドビ「Premiere」カラーモードは誰でも簡単に使えるのがポイント! 退屈な作業はAIアシスタントにお任せ",
       "url": "https://av.watch.impress.co.jp/docs/news/2160138.html",
@@ -462,8 +477,8 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 3,
-      "score": 31
+      "coverage": 4,
+      "score": 34
     },
     {
       "id": "e1565a8fca745777",
@@ -476,8 +491,8 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 4,
-      "score": 59
+      "coverage": 5,
+      "score": 54
     },
     {
       "id": "019b75375ae6358c",
@@ -492,7 +507,7 @@
       "lang": "en",
       "coverage": 1,
       "titleJa": "セマンティックおよびテンポラルアライメントによるオプティカルフロー誘導型ビデオから音楽への生成",
-      "score": 12
+      "score": 7
     },
     {
       "id": "bd94672f0e416f0c",
@@ -507,7 +522,7 @@
       "lang": "en",
       "coverage": 1,
       "titleJa": "2026年の最高のAIミュージックビデオジェネレーター9選",
-      "score": 12
+      "score": 7
     },
     {
       "id": "2071722c55b3da91",
@@ -520,8 +535,8 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 3,
-      "score": 42
+      "coverage": 4,
+      "score": 50
     },
     {
       "id": "f4b9866486685b1e",
@@ -609,7 +624,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 7,
+      "coverage": 8,
       "score": 51,
       "titleJa": "SunoがホリデーミュージックのAIリミックスをリリース",
       "summaryJa": "Sunoのユーザーは、パブリックドメインの楽曲を使用して、生成AIで「ジングルベル」、「ひいらぎ飾ろう」、「きよしこの夜」などのクリスマス定番曲を新たにアレンジできるようになりました。"
@@ -775,20 +790,6 @@
       "score": 10
     },
     {
-      "id": "0d8541bcec458a90",
-      "title": "TidalのAI楽曲禁止がストリーミングを純粋主義派とリミックス派に二分する｜MTS",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CV1pqamZRZ2tQYUJPSFhEUjRPZm9wWVBkcEFvNTZUdXZSQ2dtQ1VrV2RMbjZKTmFuVXk3blBoQ3czMWctcDYxOU5oR09qQWdMY2JIY2MzSGswdlZGRnc?oc=5",
-      "summary": "",
-      "published": "2026-12-01T11:01:51.000Z",
-      "source": "BigGo ファイナンス",
-      "sourceId": "gnews-ja-aimusic",
-      "via": "Googleニュース",
-      "category": "jp",
-      "lang": "ja",
-      "coverage": 1,
-      "score": 10
-    },
-    {
       "id": "0f0c4b0a2de4c6c0",
       "title": "AI楽曲が韓国「人気歌謡」で1位に、SBS「バーチャルアーティストを排除できない」",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03WlBXMWN6eVFraUNpTTlFc3gxbW9BRUw2LUIybjB5c1IzOEhUdk9vUGRES3FrWkJRbkFHYWNaTUpjYW9ZVkVpVkg3SHdyUzA1dW55Q3N4eGs4MW1xZWRXSG0wbXAyYmVMMVd6Q0tiYmRUSUJV?oc=5",
@@ -800,7 +801,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 10
+      "score": 6
     },
     {
       "id": "f053d6b6c2f6dc59",
@@ -813,8 +814,8 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 10,
-      "score": 34
+      "coverage": 11,
+      "score": 30
     },
     {
       "id": "588910877d1c0dca",
@@ -828,7 +829,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 11
+      "score": 7
     },
     {
       "id": "95d3d1869bfb3e8a",
@@ -842,7 +843,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 11
+      "score": 7
     },
     {
       "id": "656695d5a70d17b0",
@@ -856,7 +857,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 10
+      "score": 6
     },
     {
       "id": "4109f84d8483e5de",
@@ -870,7 +871,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 19
+      "score": 15
     },
     {
       "id": "3b7a6b48f9da89ef",
@@ -884,7 +885,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 19
+      "score": 15
     },
     {
       "id": "4415b90561a1ac6d",
@@ -906,6 +907,20 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yeFlqS0s2UGFVQjg1SzlHRDFPQjhTZ2h0eGhTUUhDRmlOXy1kVUswQnFnenkxd3ViVDhsTmZfNFBndWg3bkFRMG14MGdnbkRiaXJtN00yalJPQQ?oc=5",
       "summary": "",
       "published": "2026-11-30T17:08:00.000Z",
+      "source": "BigGo ファイナンス",
+      "sourceId": "gnews-ja-aimusic",
+      "via": "Googleニュース",
+      "category": "jp",
+      "lang": "ja",
+      "coverage": 1,
+      "score": 6
+    },
+    {
+      "id": "0d8541bcec458a90",
+      "title": "TidalのAI楽曲禁止がストリーミングを純粋主義派とリミックス派に二分する｜MTS",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CV1pqamZRZ2tQYUJPSFhEUjRPZm9wWVBkcEFvNTZUdXZSQ2dtQ1VrV2RMbjZKTmFuVXk3blBoQ3czMWctcDYxOU5oR09qQWdMY2JIY2MzSGswdlZGRnc?oc=5",
+      "summary": "",
+      "published": "2026-11-30T16:12:12.000Z",
       "source": "BigGo ファイナンス",
       "sourceId": "gnews-ja-aimusic",
       "via": "Googleニュース",
@@ -1042,7 +1057,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 18,
+      "coverage": 20,
       "score": 30
     },
     {
@@ -1220,7 +1235,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 20
+      "score": 11
     },
     {
       "id": "55dff5059de7a8c0",
@@ -1234,7 +1249,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 6
+      "score": -3
     },
     {
       "id": "b45b56b89f537671",
@@ -1395,7 +1410,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 26,
+      "coverage": 27,
       "score": 30
     },
     {
@@ -1650,7 +1665,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 64,
+      "coverage": 66,
       "score": 39
     },
     {
@@ -1722,7 +1737,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 29,
+      "coverage": 30,
       "score": 39
     },
     {
@@ -1736,7 +1751,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 44,
+      "coverage": 45,
       "score": 39
     },
     {
@@ -1781,21 +1796,6 @@
       "lang": "ja",
       "coverage": 26,
       "score": 21
-    },
-    {
-      "id": "e941ff1a4c9bea12",
-      "title": "Tidal Is the First Streaming Service to Ban AI Music",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQmhYMnVFVFRfeW1QTmNnV19tdFhheGg1UkhuY3B5RFhkb3hoOENXcktwSGpJajlmelJ2RmRhWTZBTTdvWFNnb1FmT2MzVURET29ieVZZVm5uUjhRVnlfRU42cmQ1YkVBMzhKVHltMFBybUpuMEZwVjN0SjdRZkROWV8zUQ?oc=5",
-      "summary": "",
-      "published": "2026-11-24T21:20:28.000Z",
-      "source": "Rolling Stone",
-      "sourceId": "gnews-en-aimusic",
-      "via": "Googleニュース",
-      "category": "global",
-      "lang": "en",
-      "coverage": 1,
-      "titleJa": "TidalがAI音楽を禁止する初のストリーミングサービスに",
-      "score": -6
     },
     {
       "id": "2e367701f06df724",
@@ -2071,6 +2071,21 @@
       "lang": "ja",
       "coverage": 1,
       "score": -3
+    },
+    {
+      "id": "e941ff1a4c9bea12",
+      "title": "Tidal Is the First Streaming Service to Ban AI Music",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQmhYMnVFVFRfeW1QTmNnV19tdFhheGg1UkhuY3B5RFhkb3hoOENXcktwSGpJajlmelJ2RmRhWTZBTTdvWFNnb1FmT2MzVURET29ieVZZVm5uUjhRVnlfRU42cmQ1YkVBMzhKVHltMFBybUpuMEZwVjN0SjdRZkROWV8zUQ?oc=5",
+      "summary": "",
+      "published": "2026-11-24T08:00:00.000Z",
+      "source": "Rolling Stone",
+      "sourceId": "gnews-en-aimusic",
+      "via": "Googleニュース",
+      "category": "global",
+      "lang": "en",
+      "coverage": 1,
+      "titleJa": "TidalがAI音楽を禁止する初のストリーミングサービスに",
+      "score": -6
     },
     {
       "id": "ed261166b351ab5f",
@@ -2795,7 +2810,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 73,
+      "coverage": 74,
       "score": 41
     },
     {
@@ -2809,7 +2824,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 55,
+      "coverage": 56,
       "titleJa": "UMGとソニーが、Sunoの訴訟でディストリビューターがAI検出文書を提出した後、DistroKidに対する召喚状請求を撤回",
       "summaryJa": "レーベルは、AI生成とフラグ付けされたDistroKidの楽曲の数、Sunoに帰属された楽曲の数、およびそれらの楽曲がどれだけの収益を上げたかに関するデータを求めていました。",
       "score": 27
@@ -2994,6 +3009,21 @@
       "score": -3
     },
     {
+      "id": "2426d8b392252110",
+      "title": "Support Small Artists, Avoid AI Music",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMRldRRmR1eGlyRGVYT3JrX2U3TG55Vk9hektwcENTb1NTeF9LWUhkNTg5UGxqNmJRUG5DUy1zUDJaUkZLdWZwLUI4SVJfM3dCRVk5clRpVnZrWW94cDRvSW5kdU1BY2JrX1BLVHcyTUFwUUk?oc=5",
+      "summary": "",
+      "published": "2026-11-18T08:00:00.000Z",
+      "source": "The Hoya",
+      "sourceId": "gnews-en-aimusic",
+      "via": "Googleニュース",
+      "category": "global",
+      "lang": "en",
+      "coverage": 1,
+      "titleJa": "小規模なアーティストを支援し、AI音楽を避ける",
+      "score": -6
+    },
+    {
       "id": "005a5395dbe5fc2d",
       "title": "AIで作った曲にMVも生成 AI音楽のSunoが新機能「Visuals」を公開",
       "url": "https://japan.cnet.com/article/35255083/",
@@ -3004,7 +3034,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 116,
+      "coverage": 118,
       "score": 41
     },
     {
@@ -3018,7 +3048,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 47,
+      "coverage": 48,
       "titleJa": "DistroKid、Sunoの著作権訴訟を受けてUMGとSonyにAIアップロードデータを提出。当初は拒否",
       "summaryJa": "大手DIYディストリビューターは、UMGとSonyがコンプライアンスを強制するために法的措置を講じた後、データを請求する召喚状に応じました。",
       "score": 34
@@ -3048,7 +3078,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 40,
+      "coverage": 41,
       "titleJa": "Sunoが、MiniMaxのモデルをベースにしたAIミュージックビデオツールをリリース。MiniMaxは、ディズニーやその他のハリウッドスタジオから訴えられている中国のAI企業",
       "summaryJa": "「ビジュアル」は、Sunoのプラットフォームで作成された楽曲に添える動画や画像を生成します",
       "score": 38
@@ -3112,7 +3142,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 61,
+      "coverage": 62,
       "titleJa": "各音楽聴取プラットフォームがAI音楽をどのように扱っているか（更新中）",
       "summaryJa": "BandcampのAI音楽の全面禁止からSpotifyの「AIペルソナ」アプローチまで、すべての音楽プラットフォームがAI生成コンテンツの氾濫にどのように対処しているかをご紹介します。",
       "score": 18
@@ -3128,7 +3158,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 39,
+      "coverage": 40,
       "titleJa": "ユニバーサルとソニーが、Sunoによる2件目の訴訟を凍結する動きに異議を唱え、Sunoの最新のAIモデルが少なくとも2028年までは審査を免れる可能性があると警告",
       "summaryJa": "レーベル各社は、6万件を超える録音物の所有権の証明を延期することを申し出ましたが、v6がどのようにトレーニングされたかについての証拠開示を今すぐ開始することを望んでいます。",
       "score": 27
@@ -3265,7 +3295,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 13,
+      "coverage": 14,
       "titleJa": "エルヴィス・プレスリーの権利者がSunoへの訴訟を修正し、著作権を侵害しているとされる100曲以上のAI楽曲を追加",
       "summaryJa": "修正された訴状は現在、著作権侵害を主たる訴因としており、Sunoが訴訟の対象となっている859曲すべてにおいて侵害となるアウトプットを作成したと主張しています。",
       "score": 34
@@ -3313,7 +3343,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 63,
+      "coverage": 64,
       "score": 28
     },
     {
@@ -3351,7 +3381,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdnpHaGdtSS1QSnNMekFIc3daQzJ5UTljaWZiazhKS2h4WlRnXzM0ck5aM1hWUm9RZERtSlhIbENRV1hvS0Rub3ZMX3RoNXJwVDZ5cUpIS19jNG83T3ZyQWNobW5ELUpFcTNDMHJORjNUZVZfekx4dHAwWUN4WFhZQW12LTFpdGlsR2JsRE9UVGJieVlRVVFacWd6ZVhlcE5FbGJrUWJnOGVmZms?oc=5",
       "summary": "",
       "published": "2026-11-17T08:00:00.000Z",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "sourceId": "gnews-en-aimusic",
       "via": "Googleニュース",
       "category": "global",
@@ -3536,7 +3566,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 63,
+      "coverage": 64,
       "titleJa": "Sunoが、AIステムをAbleton Liveにドロップするアプリ「Bridge」をリリース",
       "summaryJa": "リリース時点では、Mac上のAbleton Live 12でのみ動作し、Suno Premierのサブスクリプションが必要です。",
       "score": 38
@@ -3684,7 +3714,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 132,
+      "coverage": 134,
       "score": 38
     },
     {
@@ -3799,7 +3829,7 @@
       "via": "Googleニュース",
       "category": "global",
       "lang": "en",
-      "coverage": 74,
+      "coverage": 75,
       "titleJa": "AI音楽とそのクリエイターを称える新しいアワードショー",
       "score": 18
     },
@@ -3886,7 +3916,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 39,
+      "coverage": 40,
       "titleJa": "Reservoir、SunoとAnthropicに対する著作権訴訟を合わせて2,500曲以上に拡大",
       "summaryJa": "Reservoirは10月に2つのAI企業を最初に訴えました",
       "score": 34
@@ -4018,7 +4048,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 8,
+      "coverage": 9,
       "score": 21
     },
     {
@@ -4745,7 +4775,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 13,
+      "coverage": 14,
       "titleJa": "エルビス・プレスリーの権利者は、そのAIが王の声を模倣していると主張して、スノーを訴えます。Eight Mile Styleは、269曲のEminemの曲について別の訴訟を提起した。",
       "summaryJa": "プレスリーの訴状は、テネシー州のエルビス法が汎用AI音楽ジェネレーターに到達できるかどうかをテストしている。",
       "score": 34
@@ -4821,7 +4851,7 @@
       "via": "Googleニュース",
       "category": "global",
       "lang": "en",
-      "coverage": 91,
+      "coverage": 92,
       "titleJa": "エルビス・プレスリーの著作権所有者がAIミュージックジェネレーターをライセンス、著作権侵害で訴える",
       "score": 25
     },
@@ -5055,7 +5085,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 97,
+      "coverage": 98,
       "titleJa": "エルビスとエミネムの権利所有者がスノを訴えている",
       "summaryJa": "Sunoはさらに別の訴訟に直面しています。エルヴィス・プレスリーの音楽の著作権者のグループとエミネムの最大のレコードのいくつかの出版社は、AI音楽会社がそれらのアーティストを模倣した音楽と歌詞を違法に生成していると主張して訴えている。Presley訴訟の弁護士は、Sunoがテネシー州の",
       "score": 34
@@ -5234,7 +5264,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 34,
+      "coverage": 35,
       "titleJa": "エルヴィス・プレスリーの権利所有者、AIボイスクローニングをめぐるスー・スノ：「エルヴィスのアイデンティティが盗まれた」",
       "summaryJa": "この歌手の伝説的な声は、ユーザーがノックオフボーカルを作成できるようにするためにAI企業に法的責任を負わせることを目的とした最先端の訴訟の中心にあります。",
       "score": 34
@@ -6180,36 +6210,6 @@
       "lang": "ja",
       "coverage": 1,
       "score": -3
-    },
-    {
-      "id": "f166a7569a1ec478",
-      "title": "Suno Pushes to Dismiss Jason Isbell Lawsuit in First Response",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRTJhZHE2Z01zUXVZa09RUElnY3hzU2FpZGlaak54dklwNHZHZ0dCS1QzT2VVbGxNMUUxUXFtV2NZNFVyOEM1VXlwRk5DeVNiWDdxamJORWZaQWFaUzQySUt1QUtJcmlMTnVYVjBpNUNETlg3ZlZ2Wmt4dW1LNDhpdmJRamcxU2pEdXhSdzJrV0VPSEp6eWx4VExFWUZuS2M?oc=5",
-      "summary": "",
-      "published": "2026-11-04T08:00:00.000Z",
-      "source": "Variety",
-      "sourceId": "gnews-en-aimusic",
-      "via": "Googleニュース",
-      "category": "global",
-      "lang": "en",
-      "coverage": 1,
-      "titleJa": "Suno、最初の対応でJason Isbellの訴訟を却下",
-      "score": 3
-    },
-    {
-      "id": "f96f108da5877565",
-      "title": "Suno Seeks to Dismiss Jason Isbell Lawsuit, Argues There’s ‘Nothing Unlawful’ About Invoking Artist Names to Describe Genres",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRTJhZHE2Z01zUXVZa09RUElnY3hzU2FpZGlaak54dklwNHZHZ0dCS1QzT2VVbGxNMUUxUXFtV2NZNFVyOEM1VXlwRk5DeVNiWDdxamJORWZaQWFaUzQySUt1QUtJcmlMTnVYVjBpNUNETlg3ZlZ2Wmt4dW1LNDhpdmJRamcxU2pEdXhSdzJrV0VPSEp6eWx4VExFWUZuS2M?oc=5",
-      "summary": "",
-      "published": "2026-11-04T08:00:00.000Z",
-      "source": "Variety",
-      "sourceId": "gnews-en-aimusic",
-      "via": "Googleニュース",
-      "category": "global",
-      "lang": "en",
-      "coverage": 1,
-      "titleJa": "スノはジェイソン・イズベルの訴訟を却下しようとし、ジャンルを説明するためにアーティスト名を使用することに「違法なことは何もない」と主張",
-      "score": 3
     }
   ]
 }
