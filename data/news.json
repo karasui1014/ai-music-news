@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-05T21:03:28.737Z",
+  "generatedAt": "2026-12-06T01:57:29.961Z",
   "count": 400,
-  "newCount": 37,
-  "translatedCount": 2,
+  "newCount": 38,
+  "translatedCount": 0,
   "ranking": [
     "ad423c58e7facb7b",
     "e1565a8fca745777",
-    "6fe7a085e625c9ad",
-    "2071722c55b3da91",
-    "c8fc138652ab66c6",
     "72c972f2b7aabc4f",
+    "c8fc138652ab66c6",
+    "2071722c55b3da91",
+    "6fe7a085e625c9ad",
+    "2cf920ec70abba83",
     "4415b90561a1ac6d",
     "f66487200d7fdcd9",
-    "c484f7f83cf67ff5",
-    "349efd8cea5485c7"
+    "c484f7f83cf67ff5"
   ],
   "sources": [
     {
@@ -22,7 +22,7 @@
       "category": "jp",
       "ok": true,
       "fetched": 40,
-      "matched": 33,
+      "matched": 34,
       "error": null
     },
     {
@@ -297,6 +297,20 @@
   ],
   "items": [
     {
+      "id": "2cf920ec70abba83",
+      "title": "Sunoで作った曲に付く「AI生成証明書」を開けて試してみた。AI音楽判別自作ツール「Blush」にC2PAの読み取り機能を追加した結果（CloseBox）",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtNVJTZ2RxMVBoMTZzejlvTVZVOHlhWlpzYkVldENUaVF3N2ZqRDZZTzd6cE5RamdnV2VFYUllZUZkM1BSWjNkODAwVWZ0Z1BTNkx0UFl1UmNfM3c4aHpWYzkxelIxY1E?oc=5",
+      "summary": "",
+      "published": "2026-12-05T22:48:56.000Z",
+      "source": "テクノエッジ TechnoEdge",
+      "sourceId": "gnews-ja-suno",
+      "via": "Googleニュース",
+      "category": "jp",
+      "lang": "ja",
+      "coverage": 3,
+      "score": 40
+    },
+    {
       "id": "8f17b3782342a1ea",
       "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
       "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
@@ -311,6 +325,20 @@
       "titleJa": "YouTubeが「完全AI」楽曲のサブスクリプションからの支払いを除外すると発表",
       "summaryJa": "YouTubeは、AI生成音楽の削除や完全な収益化停止には至っていません。",
       "score": 23
+    },
+    {
+      "id": "1e3568e785f160d5",
+      "title": "YouTube、「純AI生成音楽」のサブスク収益分配対象外へ――歌手の音声模倣を自動検知するツールも導入",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55akZOQ1BHOU9USDN5cXRMSE0zcVRHbFVDNW9Ya1BfcUYtaDJ0dEY0bUVRTjl2SWUyZGc4YlVhLVpLVWdGSkVfSkllSXpocGVRSEljMXhoRkZHVFpqeFRjS013cmY0YTZENGtTaHFfWUY?oc=5",
+      "summary": "",
+      "published": "2026-12-05T17:00:08.000Z",
+      "source": "mashdigi.com",
+      "sourceId": "gnews-ja-aimusic",
+      "via": "Googleニュース",
+      "category": "jp",
+      "lang": "ja",
+      "coverage": 1,
+      "score": 15
     },
     {
       "id": "752e64ee93202d70",
@@ -352,8 +380,8 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 3,
-      "score": 31
+      "coverage": 4,
+      "score": 39
     },
     {
       "id": "9108db4502bffa01",
@@ -411,7 +439,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 15
+      "score": 10
     },
     {
       "id": "6fe7a085e625c9ad",
@@ -424,8 +452,8 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 8,
-      "score": 50
+      "coverage": 10,
+      "score": 45
     },
     {
       "id": "20280006ab04ddb1",
@@ -441,7 +469,7 @@
       "coverage": 1,
       "titleJa": "DistroKid、UMGのAIスロップ訴訟は「優れた価値提案」を「妨害」するための策略に過ぎないと主張",
       "summaryJa": "世界最大のDIY音楽配信会社が、法的根拠がないとして訴訟の棄却を求めています。",
-      "score": 12
+      "score": 7
     },
     {
       "id": "0f5369d94e2f8541",
@@ -454,10 +482,10 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 5,
+      "coverage": 6,
       "titleJa": "YouTubeがAI音楽の収益化を停止し、音声のAIディープフェイク検出システムを導入",
       "summaryJa": "YouTubeのワリード・ディアブ氏が、同社のプラットフォームにおけるAIの有害な使用を規制するための新たな取り組みについて、新しいインタビューで説明しています。",
-      "score": 43
+      "score": 38
     },
     {
       "id": "3ddba0e3418d9a46",
@@ -472,7 +500,7 @@
       "lang": "en",
       "coverage": 1,
       "titleJa": "YouTubeがサブスクリプション収益からAI音楽を除外",
-      "score": 12
+      "score": 7
     },
     {
       "id": "d27b6796ad4c1b35",
@@ -487,7 +515,7 @@
       "lang": "en",
       "coverage": 1,
       "titleJa": "AIが音楽を変える中で、アーティストを保護し、報いる方法",
-      "score": 12
+      "score": 7
     },
     {
       "id": "2c055eca6ceb5729",
@@ -502,7 +530,7 @@
       "lang": "en",
       "coverage": 1,
       "titleJa": "YouTubeがプラットフォーム全体でAI生成音楽の収益化を停止し、音声ディープフェイクを検出するツールを導入",
-      "score": 19
+      "score": 14
     },
     {
       "id": "349efd8cea5485c7",
@@ -790,7 +818,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 10,
+      "coverage": 11,
       "score": 34
     },
     {
@@ -804,7 +832,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 10,
+      "coverage": 11,
       "score": 54
     },
     {
@@ -848,8 +876,8 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 3,
-      "score": 43
+      "coverage": 6,
+      "score": 47
     },
     {
       "id": "2071722c55b3da91",
@@ -862,8 +890,8 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 10,
-      "score": 50
+      "coverage": 11,
+      "score": 46
     },
     {
       "id": "f4b9866486685b1e",
@@ -879,7 +907,7 @@
       "coverage": 1,
       "titleJa": "テイラー・スウィフトがAIについて語る：「自分の音楽を守るために必要なことは何でもする」",
       "summaryJa": "The Hollywood Reporterの表紙を飾った貴重なインタビューで、世界で最も有名なアーティストの一人が音楽業界におけるAIの立場について語りました。",
-      "score": 7
+      "score": 3
     },
     {
       "id": "835e79af6a8f8403",
@@ -979,7 +1007,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 14,
+      "coverage": 15,
       "score": 47,
       "titleJa": "SunoがホリデーミュージックのAIリミックスをリリース",
       "summaryJa": "Sunoのユーザーは、パブリックドメインの楽曲を使用して、生成AIで「ジングルベル」、「ひいらぎ飾ろう」、「きよしこの夜」などのクリスマス定番曲を新たにアレンジできるようになりました。"
@@ -1067,7 +1095,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 12,
+      "coverage": 13,
       "score": 30
     },
     {
@@ -1212,7 +1240,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 17,
+      "coverage": 18,
       "score": 30
     },
     {
@@ -1296,7 +1324,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 6,
+      "coverage": 8,
       "score": 40
     },
     {
@@ -1469,7 +1497,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 30,
+      "coverage": 31,
       "score": 30
     },
     {
@@ -1512,7 +1540,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 6
+      "score": -3
     },
     {
       "id": "4d6adc38e0609ae8",
@@ -1836,7 +1864,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 33,
+      "coverage": 34,
       "score": 30
     },
     {
@@ -3236,7 +3264,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 80,
+      "coverage": 81,
       "score": 41
     },
     {
@@ -3250,7 +3278,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 62,
+      "coverage": 63,
       "titleJa": "UMGとソニーが、Sunoの訴訟でディストリビューターがAI検出文書を提出した後、DistroKidに対する召喚状請求を撤回",
       "summaryJa": "レーベルは、AI生成とフラグ付けされたDistroKidの楽曲の数、Sunoに帰属された楽曲の数、およびそれらの楽曲がどれだけの収益を上げたかに関するデータを求めていました。",
       "score": 27
@@ -3460,7 +3488,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 129,
+      "coverage": 131,
       "score": 41
     },
     {
@@ -3474,7 +3502,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 54,
+      "coverage": 55,
       "titleJa": "DistroKid、Sunoの著作権訴訟を受けてUMGとSonyにAIアップロードデータを提出。当初は拒否",
       "summaryJa": "大手DIYディストリビューターは、UMGとSonyがコンプライアンスを強制するために法的措置を講じた後、データを請求する召喚状に応じました。",
       "score": 34
@@ -3504,7 +3532,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 45,
+      "coverage": 46,
       "titleJa": "Sunoが、MiniMaxのモデルをベースにしたAIミュージックビデオツールをリリース。MiniMaxは、ディズニーやその他のハリウッドスタジオから訴えられている中国のAI企業",
       "summaryJa": "「ビジュアル」は、Sunoのプラットフォームで作成された楽曲に添える動画や画像を生成します",
       "score": 38
@@ -3568,7 +3596,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 68,
+      "coverage": 69,
       "titleJa": "各音楽聴取プラットフォームがAI音楽をどのように扱っているか（更新中）",
       "summaryJa": "BandcampのAI音楽の全面禁止からSpotifyの「AIペルソナ」アプローチまで、すべての音楽プラットフォームがAI生成コンテンツの氾濫にどのように対処しているかをご紹介します。",
       "score": 18
@@ -3584,7 +3612,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 46,
+      "coverage": 47,
       "titleJa": "ユニバーサルとソニーが、Sunoによる2件目の訴訟を凍結する動きに異議を唱え、Sunoの最新のAIモデルが少なくとも2028年までは審査を免れる可能性があると警告",
       "summaryJa": "レーベル各社は、6万件を超える録音物の所有権の証明を延期することを申し出ましたが、v6がどのようにトレーニングされたかについての証拠開示を今すぐ開始することを望んでいます。",
       "score": 27
@@ -3721,7 +3749,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 20,
+      "coverage": 21,
       "titleJa": "エルヴィス・プレスリーの権利者がSunoへの訴訟を修正し、著作権を侵害しているとされる100曲以上のAI楽曲を追加",
       "summaryJa": "修正された訴状は現在、著作権侵害を主たる訴因としており、Sunoが訴訟の対象となっている859曲すべてにおいて侵害となるアウトプットを作成したと主張しています。",
       "score": 34
@@ -3769,7 +3797,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 70,
+      "coverage": 71,
       "score": 28
     },
     {
@@ -3992,7 +4020,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 70,
+      "coverage": 71,
       "titleJa": "Sunoが、AIステムをAbleton Liveにドロップするアプリ「Bridge」をリリース",
       "summaryJa": "リリース時点では、Mac上のAbleton Live 12でのみ動作し、Suno Premierのサブスクリプションが必要です。",
       "score": 38
@@ -4255,7 +4283,7 @@
       "via": "Googleニュース",
       "category": "global",
       "lang": "en",
-      "coverage": 81,
+      "coverage": 82,
       "titleJa": "AI音楽とそのクリエイターを称える新しいアワードショー",
       "score": 18
     },
@@ -4342,7 +4370,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 46,
+      "coverage": 47,
       "titleJa": "Reservoir、SunoとAnthropicに対する著作権訴訟を合わせて2,500曲以上に拡大",
       "summaryJa": "Reservoirは10月に2つのAI企業を最初に訴えました",
       "score": 34
@@ -5201,7 +5229,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 17,
+      "coverage": 18,
       "titleJa": "エルビス・プレスリーの権利者は、そのAIが王の声を模倣していると主張して、スノーを訴えます。Eight Mile Styleは、269曲のEminemの曲について別の訴訟を提起した。",
       "summaryJa": "プレスリーの訴状は、テネシー州のエルビス法が汎用AI音楽ジェネレーターに到達できるかどうかをテストしている。",
       "score": 34
@@ -5277,7 +5305,7 @@
       "via": "Googleニュース",
       "category": "global",
       "lang": "en",
-      "coverage": 98,
+      "coverage": 99,
       "titleJa": "エルビス・プレスリーの著作権所有者がAIミュージックジェネレーターをライセンス、著作権侵害で訴える",
       "score": 25
     },
@@ -5511,7 +5539,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 104,
+      "coverage": 105,
       "titleJa": "エルビスとエミネムの権利所有者がスノを訴えている",
       "summaryJa": "Sunoはさらに別の訴訟に直面しています。エルヴィス・プレスリーの音楽の著作権者のグループとエミネムの最大のレコードのいくつかの出版社は、AI音楽会社がそれらのアーティストを模倣した音楽と歌詞を違法に生成していると主張して訴えている。Presley訴訟の弁護士は、Sunoがテネシー州の",
       "score": 34
@@ -5690,7 +5718,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 40,
+      "coverage": 41,
       "titleJa": "エルヴィス・プレスリーの権利所有者、AIボイスクローニングをめぐるスー・スノ：「エルヴィスのアイデンティティが盗まれた」",
       "summaryJa": "この歌手の伝説的な声は、ユーザーがノックオフボーカルを作成できるようにするためにAI企業に法的責任を負わせることを目的とした最先端の訴訟の中心にあります。",
       "score": 34
@@ -6180,36 +6208,6 @@
       "titleJa": "AI生成された初の映画が劇場に登場：クリップを見る",
       "summaryJa": "星は神々は贈り物をしないキャラクターの声を出しますが、ビジュアルは完全に人工知能によって生成されました。",
       "score": 5
-    },
-    {
-      "id": "7ce127c2878d3730",
-      "title": "KARASU（旧・東京ボーちゃん） (@tnJu0QtohKARAyC) on X",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1tZGpmNEJheUZpRHZZdWU3RXpIUGRHMkVRckExdDJuSktIOHpHcVNQSXV6YllJU3hvWng4?oc=5",
-      "summary": "",
-      "published": "2026-11-05T19:13:16.000Z",
-      "source": "Howl.Link",
-      "sourceId": "gnews-ja-suno",
-      "via": "Googleニュース",
-      "category": "jp",
-      "lang": "ja",
-      "coverage": 1,
-      "score": -3
-    },
-    {
-      "id": "441ca8a0756569a0",
-      "title": "From Ticketing To Vocals, The ‘Mind-Blowing’ Ways Concerts Are Using AI",
-      "url": "https://www.billboard.com/pro/artificial-intelligence-concerts-marketing-production/",
-      "summary": "Whether aiding in concert discovery or simply making shows sound a lot better, new AI tools are helping live thrive.",
-      "published": "2026-11-05T17:01:39.000Z",
-      "source": "Billboard",
-      "sourceId": "billboard",
-      "via": null,
-      "category": "global",
-      "lang": "en",
-      "coverage": 1,
-      "titleJa": "チケットからボーカルまで、コンサートがAIを使用している「心を揺さぶる」方法",
-      "summaryJa": "コンサートの発見を支援するか、単にショーをより良く聞こえるようにするかにかかわらず、新しいAIツールはライブの繁栄を助けています。",
-      "score": -6
     }
   ]
 }
