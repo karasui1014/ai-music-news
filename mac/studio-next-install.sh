@@ -102,9 +102,38 @@ if ! run_via_launchd; then
 fi
 echo '✅ 3/3 Safari を動かせました'
 
+# コメントの見張り（1日5回。コメントがついたら Mac の通知とデスクトップのメモで知らせる）
+curl -fsSL "$BASE/studio-next-comments.sh" -o "$DIR/studio-next-comments.sh"
+chmod 700 "$DIR/studio-next-comments.sh"
+CPLIST="$HOME/Library/LaunchAgents/com.karasui.studionext-comments.plist"
+cat > "$CPLIST" <<EOF
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.karasui.studionext-comments</string>
+  <key>ProgramArguments</key>
+  <array><string>/bin/bash</string><string>$DIR/studio-next-comments.sh</string></array>
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict><key>Hour</key><integer>9</integer><key>Minute</key><integer>30</integer></dict>
+    <dict><key>Hour</key><integer>12</integer><key>Minute</key><integer>30</integer></dict>
+    <dict><key>Hour</key><integer>15</integer><key>Minute</key><integer>30</integer></dict>
+    <dict><key>Hour</key><integer>18</integer><key>Minute</key><integer>30</integer></dict>
+    <dict><key>Hour</key><integer>22</integer><key>Minute</key><integer>30</integer></dict>
+  </array>
+  <key>StandardOutPath</key><string>/dev/null</string>
+  <key>StandardErrorPath</key><string>$HOME/Library/Logs/studio-next-comments.err</string>
+</dict>
+</plist>
+EOF
+launchctl bootout "gui/$(id -u)/com.karasui.studionext-comments" 2>/dev/null || true
+launchctl bootstrap "gui/$(id -u)" "$CPLIST"
+
 echo ''
 echo '🎉 設定がすべて終わりました！'
 echo '   毎日 21:00 に、ツール紹介を1つ投稿します。'
+echo '   コメントがついたら、Mac の通知でお知らせします。'
 echo ''
 
 # 4) 今すぐ1回投稿してみるか
