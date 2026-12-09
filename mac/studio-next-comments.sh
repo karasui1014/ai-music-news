@@ -3,7 +3,7 @@
 #
 # - history.tsv にある、ここ30日のノートを1つずつ見に行く（Substack の公開API。ログイン不要）
 # - カラスイさん本人以外のコメントで、まだ知らせていないものがあれば
-#     ・Mac の通知を出す
+#     ・Discord のボット（チロル）から、カラスイさんに DM を送る（送れないときだけ Mac に音なしの通知）
 #     ・~/Desktop/スタジオネクストのコメント.md に、名前・本文・リンクを書き足す
 # - 知らせたコメントのIDは $DIR/seen-comments に残し、同じものを2回知らせない
 #
@@ -15,6 +15,7 @@ DIR="${SN_DIR:-$HOME/Library/Application Support/studio-next}"
 LOG="${SN_LOG:-$HOME/Library/Logs/studio-next.log}"
 OUT="${SN_OUT:-$HOME/Desktop/スタジオネクストのコメント.md}"
 SELF_ID=498038083   # カラスイさんの Substack ユーザーID（自分の返信は知らせない）
+DISCORD_USER=1390118838842032138   # 知らせる相手（カラスイさんの Discord ユーザーID）
 DAYS=${SN_DAYS:-30}
 
 log() { echo "$(date '+%Y-%m-%d %H:%M:%S') [コメント確認] $*" >> "$LOG"; }
@@ -22,10 +23,11 @@ log() { echo "$(date '+%Y-%m-%d %H:%M:%S') [コメント確認] $*" >> "$LOG"; }
 [ -f "$DIR/history.tsv" ] || exit 0
 curl -s -o /dev/null --max-time 10 https://substack.com || { log "つながらないので今回は見送り"; exit 0; }
 
-result=$(/usr/bin/python3 - "$DIR" "$OUT" "$SELF_ID" "$DAYS" <<'PY'
+result=$(DISCORD_USER="$DISCORD_USER" /usr/bin/python3 - "$DIR" "$OUT" "$SELF_ID" "$DAYS" <<'PY'
 import json, os, sys, time, datetime, urllib.request
 
 d, out, self_id, days = sys.argv[1], sys.argv[2], int(sys.argv[3]), int(sys.argv[4])
+DISCORD_USER = os.environ.get("DISCORD_USER", "")
 seen_path = os.path.join(d, "seen-comments")
 seen = set(open(seen_path).read().split()) if os.path.exists(seen_path) else set()
 first_run = not os.path.exists(seen_path)
@@ -102,12 +104,48 @@ if new:
             f.write(f"- コメント：{n['url']}\n\n")
             f.write("> " + n["body"].replace("\n", "\n> ") + "\n\n")
 
-# 1行目：件数、2行目：通知に出す一言
+# Discord のボット（チロル）から、カラスイさんへ DM で知らせる
+def discord_dm(text):
+    env = os.path.expanduser("~/.claude/channels/discord/.env")
+    if not os.path.exists(env):
+        return False
+    token = ""
+    for line in open(env):
+        if line.startswith("DISCORD_BOT_TOKEN="):
+            token = line.split("=", 1)[1].strip().strip('"')
+    if not token:
+        return False
+    def call(url, payload):
+        req = urllib.request.Request(url, data=json.dumps(payload).encode(), method="POST", headers={
+            "Authorization": "Bot " + token, "Content-Type": "application/json",
+            "User-Agent": "DiscordBot (studio-next, 1.0)"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return json.load(r)
+    try:
+        ch = call("https://discord.com/api/v10/users/@me/channels", {"recipient_id": DISCORD_USER})
+        for i in range(0, len(text), 1900):   # 1通は2000字まで
+            call(f"https://discord.com/api/v10/channels/{ch['id']}/messages",
+                 {"content": text[i:i + 1900], "flags": 4})   # 4 = リンクのプレビューを出さない
+        return True
+    except Exception:
+        return False
+
+sent = False
+if new:
+    parts = [f"💬 スタジオネクストのノートにコメントが{len(new)}件つきました！"]
+    for n in new:
+        body = n["body"] if len(n["body"]) <= 300 else n["body"][:300] + "…"
+        parts.append(f"\n**{n['name']}さん**（{n['date']}）\n【{n['tool']}】のノートへ\n> " +
+                     body.replace("\n", "\n> ") + f"\n返信はこちら → {n['url']}")
+    sent = discord_dm("\n".join(parts))
+
+# 1行目：件数、2行目：通知に出す一言、3行目：Discord に送れたか
 print(len(new))
 if new:
     n = new[0]
     body = n["body"].replace("\n", " ").replace('"', "'")
     print(f"{n['name']}さん：{body[:40]}")
+    print("discord-ok" if sent else "discord-ng")
 PY
 )
 
@@ -117,7 +155,13 @@ if [ -n "$count" ] && [ "$count" -gt 0 ] 2>/dev/null; then
   log "💬 新しいコメント ${count}件"
   if [ "$count" -gt 1 ]; then title="💬 コメントが${count}件つきました"; else title="💬 コメントがつきました"; fi
   msg=${msg//\\/}
-  osascript -e "display notification \"$msg\" with title \"$title\" subtitle \"デスクトップの「スタジオネクストのコメント.md」に書きました\" sound name \"Glass\"" >/dev/null 2>&1 || true
+  if echo "$result" | grep -q '^discord-ok$'; then
+    log "Discord に DM しました"
+  else
+    # Discord に送れなかったときだけ、Mac に音なしの通知を出す
+    log "Discord に送れなかったので Mac に通知"
+    osascript -e "display notification \"$msg\" with title \"$title\" subtitle \"デスクトップの「スタジオネクストのコメント.md」に書きました\"" >/dev/null 2>&1 || true
+  fi
 else
   log "新しいコメントなし"
 fi
