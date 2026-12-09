@@ -3,7 +3,8 @@
 #
 # - history.tsv にある、ここ30日のノートを1つずつ見に行く（Substack の公開API。ログイン不要）
 # - カラスイさん本人以外のコメントで、まだ知らせていないものがあれば
-#     ・Discord のボット（チロル）から、カラスイさんに DM を送る（送れないときだけ Mac に音なしの通知）
+#     ・お知らせは Claude Duet が受け持つ（Duet が @karasui のノートを見回る）。ここでは通知しない
+#       （NOTIFY_DISCORD=1 のときだけ、Discord のボット「チロル」から DM する）
 #     ・~/Desktop/スタジオネクストのコメント.md に、名前・本文・リンクを書き足す
 # - 知らせたコメントのIDは $DIR/seen-comments に残し、同じものを2回知らせない
 #
@@ -23,7 +24,7 @@ log() { echo "$(date '+%Y-%m-%d %H:%M:%S') [コメント確認] $*" >> "$LOG"; }
 [ -f "$DIR/history.tsv" ] || exit 0
 curl -s -o /dev/null --max-time 10 https://substack.com || { log "つながらないので今回は見送り"; exit 0; }
 
-result=$(DISCORD_USER="$DISCORD_USER" /usr/bin/python3 - "$DIR" "$OUT" "$SELF_ID" "$DAYS" <<'PY'
+result=$(DISCORD_USER="$DISCORD_USER" NOTIFY_DISCORD="${NOTIFY_DISCORD:-0}" /usr/bin/python3 - "$DIR" "$OUT" "$SELF_ID" "$DAYS" <<'PY'
 import json, os, sys, time, datetime, urllib.request
 
 d, out, self_id, days = sys.argv[1], sys.argv[2], int(sys.argv[3]), int(sys.argv[4])
@@ -137,7 +138,10 @@ if new:
         body = n["body"] if len(n["body"]) <= 300 else n["body"][:300] + "…"
         parts.append(f"\n**{n['name']}さん**（{n['date']}）\n【{n['tool']}】のノートへ\n> " +
                      body.replace("\n", "\n> ") + f"\n返信はこちら → {n['url']}")
-    sent = discord_dm("\n".join(parts))
+    # 12/09 カラスイさん「Discordではなく Claude Duet で知らせて」→ Duet が見張るので、ここでは送らない。
+    # Discord に戻すときは NOTIFY_DISCORD=1 で動かす。
+    if os.environ.get("NOTIFY_DISCORD") == "1":
+        sent = discord_dm("\n".join(parts))
 
 # 1行目：件数、2行目：通知に出す一言、3行目：Discord に送れたか
 print(len(new))
@@ -158,9 +162,7 @@ if [ -n "$count" ] && [ "$count" -gt 0 ] 2>/dev/null; then
   if echo "$result" | grep -q '^discord-ok$'; then
     log "Discord に DM しました"
   else
-    # Discord に送れなかったときだけ、Mac に音なしの通知を出す
-    log "Discord に送れなかったので Mac に通知"
-    osascript -e "display notification \"$msg\" with title \"$title\" subtitle \"デスクトップの「スタジオネクストのコメント.md」に書きました\"" >/dev/null 2>&1 || true
+    log "デスクトップのメモに書きました（お知らせは Claude Duet から）"
   fi
 else
   log "新しいコメントなし"

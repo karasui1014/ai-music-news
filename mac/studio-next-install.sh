@@ -102,7 +102,7 @@ if ! run_via_launchd; then
 fi
 echo '✅ 3/3 Safari を動かせました'
 
-# コメントの見張り（1日5回。コメントがついたら Discord の DM とデスクトップのメモで知らせる）
+# コメントの見張り（1日5回。コメントをデスクトップのメモに書く。お知らせは Claude Duet が受け持つ）
 curl -fsSL "$BASE/studio-next-comments.sh" -o "$DIR/studio-next-comments.sh"
 chmod 700 "$DIR/studio-next-comments.sh"
 CPLIST="$HOME/Library/LaunchAgents/com.karasui.studionext-comments.plist"
@@ -133,7 +133,7 @@ launchctl bootstrap "gui/$(id -u)" "$CPLIST"
 echo ''
 echo '🎉 設定がすべて終わりました！'
 echo '   毎日 21:00 に、ツール紹介を1つ投稿します。'
-echo '   コメントがついたら、Discord のチロルから DM でお知らせします。'
+echo '   コメントはデスクトップのメモに書きます（お知らせは Claude Duet から）。'
 echo ''
 
 # 4) 今すぐ1回投稿してみるか
