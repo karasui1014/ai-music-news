@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-11T06:19:24.351Z",
+  "generatedAt": "2026-12-11T10:42:13.390Z",
   "count": 400,
   "newCount": 38,
-  "translatedCount": 0,
+  "translatedCount": 1,
   "ranking": [
     "d9ee424f078cb041",
-    "ad423c58e7facb7b",
     "b1f4eeccc71322d8",
     "ba22388933162b90",
     "2cf920ec70abba83",
-    "94a1f0516aa1ca3b",
     "90f61459b83bfcb0",
+    "94a1f0516aa1ca3b",
     "95e1a91183a33228",
     "1723bae180fc508b",
-    "76b3fd27c03f57b4"
+    "76b3fd27c03f57b4",
+    "79963454e2fa1d24"
   ],
   "sources": [
     {
@@ -202,7 +202,7 @@
       "category": "jp",
       "ok": true,
       "fetched": 30,
-      "matched": 1,
+      "matched": 2,
       "error": null
     },
     {
@@ -296,6 +296,20 @@
     }
   ],
   "items": [
+    {
+      "id": "79963454e2fa1d24",
+      "title": "AI演奏合成ソフト・Instrument Xに新たな弦楽器データベースが登場。ヴァイオリン×2／ヴィオラ／チェロの4製品、コレクション版も販売",
+      "url": "https://www.snrec.jp/entry/2026/12/11/170000",
+      "summary": "Dreamtonicsが開発したAI演奏合成ソフトウェア・Instrument X用の新たな弦楽器データベース、Instrument X ヴァイオリン vol.2、ヴァイオリン vol.3、ヴィオラ vol.2、チェロ vol.2と、これら4製品をまとめて収録したInstrument X Strings Collection vol.2が発売された。いずれもダウンロード販売で、価格は単体版が各17,600円、Strings Collection vol.2が47,300円。Strings Collection vol.2は、既発のストリングス製品を使用しているユーザーに向けた優待版（26,400円）も用意される。現在は販売元・AHSの運営するダウンロードサイトで購入でき、各種ダウンロードサイトでも順次販売を予定している。",
+      "published": "2026-12-11T08:00:00.000Z",
+      "source": "サンレコ",
+      "sourceId": "snrec",
+      "via": null,
+      "category": "jp",
+      "lang": "ja",
+      "coverage": 1,
+      "score": 26
+    },
     {
       "id": "b726ef9ac0c15088",
       "title": "ボーカル消してカラオケ、ドラム消して練習。JBLのAIスピーカーが万能すぎ",
@@ -401,7 +415,7 @@
       "coverage": 1,
       "titleJa": "ディストリビューターはAI音楽にどのように取り組んでいますか？3社に尋ねてみました",
       "summaryJa": "AIが生成した膨大な量の音楽がストリーミングサービスに押し寄せている。Deezerによると、1日あたり約9万曲にのぼるという。",
-      "score": 12
+      "score": 7
     },
     {
       "id": "0f32f8e977470374",
@@ -415,7 +429,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 24
+      "score": 19
     },
     {
       "id": "5b2e221db1331142",
@@ -429,7 +443,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 26
+      "score": 21
     },
     {
       "id": "2d778e5c021eadce",
@@ -443,7 +457,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 24
+      "score": 19
     },
     {
       "id": "d404ceecb29516c0",
@@ -518,7 +532,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 6,
+      "coverage": 7,
       "titleJa": "Sunoが、ジェイソン・イスベルとザ・チックスの集団訴訟の拡大を却下するよう裁判所に要請。これは「影の州法知的財産権制度」を生み出すことになる、と主張",
       "summaryJa": "Sunoによると、20人の原告は、すでにレーベルや出版社を通じてライセンス供与済みの楽曲に対して、州法に基づく拒否権を求めているとのことです。",
       "score": 40
@@ -609,7 +623,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 20,
+      "coverage": 22,
       "score": 61
     },
     {
@@ -656,7 +670,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 37
+      "score": 33
     },
     {
       "id": "67d52d7cae002e5e",
@@ -669,8 +683,8 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 36,
-      "score": 43
+      "coverage": 40,
+      "score": 39
     },
     {
       "id": "20ad2f0590a27900",
@@ -684,7 +698,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 19
+      "score": 15
     },
     {
       "id": "2a312ea7e32e9c10",
@@ -699,7 +713,7 @@
       "lang": "en",
       "coverage": 1,
       "titleJa": "BMGとSunoがAI音楽モデルのライセンス契約を締結",
-      "score": 16
+      "score": 12
     },
     {
       "id": "a88d9d3c5f75b355",
@@ -726,7 +740,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 12,
+      "coverage": 13,
       "score": 30
     },
     {
@@ -871,7 +885,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 15,
+      "coverage": 16,
       "titleJa": "Sunoは、新しいレーベルでAI生成音楽の定義を見直したいと考えています",
       "summaryJa": "新しいラベルは、作成プロセスにおいてAIが使用されなかった、または最小限しか使用されなかったことを示すものではありません。",
       "score": 36
@@ -887,7 +901,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 11,
+      "coverage": 12,
       "titleJa": "Sunoは今後数週間以内に「ライナーノーツ」と「人間による作曲」のバッジを追加予定",
       "summaryJa": "Sunoは、YouTubeが完全にAIで生成された音楽の収益化を停止する動きを全面的に支持していると述べています。関連：Sunoはいくつかの新機能を発表する予定です。この投稿はMusic Allyによるものです。",
       "score": 47
@@ -903,7 +917,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 11,
+      "coverage": 12,
       "titleJa": "意外な展開：Sunoが、AI生成音楽を100%収益化停止とするYouTubeの動きを支持",
       "summaryJa": "Sunoの投稿には、「意図の低い音楽の収益化を停止することが、音楽エコシステムにとって有益である理由」というサブタイトルがついています。",
       "score": 43
@@ -1130,7 +1144,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 16,
+      "coverage": 17,
       "score": 41
     },
     {
@@ -1144,7 +1158,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 16,
+      "coverage": 17,
       "score": 30
     },
     {
@@ -1214,7 +1228,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 19,
+      "coverage": 20,
       "titleJa": "YouTubeがAI音楽の収益化を停止",
       "summaryJa": "YouTubeは、自社のプラットフォーム全体でAIが生成した音楽の収益化を停止しています。この動きは、TidalやDeezerなどの他のストリーミングプラットフォームが、AIによって完全に生成された音楽のほとんどをロイヤリティプールから削除する措置を講じた後に続くものです。また、アーティストの声を盗用するAIによる模倣者をフラグ付けするための、新しい類似性検出ツールも導入されます。YouTubeにはすでに動画の類似性検出機能がありましたが、",
       "score": 34
@@ -1344,7 +1358,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 41,
+      "coverage": 43,
       "score": 39
     },
     {
@@ -1417,7 +1431,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 23,
+      "coverage": 24,
       "score": 30
     },
     {
@@ -1517,7 +1531,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 48,
+      "coverage": 50,
       "score": 41
     },
     {
@@ -1547,7 +1561,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 24,
+      "coverage": 25,
       "titleJa": "YouTubeがAI音楽の収益化を停止し、音声のAIディープフェイク検出システムを導入",
       "summaryJa": "YouTubeのワリード・ディアブ氏が、同社のプラットフォームにおけるAIの有害な使用を規制するための新たな取り組みについて、新しいインタビューで説明しています。",
       "score": 34
@@ -1701,7 +1715,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 50
+      "score": 41
     },
     {
       "id": "7c2bd98be3c23485",
@@ -1715,7 +1729,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 22
+      "score": 13
     },
     {
       "id": "416aeb2c14055357",
@@ -1866,7 +1880,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 11,
+      "coverage": 12,
       "titleJa": "PRS for Musicが、a-ha、Coldplay、Oasis、Wham!の楽曲を挙げて、KodaがデンマークでSunoを相手取って起こした著作権訴訟に参加",
       "summaryJa": "Sunoのデンマークにおける法廷闘争が拡大、英国のPRSがKodaの訴訟に参加",
       "score": 34
@@ -1941,7 +1955,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 30,
+      "coverage": 31,
       "score": 21
     },
     {
@@ -2105,21 +2119,6 @@
       "score": -3
     },
     {
-      "id": "edf249e2521bf08b",
-      "title": "Suno Tries to Tie Christmas to AI With Holiday Remixes",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd2VQaE1IbVhyeEdjWjJPY2MzdWdVcGdJQXFVSE9TQVREdkppbDVIVUhzWV8wbHhmVHFwdzIwYjg5RTVTWFVBTmViNzB6amJwQ1phOVZoUkVjM056VlhHd0VjbjJWdjVkTThpUkd4UzhISXROQmZvUmtNYnlmVVN6SlRCTGJkQWdVeFhFVGhvWjc?oc=5",
-      "summary": "",
-      "published": "2026-12-02T15:00:00.000Z",
-      "source": "Variety",
-      "sourceId": "gnews-en-aimusic",
-      "via": "Googleニュース",
-      "category": "global",
-      "lang": "en",
-      "coverage": 1,
-      "score": 3,
-      "titleJa": "SunoがホリデーリミックスでクリスマスとAIを結びつけようと試みる"
-    },
-    {
       "id": "c8fc138652ab66c6",
       "title": "Suno Launches AI Remixing for Holiday Music",
       "url": "https://www.billboard.com/pro/suno-launches-holiday-music-ai-remixing-tool/",
@@ -2130,7 +2129,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 34,
+      "coverage": 35,
       "score": 38,
       "titleJa": "SunoがホリデーミュージックのAIリミックスをリリース",
       "summaryJa": "Sunoのユーザーは、パブリックドメインの楽曲を使用して、生成AIで「ジングルベル」、「ひいらぎ飾ろう」、「きよしこの夜」などのクリスマス定番曲を新たにアレンジできるようになりました。"
@@ -2178,6 +2177,21 @@
       "lang": "ja",
       "coverage": 1,
       "score": 6
+    },
+    {
+      "id": "edf249e2521bf08b",
+      "title": "Suno Tries to Tie Christmas to AI With Holiday Remixes",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd2VQaE1IbVhyeEdjWjJPY2MzdWdVcGdJQXFVSE9TQVREdkppbDVIVUhzWV8wbHhmVHFwdzIwYjg5RTVTWFVBTmViNzB6amJwQ1phOVZoUkVjM056VlhHd0VjbjJWdjVkTThpUkd4UzhISXROQmZvUmtNYnlmVVN6SlRCTGJkQWdVeFhFVGhvWjc?oc=5",
+      "summary": "",
+      "published": "2026-12-02T08:00:00.000Z",
+      "source": "Variety",
+      "sourceId": "gnews-en-aimusic",
+      "via": "Googleニュース",
+      "category": "global",
+      "lang": "en",
+      "coverage": 1,
+      "score": 3,
+      "titleJa": "SunoがホリデーリミックスでクリスマスとAIを結びつけようと試みる"
     },
     {
       "id": "c453e84dfe30e9aa",
@@ -2624,6 +2638,21 @@
       "score": 13
     },
     {
+      "id": "e970131a6865dca4",
+      "title": "Kenny Beats Invites Suno CEO to Fight: ‘I Hate Your Company. I Hate What You Stand For’",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU1AwUk1MdGNrMk9YN1pDRWt3aVNMejRqbmh2OFZqU1VnMWVJRk9ha2NXb2UtOUZMLTMycGNnZVpZNTdmQkViNExnRHoxVDAwOVBFU1lQUlBEWlpNZ25uVXJWTkE0cGNEOGR2VHB1dUVmcThWRERESWNPRTdsUXM0LXR5dXREZmNBT2tLd0RQYW54Zw?oc=5",
+      "summary": "",
+      "published": "2026-11-30T08:00:00.000Z",
+      "source": "Complex",
+      "sourceId": "gnews-en-aimusic",
+      "via": "Googleニュース",
+      "category": "global",
+      "lang": "en",
+      "coverage": 1,
+      "titleJa": "ケニー・ビート、スノCEOに「あなたの会社は大嫌いだ」と闘うよう誘う。私はあなたの立場が大嫌いです」",
+      "score": 3
+    },
+    {
       "id": "8c6aaf412b1e6bc8",
       "title": "「これが正常な音楽番組ですか？」AI楽曲が韓国で1位の“異例事態”に視聴者怒り…日本でも大物歌手が“危機感”語る",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1acDlVM0JQMlhZZ19kWllxQUlRaXkxcEhITzlIRHVKY0lNOWM5dFFvM1NyMjhaTGdybU0tZkdkbFBhSzJMM2JRTGtqZlBZNjM2alJNY2xHVTFMVXE1VnNUdkQ0YnRjbEhFWk9rTzhVaFB0LTYtU0NpV1ZJSmxBTzg?oc=5",
@@ -2676,7 +2705,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 43,
+      "coverage": 44,
       "score": 21
     },
     {
@@ -3058,7 +3087,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 39,
+      "coverage": 40,
       "score": 30
     },
     {
@@ -3114,7 +3143,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 22,
+      "coverage": 23,
       "titleJa": "The Chicksが、Sunoに対するジェイソン・イズベルの集団訴訟に参加。修正された訴状には16人の原告が追加され、v6を対象としている。",
       "summaryJa": "イズベルは8月31日に、デビッド・ロウリー、ガイ・フォーサイス、エドゥアルド・カレーとともに最初の訴訟を起こしました。",
       "score": 27
@@ -4443,7 +4472,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 100,
+      "coverage": 101,
       "score": 41
     },
     {
@@ -4457,7 +4486,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 82,
+      "coverage": 83,
       "titleJa": "UMGとソニーが、Sunoの訴訟でディストリビューターがAI検出文書を提出した後、DistroKidに対する召喚状請求を撤回",
       "summaryJa": "レーベルは、AI生成とフラグ付けされたDistroKidの楽曲の数、Sunoに帰属された楽曲の数、およびそれらの楽曲がどれだけの収益を上げたかに関するデータを求めていました。",
       "score": 27
@@ -4681,7 +4710,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 167,
+      "coverage": 168,
       "score": 41
     },
     {
@@ -4695,7 +4724,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 74,
+      "coverage": 75,
       "titleJa": "DistroKid、Sunoの著作権訴訟を受けてUMGとSonyにAIアップロードデータを提出。当初は拒否",
       "summaryJa": "大手DIYディストリビューターは、UMGとSonyがコンプライアンスを強制するために法的措置を講じた後、データを請求する召喚状に応じました。",
       "score": 34
@@ -4725,7 +4754,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 56,
+      "coverage": 57,
       "titleJa": "Sunoが、MiniMaxのモデルをベースにしたAIミュージックビデオツールをリリース。MiniMaxは、ディズニーやその他のハリウッドスタジオから訴えられている中国のAI企業",
       "summaryJa": "「ビジュアル」は、Sunoのプラットフォームで作成された楽曲に添える動画や画像を生成します",
       "score": 38
@@ -4789,7 +4818,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 88,
+      "coverage": 89,
       "titleJa": "各音楽聴取プラットフォームがAI音楽をどのように扱っているか（更新中）",
       "summaryJa": "BandcampのAI音楽の全面禁止からSpotifyの「AIペルソナ」アプローチまで、すべての音楽プラットフォームがAI生成コンテンツの氾濫にどのように対処しているかをご紹介します。",
       "score": 18
@@ -4805,7 +4834,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 66,
+      "coverage": 67,
       "titleJa": "ユニバーサルとソニーが、Sunoによる2件目の訴訟を凍結する動きに異議を唱え、Sunoの最新のAIモデルが少なくとも2028年までは審査を免れる可能性があると警告",
       "summaryJa": "レーベル各社は、6万件を超える録音物の所有権の証明を延期することを申し出ましたが、v6がどのようにトレーニングされたかについての証拠開示を今すぐ開始することを望んでいます。",
       "score": 27
@@ -4928,7 +4957,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 40,
+      "coverage": 41,
       "titleJa": "エルヴィス・プレスリーの権利者がSunoへの訴訟を修正し、著作権を侵害しているとされる100曲以上のAI楽曲を追加",
       "summaryJa": "修正された訴状は現在、著作権侵害を主たる訴因としており、Sunoが訴訟の対象となっている859曲すべてにおいて侵害となるアウトプットを作成したと主張しています。",
       "score": 34
@@ -5014,7 +5043,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdnpHaGdtSS1QSnNMekFIc3daQzJ5UTljaWZiazhKS2h4WlRnXzM0ck5aM1hWUm9RZERtSlhIbENRV1hvS0Rub3ZMX3RoNXJwVDZ5cUpIS19jNG83T3ZyQWNobW5ELUpFcTNDMHJORjNUZVZfekx4dHAwWUN4WFhZQW12LTFpdGlsR2JsRE9UVGJieVlRVVFacWd6ZVhlcE5FbGJrUWJnOGVmZms?oc=5",
       "summary": "",
       "published": "2026-11-17T08:00:00.000Z",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "sourceId": "gnews-en-aimusic",
       "via": "Googleニュース",
       "category": "global",
@@ -5199,7 +5228,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 90,
+      "coverage": 91,
       "titleJa": "Sunoが、AIステムをAbleton Liveにドロップするアプリ「Bridge」をリリース",
       "summaryJa": "リリース時点では、Mac上のAbleton Live 12でのみ動作し、Suno Premierのサブスクリプションが必要です。",
       "score": 38
@@ -5462,7 +5491,7 @@
       "via": "Googleニュース",
       "category": "global",
       "lang": "en",
-      "coverage": 101,
+      "coverage": 102,
       "titleJa": "AI音楽とそのクリエイターを称える新しいアワードショー",
       "score": 18
     },
@@ -6177,36 +6206,6 @@
       "titleJa": "IdolのLabelcampとスタートアップのMyPartがAIによる連携を模索",
       "summaryJa": "エージェント型AIとLLMの連携を模索する音楽業界のツールやサービスのリストは、増え続けています。本日、Idolのディストリビューション管理プラットフォームLabelcampと、音楽マッチングスタートアップのMyPartからニュースが届いています。この記事はMusic Allyからのものです。",
       "score": -6
-    },
-    {
-      "id": "081cba724db91723",
-      "title": "“An affront to any songwriter who has lived and struggled”: Nick Cave on AI song-generating platforms",
-      "url": "https://www.musicradar.com/artists/singers-songwriters/an-affront-to-any-songwriter-who-has-lived-and-struggled-in-this-world-and-earned-the-right-to-create-a-song-nick-cave-on-ai-song-generating-platforms",
-      "summary": "He posits that they are “our final, most soul-destroying humiliation”",
-      "published": "2026-11-11T12:49:47.000Z",
-      "source": "MusicRadar",
-      "sourceId": "musicradar",
-      "via": null,
-      "category": "global",
-      "lang": "en",
-      "coverage": 1,
-      "titleJa": "「生きて苦労してきたすべてのソングライターに対する侮辱」：ニック・ケイヴがAIによる楽曲生成プラットフォームについて語る",
-      "summaryJa": "彼は、それらが「私たちの最後の、最も魂を破壊する屈辱」であると主張しています。",
-      "score": -6
-    },
-    {
-      "id": "fe50af18c5b39885",
-      "title": "ACE Music v1 対 Udio 2：APIなし、ダウンロードなし、モデルなし",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HdXhWdVl6aVJOMHFCVG5oZmxVYlkzczBMOHJoV2VvNHZfQ01Mb0JqM1lCS2JNdi14dDFYc1c3bG1oMUhYbzN5MHNPUGlPMDNtbHBqa0NBeEtRYkpsY3V3bjJ3WGd0RkE?oc=5",
-      "summary": "",
-      "published": "2026-11-11T08:22:56.000Z",
-      "source": "OrcaRouter",
-      "sourceId": "gnews-ja-suno",
-      "via": "Googleニュース",
-      "category": "jp",
-      "lang": "ja",
-      "coverage": 1,
-      "score": 6
     }
   ]
 }
