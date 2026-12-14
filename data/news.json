@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-14T09:14:38.086Z",
+  "generatedAt": "2026-12-14T18:36:51.316Z",
   "count": 400,
-  "newCount": 36,
-  "translatedCount": 0,
+  "newCount": 28,
+  "translatedCount": 6,
   "ranking": [
     "82c7a71f1f010abe",
     "d9ee424f078cb041",
-    "c7517aceda957b07",
     "b1f4eeccc71322d8",
+    "c7517aceda957b07",
     "bce11fd55526b62b",
     "ba22388933162b90",
     "90f61459b83bfcb0",
+    "bf9187e4c035fc3e",
     "94a1f0516aa1ca3b",
-    "a4cc316e0afaefad",
-    "76b3fd27c03f57b4"
+    "9a82d20fadc0a558"
   ],
   "sources": [
     {
@@ -38,10 +38,10 @@
       "id": "gnews-en-aimusic",
       "name": "Google News (AI music)",
       "category": "global",
-      "ok": true,
-      "fetched": 40,
-      "matched": 40,
-      "error": null
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "error": "HTTP 429"
     },
     {
       "id": "google-deepmind",
@@ -94,7 +94,7 @@
       "category": "global",
       "ok": true,
       "fetched": 10,
-      "matched": 2,
+      "matched": 4,
       "error": null
     },
     {
@@ -103,7 +103,7 @@
       "category": "global",
       "ok": true,
       "fetched": 10,
-      "matched": 1,
+      "matched": 0,
       "error": null
     },
     {
@@ -112,7 +112,7 @@
       "category": "global",
       "ok": true,
       "fetched": 15,
-      "matched": 5,
+      "matched": 6,
       "error": null
     },
     {
@@ -297,6 +297,116 @@
   ],
   "items": [
     {
+      "id": "df169bdf9d3d0e30",
+      "title": "Aiode is now letting developers implement its AI-powered music tools in their own software",
+      "url": "https://musictech.com/news/industry/aiode-open-platform/",
+      "summary": "Aiode Open Platform is the company’s first major announcement since its acquisition by BandLab Technologies in July.",
+      "published": "2026-12-14T16:50:54.000Z",
+      "source": "MusicTech",
+      "sourceId": "musictech",
+      "via": null,
+      "category": "global",
+      "lang": "en",
+      "coverage": 1,
+      "titleJa": "Aiodeが、開発者が自社のソフトウェアにAI搭載の音楽ツールを実装できるようにする",
+      "summaryJa": "Aiode Open Platformは、7月にBandLab Technologiesに買収されて以来、同社にとって初めての主要な発表です。",
+      "score": 4
+    },
+    {
+      "id": "265fee479991740c",
+      "title": "AI-assisted tracks must now be “substantially human made” to chart in New Zealand",
+      "url": "https://musictech.com/news/industry/ai-assisted-tracks-must-now-be-substantially-human-made-to-chart-in-new-zealand/",
+      "summary": "Recorded Music NZ’s new Rule 4.4 takes effect today, following Australia's lead in setting an AI eligibility test for its charts.",
+      "published": "2026-12-14T15:48:38.000Z",
+      "source": "MusicTech",
+      "sourceId": "musictech",
+      "via": null,
+      "category": "global",
+      "lang": "en",
+      "coverage": 1,
+      "titleJa": "AIを活用した楽曲は、ニュージーランドのチャートに入るには「実質的に人間が制作したもの」でなければならなくなりました",
+      "summaryJa": "Recorded Music NZの新しい規則4.4が本日発効しました。これは、オーストラリアがチャートにAI適格性テストを導入したことに続くものです。",
+      "score": 12
+    },
+    {
+      "id": "bf9187e4c035fc3e",
+      "title": "Suno、音質の忠実度とプロンプトからの逸脱に対応するv6.1を公開",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTEFCYjJRTldUbVpwbzV6eWNLZjNBM1pSQlBBYkt6YzBBNE8ydTJVSFBMM3pjcjRYM3lFZG9jd1NTWjFpQ2EyMUNuLU1oTWlFM1Z0WUVVc09CMXFrYUp1SXdJZTJ4RXhpSDhJTzJ4OTlWUzFyZzhlMlpMWXprVVJIWDM3MzBvX2h1b2E0QU5LZWg?oc=5",
+      "summary": "",
+      "published": "2026-12-14T15:48:05.000Z",
+      "source": "Unite.AI",
+      "sourceId": "gnews-ja-suno",
+      "via": "Googleニュース",
+      "category": "jp",
+      "lang": "ja",
+      "coverage": 1,
+      "score": 35
+    },
+    {
+      "id": "96a445273357b3de",
+      "title": "BBC’s chart show won’t play AI protest song ‘Touched by the BBC’",
+      "url": "https://musically.com/2026/12/14/bbcs-chart-show-wont-play-ai-protest-song-touched-by-the-bbc/",
+      "summary": "British broadcaster the BBC is fending off criticism of its decision not to play a satirical, AI-generated song attacking potential proposals to extend its licensing fee to cover video-streaming services on its weekly chart show.",
+      "published": "2026-12-14T13:30:00.000Z",
+      "source": "Music Ally",
+      "sourceId": "musically",
+      "via": null,
+      "category": "global",
+      "lang": "en",
+      "coverage": 1,
+      "titleJa": "BBCのチャート番組は、AIによる抗議ソング「Touched by the BBC」を流さない",
+      "summaryJa": "英国の放送局BBCは、動画ストリーミングサービスにライセンス料を拡大する可能性のある提案を批判する、AIが生成した風刺的な楽曲を毎週のチャート番組で流さないという決定に対する批判をかわしています。",
+      "score": 12
+    },
+    {
+      "id": "ef7a1f80268fd81e",
+      "title": "PNK Audio is building virtual AI versions of Korean instruments",
+      "url": "https://musically.com/2026/12/14/pnk-audio-is-building-virtual-ai-versions-of-korean-instruments/",
+      "summary": "South Korean startup PNK Audio is putting AI to an interesting use: creating virtual versions of traditional Korean instruments that can be used by producers around the world.",
+      "published": "2026-12-14T13:30:00.000Z",
+      "source": "Music Ally",
+      "sourceId": "musically",
+      "via": null,
+      "category": "global",
+      "lang": "en",
+      "coverage": 1,
+      "titleJa": "PNK Audioは、韓国の楽器のバーチャルAIバージョンを制作しています",
+      "summaryJa": "韓国のスタートアップ企業PNK Audioは、AIを興味深い用途に活用しています。それは、世界中のプロデューサーが使用できる、韓国の伝統楽器のバーチャル版を作成することです。",
+      "score": 12
+    },
+    {
+      "id": "9a82d20fadc0a558",
+      "title": "ElevenLabs releases ‘Impact Album’ of AI-restored artist voices",
+      "url": "https://musically.com/2026/12/14/elevenlabs-releases-impact-album-of-ai-restored-artist-voices/",
+      "summary": "AI firm ElevenLabs has released its latest compilation album, and this time it features seven artists whose singing voices have been restored or created using its technology.",
+      "published": "2026-12-14T13:30:00.000Z",
+      "source": "Music Ally",
+      "sourceId": "musically",
+      "via": null,
+      "category": "global",
+      "lang": "en",
+      "coverage": 1,
+      "titleJa": "ElevenLabsがAIで復元したアーティストの声を集めた「Impact Album」をリリース",
+      "summaryJa": "AI企業ElevenLabsが最新のコンピレーションアルバムをリリースしました。今回は、同社のテクノロジーを使用して歌声を復元または作成した7人のアーティストが収録されています。",
+      "score": 32
+    },
+    {
+      "id": "86b8be76cd388890",
+      "title": "LANDR launches Fair Trade AI programme – allowing artists to opt into AI training and earn fair compensation for their music",
+      "url": "https://musictech.com/news/industry/landr-fair-trade-ai/",
+      "summary": "LANDR is offering $10 advances per eligible track submitted. The post LANDR launches Fair Trade AI programme – allowing artists to opt into AI training and earn fair compensation for their music appeared first on MusicTech .",
+      "published": "2026-12-14T11:09:55.000Z",
+      "source": "MusicTech",
+      "sourceId": "musictech",
+      "via": null,
+      "category": "global",
+      "lang": "en",
+      "coverage": 1,
+      "titleJa": "LANDRがフェアトレードAIプログラムを開始 – アーティストがAIトレーニングに参加し、楽曲に対して公正な報酬を得られるように",
+      "summaryJa": "LANDRは、対象となる楽曲1曲につき10ドルの前払い金を提供しています。この記事「LANDRがフェアトレードAIプログラムを開始 – アーティストがAIトレーニングに参加し、楽曲に対して公正な報酬を得られるように」は、MusicTechに最初に掲載されました。",
+      "score": 12
+    },
+    {
       "id": "82c7a71f1f010abe",
       "title": "ローカルで実行可能な音楽生成AI「ACE Music v1 Flash」が登場したので使ってみた、商用モデルを超える性能で日本語ボーカル付き楽曲を数秒で作成可能",
       "url": "https://gigazine.net/news/20261214-ace-music-v1-flash/",
@@ -307,8 +417,8 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 3,
-      "score": 78
+      "coverage": 4,
+      "score": 86
     },
     {
       "id": "1f073be3984e27e8",
@@ -395,7 +505,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 28
+      "score": 24
     },
     {
       "id": "c7517aceda957b07",
@@ -411,7 +521,7 @@
       "coverage": 4,
       "titleJa": "メジャーレーベルがスノとイレブンラボにひざまずく中、インディーレーベルは権利を求めて戦う",
       "summaryJa": "「私たちは、それがどのようなものになるか、少なくとも、どのようなものになるかという基礎を築こうとしているのです。」",
-      "score": 47
+      "score": 43
     },
     {
       "id": "8a2d8ff405db4788",
@@ -427,7 +537,7 @@
       "coverage": 1,
       "titleJa": "2027 年の TikTok トレンド: 伝承、予約の減少、スロップ防止 AI",
       "summaryJa": "TikTokは「Next 2027」トレンドレポートを発表した。このレポートは主に、ブランドや代理店に対し、来年同プラットフォーム上の広告にさらに多くのお金を費やすよう説得することを目的としている。しかし、アーティストとそのチームに関連する予測がいくつかあると私たちは考えています。",
-      "score": 7
+      "score": 3
     },
     {
       "id": "c6e56a3c9c75be14",
@@ -443,7 +553,7 @@
       "coverage": 1,
       "titleJa": "Landr が他のディストリビューターのアーティストに「フェアトレード AI」を開放",
       "summaryJa": "Landr は、配信サービスを利用するアーティストが AI ツールのトレーニングに自分の音楽を使用することをオプトインする方法として、2024 年 7 月に「フェアトレード AI」プログラムを開始し、それらのツールからの将来の収益を共有します。",
-      "score": 7
+      "score": 3
     },
     {
       "id": "5a8d5a5d082bf560",
@@ -459,7 +569,7 @@
       "coverage": 1,
       "titleJa": "Korg Electribe ER-1 を「ツイスト・ポリシンセ」に変える方法",
       "summaryJa": "カスタム Max/MSP アプリケーションは、NRPN コントロールを使用して Ableton Live の Korg Electribe ER-1 を自動化し、クラシックなドラムマシンを生成音楽、珍しいパーカッション、メロディックな実験のためのより柔軟な楽器に変えます。… 続きを読む Korg Electribe ER-1 を「ツイスト ポリシンセ」に変える方法",
-      "score": 21
+      "score": 17
     },
     {
       "id": "92d6a26fa91e5f79",
@@ -475,7 +585,7 @@
       "coverage": 1,
       "titleJa": "Getty Images / Stability AI の判決は音楽にとって何を意味しますか?",
       "summaryJa": "権利者と AI 企業の間の著名な著作権争いの 1 つであるゲッティ イメージズとスタビリティ AI で判決が下されました。英国控訴裁判所の判決は、2025年11月のこの事件に関する前回の高等裁判所の判決と同様に、後者に有利な判決となった。",
-      "score": 14
+      "score": 10
     },
     {
       "id": "4d07454024fb4d0d",
@@ -491,7 +601,7 @@
       "coverage": 1,
       "titleJa": "Googleは検索をAIエージェントに変える計画",
       "summaryJa": "25 年以上にわたり、Google 検索はインターネット上のユーザーにとってナンバーワンのパートナーであり続けています。 AI チャットボットはその点で少しずつ進歩しており、Google の答えは、私たちが知っている検索を変えることです。",
-      "score": 7
+      "score": 3
     },
     {
       "id": "79963454e2fa1d24",
@@ -820,7 +930,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 46,
+      "coverage": 48,
       "score": 57
     },
     {
@@ -880,7 +990,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 88,
+      "coverage": 92,
       "score": 39
     },
     {
@@ -937,7 +1047,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 25,
+      "coverage": 26,
       "score": 30
     },
     {
@@ -1133,7 +1243,7 @@
       "coverage": 1,
       "titleJa": "MBWポッドキャスト：ElevenLabs、Suno、マイケル・ケイン、Spotifyの「マーケットプレイス」",
       "summaryJa": "今すぐこちら、またはお好みのポッドキャストプラットフォーム（Spotify、YouTube、Apple Podcastsなど）で視聴/聴取できます。",
-      "score": 12
+      "score": 3
     },
     {
       "id": "a0ec5a28feece9e6",
@@ -1149,7 +1259,7 @@
       "coverage": 1,
       "titleJa": "インディーズアーティストのZantherさんが、AIジェネレーターが彼だけを指名するプロンプトから彼の楽曲のサビを再現したとして、Udioを訴えました。",
       "summaryJa": "アイオワ州を拠点とするこのアーティストは、1曲あたり最大15万ドルを請求しており、Udioのデータセットに含まれるものを含め、すべてのコピーを破棄するよう求めています。",
-      "score": 12
+      "score": 3
     },
     {
       "id": "d0b101e8e07b9a13",
@@ -1165,7 +1275,7 @@
       "coverage": 1,
       "titleJa": "Tidalが、誰も望んでいない2,900万曲のAI楽曲を削除",
       "summaryJa": "Tidalには毎日約85,000曲のAI楽曲がアップロードされますが、その96%は一度も聴かれることがありません。",
-      "score": 3
+      "score": -6
     },
     {
       "id": "6ea33bc8911647a9",
@@ -1181,7 +1291,7 @@
       "coverage": 1,
       "titleJa": "YouTubeがAI音楽の収益化を停止。新たな検出ツールで「音楽の未来を明確に人間的なものに」",
       "summaryJa": "「人間の創造性を強化するためのAIツールを引き続き構築する中で、アーティストが周囲のエコシステムを信頼する場合にのみ、ツールが成功することがわかっています」とYouTubeは述べています。",
-      "score": 10
+      "score": 1
     },
     {
       "id": "4cfe2b6a99c68aa6",
@@ -1197,7 +1307,7 @@
       "coverage": 1,
       "titleJa": "キングがテクノロジーリーダーと共同で策定したAI原則は、著作権を回避",
       "summaryJa": "嬉しいニュースです。英国のチャールズ国王は最近、「人工知能分野の有力な関係者を集めて」、一連の原則を策定しました。「人工知能の将来的な開発と導入が、人間の尊厳を守り、社会に利益をもたらすようにするため」です。",
-      "score": 10
+      "score": 1
     },
     {
       "id": "da9034565aaecafb",
@@ -1213,7 +1323,7 @@
       "coverage": 1,
       "titleJa": "YouTubeが、完全にAIで作られた音楽をサブスクリプションの支払い対象から除外",
       "summaryJa": "最大の音楽ストリーミングサービスが、AI生成音楽に関する規則を厳格化する動きが次々と起こっています。しかし、彼らは音楽業界が望むほど速く、そして徹底的に動いているのでしょうか？それは依然として議論の余地があります。",
-      "score": 3
+      "score": -6
     },
     {
       "id": "ece6bbbca577c468",
@@ -1228,7 +1338,7 @@
       "lang": "en",
       "coverage": 1,
       "titleJa": "独立した音楽キャリアを勝ち取った後、彼らは別の障害に直面します。それはAIによる模倣です。",
-      "score": 3
+      "score": -6
     },
     {
       "id": "411867d16a18d817",
@@ -1341,7 +1451,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 21,
+      "coverage": 22,
       "score": 32
     },
     {
@@ -1355,7 +1465,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 25,
+      "coverage": 26,
       "score": 21
     },
     {
@@ -1489,12 +1599,12 @@
       "score": 8
     },
     {
-      "id": "d5343e72663bc344",
-      "title": "AI 時代のアーティスト保護と収益還元に向けた YouTube の取り組み",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN1BKYWFBak1YT1ZJUEhtSHhxWW9zNXphUnlDSndSYjlDQ29iYlZ5amJNVXJ1dzBsZ2FtbENualhIdjVVX09ULUlMay05VlcxNl9VQU1XNktGNVVzUmxBVTNkSDE5UVZSQ3oydUhJWUZtMTRjSi1hR08xSUVjTEhjS3V5NFJkXzhLdU5mZA?oc=5",
+      "id": "323aa52b3110cdd2",
+      "title": "YouTube 完全にAIでつくられた楽曲を収益分配の対象外に",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50N1JpQ2VmQk0yaGI3b0ZqTFJNYV9YczJlRHNmOG1IQS1YUk5RNFpKNXNsWjJyaGVpczBGMUItbS1iNklkMGloWGVLV0FsOFhkNTV4WGZqckpqRnM4LWQ0?oc=5",
       "summary": "",
-      "published": "2026-12-06T07:06:10.000Z",
-      "source": "blog.youtube",
+      "published": "2026-12-06T08:00:00.000Z",
+      "source": "NHKニュース",
       "sourceId": "gnews-ja-aimusic",
       "via": "Googleニュース",
       "category": "jp",
@@ -1503,12 +1613,12 @@
       "score": -3
     },
     {
-      "id": "323aa52b3110cdd2",
-      "title": "YouTube 完全にAIでつくられた楽曲を収益分配の対象外に",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50N1JpQ2VmQk0yaGI3b0ZqTFJNYV9YczJlRHNmOG1IQS1YUk5RNFpKNXNsWjJyaGVpczBGMUItbS1iNklkMGloWGVLV0FsOFhkNTV4WGZqckpqRnM4LWQ0?oc=5",
+      "id": "d5343e72663bc344",
+      "title": "AI 時代のアーティスト保護と収益還元に向けた YouTube の取り組み",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN1BKYWFBak1YT1ZJUEhtSHhxWW9zNXphUnlDSndSYjlDQ29iYlZ5amJNVXJ1dzBsZ2FtbENualhIdjVVX09ULUlMay05VlcxNl9VQU1XNktGNVVzUmxBVTNkSDE5UVZSQ3oydUhJWUZtMTRjSi1hR08xSUVjTEhjS3V5NFJkXzhLdU5mZA?oc=5",
       "summary": "",
-      "published": "2026-12-06T04:20:00.000Z",
-      "source": "NHKニュース",
+      "published": "2026-12-06T07:06:10.000Z",
+      "source": "blog.youtube",
       "sourceId": "gnews-ja-aimusic",
       "via": "Googleニュース",
       "category": "jp",
@@ -1555,7 +1665,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 62,
+      "coverage": 63,
       "score": 30
     },
     {
@@ -1672,7 +1782,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 36,
+      "coverage": 37,
       "score": 21
     },
     {
@@ -1728,7 +1838,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 74,
+      "coverage": 76,
       "score": 32
     },
     {
@@ -2123,7 +2233,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 38,
+      "coverage": 39,
       "score": 21
     },
     {
@@ -2156,6 +2266,20 @@
       "score": -6
     },
     {
+      "id": "72c972f2b7aabc4f",
+      "title": "韓国音楽著作権協会会長「AIを活用した音楽も著作権料を受け取れるようにすべき」（中央日報日本語版）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NZmZQbHpiZF9fSXJVV2FIYXRMVkVBNWxKb3VDZHFhSWdaLVBBMndubFEwWnF5V3BpOXNUV3pkdE9adTBZYXFMRFdLbGN1MFVWYUIzZWpJbWd4SVQxamFlMWMwM2d3dnpMd0NBbGlIbTlRbjJVaHk0azB4N3NKVlE?oc=5",
+      "summary": "",
+      "published": "2026-12-03T08:00:00.000Z",
+      "source": "Yahoo!ニュース",
+      "sourceId": "gnews-ja-aimusic",
+      "via": "Googleニュース",
+      "category": "jp",
+      "lang": "ja",
+      "coverage": 10,
+      "score": 38
+    },
+    {
       "id": "e1565a8fca745777",
       "title": "SUNO プロンプト辞典「prompt-jukebox」、収録 10,000 名超に。書いた style がどれだけ通ったかを確かめる「効き目判定」を公開",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vWXRwaURISDZORWxWTEZlTlB6ZjZPcElGZmR3MUx6ajlkYnQwNDVhNkw5MWlhSEt3OE9OUlVvSkctZ0lLZGhpQzVzSFhQdFhFU2k0V1h0TkNiRGpWVzRHTnBkeUUtMXdYYkZHR1ZPdGc3dw?oc=5",
@@ -2166,7 +2290,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 28,
+      "coverage": 29,
       "score": 41
     },
     {
@@ -2198,20 +2322,6 @@
       "coverage": 1,
       "titleJa": "2026年の最高のAIミュージックビデオジェネレーター9選",
       "score": -6
-    },
-    {
-      "id": "72c972f2b7aabc4f",
-      "title": "韓国音楽著作権協会会長「AIを活用した音楽も著作権料を受け取れるようにすべき」（中央日報日本語版）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NZmZQbHpiZF9fSXJVV2FIYXRMVkVBNWxKb3VDZHFhSWdaLVBBMndubFEwWnF5V3BpOXNUV3pkdE9adTBZYXFMRFdLbGN1MFVWYUIzZWpJbWd4SVQxamFlMWMwM2d3dnpMd0NBbGlIbTlRbjJVaHk0azB4N3NKVlE?oc=5",
-      "summary": "",
-      "published": "2026-12-03T01:20:47.000Z",
-      "source": "Yahoo!ニュース",
-      "sourceId": "gnews-ja-aimusic",
-      "via": "Googleニュース",
-      "category": "jp",
-      "lang": "ja",
-      "coverage": 10,
-      "score": 38
     },
     {
       "id": "2071722c55b3da91",
@@ -2902,7 +3012,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 57,
+      "coverage": 58,
       "score": 21
     },
     {
@@ -3298,7 +3408,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 52,
+      "coverage": 53,
       "score": 30
     },
     {
@@ -4510,6 +4620,20 @@
       "score": 6
     },
     {
+      "id": "23573b12a9ab44a2",
+      "title": "Suno新プラン「プラチナ」月120ドル、動画生成「Visuals」は曲とは別払い",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE81V2dwQ1FKS0p0d185RTdadGJLZlJiYkVGNXpZS29nQm5TZlJwbEljRTZEaHl5eXg5Yno3Qm9qQkI3Zw?oc=5",
+      "summary": "",
+      "published": "2026-11-20T08:00:00.000Z",
+      "source": "shiritomo",
+      "sourceId": "gnews-ja-suno",
+      "via": "Googleニュース",
+      "category": "jp",
+      "lang": "ja",
+      "coverage": 1,
+      "score": 6
+    },
+    {
       "id": "58c108104c832cd6",
       "title": "More Than 80% of Americans Want an AI Music ‘Kill Switch,’ UMG Research Finds",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9RY25UYlpNa1IydW9vcWhyUnV3OWhRZDR2NkY0R2ZhYy1Fdmd3UjlTS0phd1hETjNjYkpScVZ6OHk3Y052ZXItU003SmtGMVpoSkc5YXotaEJ3TDhPck1zQWc0NnJRbXB6SUVqWHQxeEpUTzN4MHhUSmt0S18?oc=5",
@@ -4631,20 +4755,6 @@
       "score": -3
     },
     {
-      "id": "23573b12a9ab44a2",
-      "title": "Suno新プラン「プラチナ」月120ドル、動画生成「Visuals」は曲とは別払い",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE81V2dwQ1FKS0p0d185RTdadGJLZlJiYkVGNXpZS29nQm5TZlJwbEljRTZEaHl5eXg5Yno3Qm9qQkI3Zw?oc=5",
-      "summary": "",
-      "published": "2026-11-19T08:00:00.000Z",
-      "source": "shiritomo",
-      "sourceId": "gnews-ja-suno",
-      "via": "Googleニュース",
-      "category": "jp",
-      "lang": "ja",
-      "coverage": 1,
-      "score": 6
-    },
-    {
       "id": "b4e271b487c66d11",
       "title": "音楽生成AI「Suno」、エルヴィス・プレスリーの権利保有者が提訴",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56bXlJcklaMWtqSWo3SzB2V1VfMUNmZTRDbVZnYm9iSGU5bXhqOE1WMEhjVVpGLUNQVzZpaGZjWlVQd1l6WjZCXy10SWFWdHpfclNNUg?oc=5",
@@ -4698,7 +4808,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 113,
+      "coverage": 114,
       "score": 41
     },
     {
@@ -4936,7 +5046,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 186,
+      "coverage": 188,
       "score": 41
     },
     {
@@ -6111,110 +6221,6 @@
       "titleJa": "AIを活用したレーベルPaRa Musicが、インドの次なる主要な地域音楽サブジャンルを特定したと発表",
       "summaryJa": "6月、私たちは「AIを活用した」インドのレーベルPaRa Musicの立ち上げについて記事を書きました。このレーベルは、自社のAIプラットフォームPaRaMeterを使用して「オーディエンスの行動と需要パターン」を分析し、「投資を導く […]」という内容でした。この投稿はMusic Allyからのものです。",
       "score": 19
-    },
-    {
-      "id": "ba8a35aa6fd348cc",
-      "title": "NVIDIA’s venture arm asks court to block UMG and Sony’s demand for testimony in Suno lawsuit, calling itself a ‘passive minority investor’",
-      "url": "https://www.musicbusinessworldwide.com/nvidias-venture-arm-asks-court-to-block-umg-and-sonys-demand-for-testimony-in-suno-lawsuit-calling-itself-a-passive-minority-investor/",
-      "summary": "NVentures says it has already handed the labels 6,324 documents running to 28,194 pages.",
-      "published": "2026-11-12T19:49:08.000Z",
-      "source": "Music Business Worldwide",
-      "sourceId": "mbw",
-      "via": null,
-      "category": "global",
-      "lang": "en",
-      "coverage": 7,
-      "titleJa": "NVIDIAのベンチャー部門が、Sunoの訴訟においてUMGとSonyが求める証言を差し止めるよう裁判所に要請。自らを「消極的な少数株主」と称する。",
-      "summaryJa": "NVenturesは、すでに28,194ページに及ぶ6,324件の文書をレコード会社に提出したと述べています。",
-      "score": 27
-    },
-    {
-      "id": "215a00c20e087b65",
-      "title": "DJ YENがプロデュース手がけるAIアーティスト・SUMIが新作EPリリース（音楽ナタリー）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kMHMwZV9UV2N1dXFLSVJjakFDcEhWYm40ODNLaENVNnRUYUp2WDVsM0FoYlpPRGhGRGF4bHEtT1c4RkNMaTd1S0JsVjJEQ1gwaVNYNHNNNlVXUThRSG9XNm1CNUcyQUpTazBGVmpCVEoyNUViUlkxcVg3NWZxZms?oc=5",
-      "summary": "",
-      "published": "2026-11-12T15:00:11.000Z",
-      "source": "Yahoo!ニュース",
-      "sourceId": "gnews-ja-aimusic",
-      "via": "Googleニュース",
-      "category": "jp",
-      "lang": "ja",
-      "coverage": 1,
-      "score": 8
-    },
-    {
-      "id": "1705feb76d25f9dd",
-      "title": "RadioMatic aims to make AI-music a soundtrack for businesses",
-      "url": "https://musically.com/2026/11/12/radiomatic-aims-to-make-ai-music-a-soundtrack-for-businesses/",
-      "summary": "We’ve been hearing plenty of anecdotal evidence of businesses – cafes, bars and more – playing AI-generated music in recent times. Now there’s a startup launching specifically to provide that. The post is from Music Ally .",
-      "published": "2026-11-12T13:30:00.000Z",
-      "source": "Music Ally",
-      "sourceId": "musically",
-      "via": null,
-      "category": "global",
-      "lang": "en",
-      "coverage": 1,
-      "titleJa": "RadioMaticは、AI音楽をビジネスのサウンドトラックにすることを目指しています",
-      "summaryJa": "最近、カフェやバーなどの飲食店でAIが生成した音楽が流れているという話をよく耳にします。今、まさにそれを実現するために立ち上げられたスタートアップ企業があります。この記事はMusic Allyからのものです。",
-      "score": -6
-    },
-    {
-      "id": "5a131cba29646dbb",
-      "title": "Ringo’s Charlie is a sync-licensing AI assistant within WhatsApp",
-      "url": "https://musically.com/2026/11/12/ringos-charlie-is-a-sync-licensing-ai-assistant-within-whatsapp/",
-      "summary": "We’ve followed the progress of Dutch sync-tech startup Ringo since its first funding round in 2023 and the launch of its AI-powered licensing platform in 2025. Now it has unveiled its latest feature: an AI assistant called Charlie. The post is from Music Ally .",
-      "published": "2026-11-12T13:30:00.000Z",
-      "source": "Music Ally",
-      "sourceId": "musically",
-      "via": null,
-      "category": "global",
-      "lang": "en",
-      "coverage": 1,
-      "titleJa": "RingoのCharlieは、WhatsApp内の同期ライセンスAIアシスタントです",
-      "summaryJa": "私たちは、2023年の最初の資金調達ラウンド以来、オランダのシンクテックスタートアップであるRingoの進捗状況を追ってきました。そして2025年には、同社のAIを活用したライセンスプラットフォームが立ち上げられました。そして今回、最新機能であるAIアシスタント「Charlie」を発表しました。この記事はMusic Allyからのものです。",
-      "score": -3
-    },
-    {
-      "id": "bff746419cd2c6bf",
-      "title": "Pray the Room | Theatrical Shuffle Rock | AI Music (Suno)",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FR1dTM0ZxMmlvYVZaNC1uU1hZcFJCRHUxTkQ5VTRoVEdETW9nYmd0eDJ2VUhBWkQtZ1hLTDluMTA5UGlTWUlwYWhqamxNRTE4cDdSX1RRSDY1enlU?oc=5",
-      "summary": "",
-      "published": "2026-11-12T12:53:40.000Z",
-      "source": "YouTube",
-      "sourceId": "gnews-ja-suno",
-      "via": "Googleニュース",
-      "category": "jp",
-      "lang": "ja",
-      "coverage": 1,
-      "score": 6
-    },
-    {
-      "id": "1b8101b16a108395",
-      "title": "見えてきた #ai #suno",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91YXhFNFZ4NXhfTGNmUm5RMWtOLTVuY0J0RkdZMk82Z0xZbXVYUVBrMk1JbHo5ZnozVEhkZ2sxUG1PcFJTbExRSzBpeURkWDhIalROWGVSdVJUdTRy?oc=5",
-      "summary": "",
-      "published": "2026-11-12T11:45:45.000Z",
-      "source": "YouTube",
-      "sourceId": "gnews-ja-suno",
-      "via": "Googleニュース",
-      "category": "jp",
-      "lang": "ja",
-      "coverage": 1,
-      "score": 6
-    },
-    {
-      "id": "924622a9260f6ef4",
-      "title": "都々逸を輪唱させてみた｜AI音楽実験｜AI Music × Vocal Round｜『やり過ごす』",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kSnpZVExDcjRxZUt0Uml1c3ZsbEUxRGZKbVJnbGdpVHRYZWxmTFlNTWpRTjRlSjRSNVVvcEdiZlJZYjZQREktQjRQbVh4MXd3cGJVaUFKcGh5VmNT?oc=5",
-      "summary": "",
-      "published": "2026-11-12T11:07:17.000Z",
-      "source": "YouTube",
-      "sourceId": "gnews-ja-aimusic",
-      "via": "Googleニュース",
-      "category": "jp",
-      "lang": "ja",
-      "coverage": 1,
-      "score": -3
     }
   ]
 }
