@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-16T19:20:45.789Z",
+  "generatedAt": "2026-12-16T21:28:53.792Z",
   "count": 400,
   "newCount": 39,
-  "translatedCount": 0,
+  "translatedCount": 2,
   "ranking": [
     "82c7a71f1f010abe",
     "6433a18fce0f80c8",
-    "c7517aceda957b07",
     "30e475db40713674",
+    "c7517aceda957b07",
     "bce11fd55526b62b",
     "bf9187e4c035fc3e",
     "9a82d20fadc0a558",
-    "a4cc316e0afaefad",
     "80ff7771c5afbd9f",
+    "a4cc316e0afaefad",
     "95e1a91183a33228"
   ],
   "sources": [
@@ -22,7 +22,7 @@
       "category": "jp",
       "ok": true,
       "fetched": 40,
-      "matched": 31,
+      "matched": 32,
       "error": null
     },
     {
@@ -103,7 +103,7 @@
       "category": "global",
       "ok": true,
       "fetched": 10,
-      "matched": 2,
+      "matched": 1,
       "error": null
     },
     {
@@ -139,7 +139,7 @@
       "category": "global",
       "ok": true,
       "fetched": 10,
-      "matched": 1,
+      "matched": 0,
       "error": null
     },
     {
@@ -308,7 +308,9 @@
       "category": "global",
       "lang": "en",
       "coverage": 1,
-      "score": 12
+      "score": 12,
+      "titleJa": "10代の若者の音楽に対する考え方とAIに対する見解",
+      "summaryJa": "Billboard On the Recordの最新エピソードでは、MIDiA Researchのタチアナ・シリサノ氏が、Z世代とアルファ世代のリスニング習慣に関するレポートを解説します。"
     },
     {
       "id": "f07330d766bba333",
@@ -322,7 +324,8 @@
       "category": "global",
       "lang": "en",
       "coverage": 1,
-      "score": 12
+      "score": 12,
+      "titleJa": "SpotifyのAIミュージックリミックス製品からの支払いの仕組み"
     },
     {
       "id": "2300e0d2ba916a2c",
@@ -383,10 +386,10 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 2,
+      "coverage": 3,
       "titleJa": "Sunoが「こもった音」に関するユーザーの苦情を受け、AI音楽モデルv6.1をリリース",
       "summaryJa": "Sunoによると、v6.1はより長い楽曲において品質をより安定させ、プロンプトにより忠実に従うとのことです。サブスクリプション会員への追加料金は発生しません。",
-      "score": 40
+      "score": 48
     },
     {
       "id": "0dce57b80556a64c",
@@ -441,7 +444,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 4,
+      "coverage": 5,
       "score": 59
     },
     {
@@ -483,7 +486,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 4,
+      "coverage": 5,
       "score": 59
     },
     {
@@ -497,7 +500,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 7,
+      "coverage": 9,
       "score": 59
     },
     {
@@ -511,7 +514,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 7,
+      "coverage": 9,
       "score": 59
     },
     {
@@ -525,7 +528,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 4,
+      "coverage": 6,
       "score": 59
     },
     {
@@ -539,7 +542,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 8,
+      "coverage": 10,
       "score": 69
     },
     {
@@ -599,7 +602,7 @@
       "coverage": 1,
       "titleJa": "ティナシェが「スタジオでAIを使用する人に対しては『見方が変わる』」と語る。「重要なのは創造的であること」",
       "summaryJa": "ポップスターのアーティストがあなたにぶつかってくるかもしれません。",
-      "score": 12
+      "score": 7
     },
     {
       "id": "14ebdb25711437a9",
@@ -613,7 +616,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 15
+      "score": 10
     },
     {
       "id": "d909cf08a0a7aeab",
@@ -626,8 +629,8 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 8,
-      "score": 59
+      "coverage": 10,
+      "score": 54
     },
     {
       "id": "9f828c63609bcf48",
@@ -917,7 +920,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 12,
+      "coverage": 13,
       "score": 81
     },
     {
@@ -948,7 +951,7 @@
       "coverage": 1,
       "titleJa": "Tensorpunkがサウンドデザイン、DJパフォーマンス用のVAELIS Neural Resamplerをリリース",
       "summaryJa": "TensorpunkのVAELISは、Stable Audio 3.0モデルを使用してサンプルと完全なトラックを変換するニューラルリサンプラーで、潜在的なエフェクト、演奏可能な楽器モード、ビート同期DJワークフローを備えています。…続きを読む TensorpunkがサウンドデザインやDJパフォーマンス用のニューラルリサンプラーVAELISをリリース",
-      "score": 27
+      "score": 23
     },
     {
       "id": "6dc40dfb9ffea5ea",
@@ -972,7 +975,7 @@
       "summary": "",
       "published": "2026-12-12T05:46:55.000Z",
       "source": "伊賀タウン情報 YOU",
-      "sourceId": "gnews-ja-aimusic",
+      "sourceId": "gnews-ja-suno",
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
@@ -1018,7 +1021,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 9,
+      "coverage": 10,
       "titleJa": "メジャーレーベルがスノとイレブンラボにひざまずく中、インディーレーベルは権利を求めて戦う",
       "summaryJa": "「私たちは、それがどのようなものになるか、少なくとも、どのようなものになるかという基礎を築こうとしているのです。」",
       "score": 43
@@ -1444,7 +1447,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 60,
+      "coverage": 61,
       "score": 48
     },
     {
@@ -1504,7 +1507,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 116,
+      "coverage": 118,
       "score": 30
     },
     {
@@ -1561,7 +1564,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 29,
+      "coverage": 30,
       "score": 21
     },
     {
@@ -1665,21 +1668,6 @@
       "score": -6
     },
     {
-      "id": "5b8eaa70a9641c6a",
-      "title": "Suno Endorses YouTube's Move to Demonetize Fully AI-Generated Songs",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcDlGdXZ1Z2dZMTJFSXU5TUV0akc0LThLYUtYS1dUQ0U2NlRSbHdBRFZ6SFN3MlFNU3dyenhiWVUzUW9QVVN2OU9vU0ZJcmNsZmFxYUNidUQ2eVBKbEVUQWIzdUMxWHdMLWtXODlad2s5UlFzbjNkR2lGQ2Rnd2Jqa3JB?oc=5",
-      "summary": "",
-      "published": "2026-12-07T20:00:00.000Z",
-      "source": "Variety",
-      "sourceId": "gnews-en-aimusic",
-      "via": "Googleニュース",
-      "category": "global",
-      "lang": "en",
-      "coverage": 1,
-      "titleJa": "Suno、YouTubeのAI完全生成楽曲の収益化停止措置を支持",
-      "score": 10
-    },
-    {
       "id": "90f61459b83bfcb0",
       "title": "Suno wants to redefine what counts as AI-generated music with new label",
       "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
@@ -1690,7 +1678,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 36,
+      "coverage": 37,
       "titleJa": "Sunoは、新しいレーベルでAI生成音楽の定義を見直したいと考えています",
       "summaryJa": "新しいラベルは、作成プロセスにおいてAIが使用されなかった、または最小限しか使用されなかったことを示すものではありません。",
       "score": 27
@@ -1822,6 +1810,21 @@
       "titleJa": "YouTubeが、完全にAIで作られた音楽をサブスクリプションの支払い対象から除外",
       "summaryJa": "最大の音楽ストリーミングサービスが、AI生成音楽に関する規則を厳格化する動きが次々と起こっています。しかし、彼らは音楽業界が望むほど速く、そして徹底的に動いているのでしょうか？それは依然として議論の余地があります。",
       "score": -6
+    },
+    {
+      "id": "5b8eaa70a9641c6a",
+      "title": "Suno Endorses YouTube's Move to Demonetize Fully AI-Generated Songs",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcDlGdXZ1Z2dZMTJFSXU5TUV0akc0LThLYUtYS1dUQ0U2NlRSbHdBRFZ6SFN3MlFNU3dyenhiWVUzUW9QVVN2OU9vU0ZJcmNsZmFxYUNidUQ2eVBKbEVUQWIzdUMxWHdMLWtXODlad2s5UlFzbjNkR2lGQ2Rnd2Jqa3JB?oc=5",
+      "summary": "",
+      "published": "2026-12-07T08:00:00.000Z",
+      "source": "Variety",
+      "sourceId": "gnews-en-aimusic",
+      "via": "Googleニュース",
+      "category": "global",
+      "lang": "en",
+      "coverage": 1,
+      "titleJa": "Suno、YouTubeのAI完全生成楽曲の収益化停止措置を支持",
+      "score": 10
     },
     {
       "id": "ece6bbbca577c468",
@@ -1979,8 +1982,8 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 2,
-      "score": 5
+      "coverage": 3,
+      "score": 13
     },
     {
       "id": "bc48874562a423f2",
@@ -2063,7 +2066,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 36,
+      "coverage": 37,
       "titleJa": "YouTubeがAI音楽の収益化を停止",
       "summaryJa": "YouTubeは、自社のプラットフォーム全体でAIが生成した音楽の収益化を停止しています。この動きは、TidalやDeezerなどの他のストリーミングプラットフォームが、AIによって完全に生成された音楽のほとんどをロイヤリティプールから削除する措置を講じた後に続くものです。また、アーティストの声を盗用するAIによる模倣者をフラグ付けするための、新しい類似性検出ツールも導入されます。YouTubeにはすでに動画の類似性検出機能がありましたが、",
       "score": 25
@@ -2310,7 +2313,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 45,
+      "coverage": 46,
       "score": 21
     },
     {
@@ -2380,7 +2383,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 92,
+      "coverage": 94,
       "score": 32
     },
     {
@@ -2410,7 +2413,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 44,
+      "coverage": 45,
       "titleJa": "YouTubeがAI音楽の収益化を停止し、音声のAIディープフェイク検出システムを導入",
       "summaryJa": "YouTubeのワリード・ディアブ氏が、同社のプラットフォームにおけるAIの有害な使用を規制するための新たな取り組みについて、新しいインタビューで説明しています。",
       "score": 25
@@ -2715,7 +2718,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 23,
+      "coverage": 24,
       "titleJa": "PRS for Musicが、a-ha、Coldplay、Oasis、Wham!の楽曲を挙げて、KodaがデンマークでSunoを相手取って起こした著作権訴訟に参加",
       "summaryJa": "Sunoのデンマークにおける法廷闘争が拡大、英国のPRSがKodaの訴訟に参加",
       "score": 34
@@ -2979,7 +2982,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 54,
+      "coverage": 55,
       "score": 38,
       "titleJa": "SunoがホリデーミュージックのAIリミックスをリリース",
       "summaryJa": "Sunoのユーザーは、パブリックドメインの楽曲を使用して、生成AIで「ジングルベル」、「ひいらぎ飾ろう」、「きよしこの夜」などのクリスマス定番曲を新たにアレンジできるようになりました。"
@@ -3980,7 +3983,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 60,
+      "coverage": 61,
       "score": 30
     },
     {
@@ -4036,7 +4039,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 35,
+      "coverage": 36,
       "titleJa": "The Chicksが、Sunoに対するジェイソン・イズベルの集団訴訟に参加。修正された訴状には16人の原告が追加され、v6を対象としている。",
       "summaryJa": "イズベルは8月31日に、デビッド・ロウリー、ガイ・フォーサイス、エドゥアルド・カレーとともに最初の訴訟を起こしました。",
       "score": 27
@@ -4356,21 +4359,6 @@
       "score": 28
     },
     {
-      "id": "76506de7a5ac7e04",
-      "title": "Tidal Bans AI Music, While Apple Music Sticks to Labels",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4ySnhRU2JhSGdZWkhONFFhaVZCd2pxcUxDR2kxdzJfdGhLUFdaWGI4Xzg3ZHNNcHdqMDgwdU0yamhzSzBnQVdwU250dVFRU3dhaC1valk5UlpjbFc3QlhKa3Y0aTU3Rnc?oc=5",
-      "summary": "",
-      "published": "2026-11-24T23:44:32.000Z",
-      "source": "MacRumors",
-      "sourceId": "gnews-en-aimusic",
-      "via": "Googleニュース",
-      "category": "global",
-      "lang": "en",
-      "coverage": 1,
-      "titleJa": "TidalがAI音楽を禁止する一方で、Apple Musicはレーベルにこだわっています",
-      "score": -6
-    },
-    {
       "id": "ef3aaebfe2ef85e6",
       "title": "Tidal、AI生成楽曲を全削除へ。対象は約2900万曲、人の創作的関与ある作品は除外",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1OV9Hd3Zzb2o4Smg1bUZ5TEZkbzdJYTRiWTRSSG9JNHFTeWxQVktDZTg4al81M18tNkpBVnJyRDItcjJuOE55ZHgtTVJNbkRpZG1raUFXb25OQUV6T0ZzMlBzc0c5ZzNqZjZRczhn?oc=5",
@@ -4630,6 +4618,21 @@
       "score": -3
     },
     {
+      "id": "76506de7a5ac7e04",
+      "title": "Tidal Bans AI Music, While Apple Music Sticks to Labels",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4ySnhRU2JhSGdZWkhONFFhaVZCd2pxcUxDR2kxdzJfdGhLUFdaWGI4Xzg3ZHNNcHdqMDgwdU0yamhzSzBnQVdwU250dVFRU3dhaC1valk5UlpjbFc3QlhKa3Y0aTU3Rnc?oc=5",
+      "summary": "",
+      "published": "2026-11-24T08:00:00.000Z",
+      "source": "MacRumors",
+      "sourceId": "gnews-en-aimusic",
+      "via": "Googleニュース",
+      "category": "global",
+      "lang": "en",
+      "coverage": 1,
+      "titleJa": "TidalがAI音楽を禁止する一方で、Apple Musicはレーベルにこだわっています",
+      "score": -6
+    },
+    {
       "id": "6ea3d3e74f1df015",
       "title": "Tidal Becomes First On-Demand Streaming Service to Ban AI Music From Its Platform",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoZVdUM3VFRm90eVpwNjl3UW9ycjVKcGo0QldFaUx6eVFaZTljMDc0bFRJOTFHZnZBOUtlcmZyMEl0VDBSLUJJZzFCMzI5elpPdnJOZUdkbTNSeGtNT09zMmRTejhNS3J5a3doWE9DOEZsZw?oc=5",
@@ -4819,7 +4822,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 15,
+      "coverage": 16,
       "titleJa": "SunoのAIビデオへの参入、DistroKidの文書、v6を巡る争いについて知っておくべき5つのこと",
       "summaryJa": "Sunoは今週ビデオ分野に進出し、DistroKidはAI検出に関する文書を提出し、UMGとソニーは2回目の訴訟を継続するために闘っています。",
       "score": 27
@@ -5410,7 +5413,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 121,
+      "coverage": 122,
       "score": 41
     },
     {
@@ -5424,7 +5427,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 103,
+      "coverage": 104,
       "titleJa": "UMGとソニーが、Sunoの訴訟でディストリビューターがAI検出文書を提出した後、DistroKidに対する召喚状請求を撤回",
       "summaryJa": "レーベルは、AI生成とフラグ付けされたDistroKidの楽曲の数、Sunoに帰属された楽曲の数、およびそれらの楽曲がどれだけの収益を上げたかに関するデータを求めていました。",
       "score": 27
@@ -5648,7 +5651,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 199,
+      "coverage": 200,
       "score": 41
     },
     {
@@ -5662,7 +5665,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 95,
+      "coverage": 96,
       "titleJa": "DistroKid、Sunoの著作権訴訟を受けてUMGとSonyにAIアップロードデータを提出。当初は拒否",
       "summaryJa": "大手DIYディストリビューターは、UMGとSonyがコンプライアンスを強制するために法的措置を講じた後、データを請求する召喚状に応じました。",
       "score": 34
@@ -5692,7 +5695,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 77,
+      "coverage": 78,
       "titleJa": "Sunoが、MiniMaxのモデルをベースにしたAIミュージックビデオツールをリリース。MiniMaxは、ディズニーやその他のハリウッドスタジオから訴えられている中国のAI企業",
       "summaryJa": "「ビジュアル」は、Sunoのプラットフォームで作成された楽曲に添える動画や画像を生成します",
       "score": 38
@@ -5756,7 +5759,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 109,
+      "coverage": 110,
       "titleJa": "各音楽聴取プラットフォームがAI音楽をどのように扱っているか（更新中）",
       "summaryJa": "BandcampのAI音楽の全面禁止からSpotifyの「AIペルソナ」アプローチまで、すべての音楽プラットフォームがAI生成コンテンツの氾濫にどのように対処しているかをご紹介します。",
       "score": 18
@@ -5772,7 +5775,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 87,
+      "coverage": 88,
       "titleJa": "ユニバーサルとソニーが、Sunoによる2件目の訴訟を凍結する動きに異議を唱え、Sunoの最新のAIモデルが少なくとも2028年までは審査を免れる可能性があると警告",
       "summaryJa": "レーベル各社は、6万件を超える録音物の所有権の証明を延期することを申し出ましたが、v6がどのようにトレーニングされたかについての証拠開示を今すぐ開始することを望んでいます。",
       "score": 27
@@ -5943,7 +5946,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 80,
+      "coverage": 81,
       "score": 28
     },
     {
