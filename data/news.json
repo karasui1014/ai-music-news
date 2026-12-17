@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T09:18:54.722Z",
+  "generatedAt": "2026-12-17T15:40:16.527Z",
   "count": 400,
-  "newCount": 43,
-  "translatedCount": 0,
+  "newCount": 42,
+  "translatedCount": 5,
   "ranking": [
     "82c7a71f1f010abe",
     "6433a18fce0f80c8",
@@ -11,8 +11,8 @@
     "bce11fd55526b62b",
     "bf9187e4c035fc3e",
     "6d8a0e15250ce3a4",
-    "9a82d20fadc0a558",
     "80ff7771c5afbd9f",
+    "9a82d20fadc0a558",
     "a4cc316e0afaefad"
   ],
   "sources": [
@@ -22,7 +22,7 @@
       "category": "jp",
       "ok": true,
       "fetched": 40,
-      "matched": 34,
+      "matched": 33,
       "error": null
     },
     {
@@ -103,7 +103,7 @@
       "category": "global",
       "ok": true,
       "fetched": 10,
-      "matched": 1,
+      "matched": 2,
       "error": null
     },
     {
@@ -121,7 +121,7 @@
       "category": "global",
       "ok": true,
       "fetched": 40,
-      "matched": 0,
+      "matched": 1,
       "error": null
     },
     {
@@ -297,6 +297,86 @@
   ],
   "items": [
     {
+      "id": "5ea37f5851ae0e66",
+      "title": "Superfans app OpenWav to close as startup pivots to AI agents",
+      "url": "https://musically.com/2026/12/17/superfans-app-openwav-to-close-as-startup-pivots-to-ai-agents/",
+      "summary": "Remember OpenWav? It’s the startup that appointed Wyclef Jean as its ‘chief music officer’ in June 2025, as it launched its superfan-engagement platform.",
+      "published": "2026-12-17T13:30:00.000Z",
+      "source": "Music Ally",
+      "sourceId": "musically",
+      "via": null,
+      "category": "global",
+      "lang": "en",
+      "coverage": 1,
+      "titleJa": "スーパーファン向けアプリOpenWavが終了、スタートアップがAIエージェントに方向転換",
+      "summaryJa": "OpenWavを覚えていますか？これは、2025年6月にスーパーファンエンゲージメントプラットフォームを立ち上げた際に、ワイクリフ・ジャンを「チーフ・ミュージック・オフィサー」に任命したスタートアップ企業です。",
+      "score": 12
+    },
+    {
+      "id": "9affb0928f7fb824",
+      "title": "Aiode and Delphos open up their AI-music tech to more creators",
+      "url": "https://musically.com/2026/12/17/aiode-and-delphos-open-up-their-ai-music-tech-to-more-creators/",
+      "summary": "Two AI-music startups that have built their pitch on working with musicians rather than replacing them have both made big moves this week, by opening their technology up to a much wider group of creators.",
+      "published": "2026-12-17T13:30:00.000Z",
+      "source": "Music Ally",
+      "sourceId": "musically",
+      "via": null,
+      "category": "global",
+      "lang": "en",
+      "coverage": 1,
+      "titleJa": "AiodeとDelphosがAI音楽テクノロジーをより多くのクリエイターに開放",
+      "summaryJa": "ミュージシャンに代わるのではなく、ミュージシャンとの連携を売り込んできた2つのAI音楽スタートアップ企業が、今週ともに大きな動きを見せました。そのテクノロジーをはるかに幅広いクリエイター層に開放したのです。",
+      "score": 12
+    },
+    {
+      "id": "77d7fb0ba30a5cf9",
+      "title": "Report: Spotify AI-remix tool will pay royalties in three ways",
+      "url": "https://musically.com/2026/12/17/report-spotify-ai-remix-tool-will-pay-royalties-in-three-ways/",
+      "summary": "Spotify’s upcoming AI tool for fan-made remixes and covers will pay musicians (via their rightsholders) in three ways, according to a report by Billboard, the details of which have been confirmed by the streaming service.",
+      "published": "2026-12-17T13:30:00.000Z",
+      "source": "Music Ally",
+      "sourceId": "musically",
+      "via": null,
+      "category": "global",
+      "lang": "en",
+      "coverage": 1,
+      "titleJa": "レポート：SpotifyのAIリミックスツールは3つの方法でロイヤリティを支払う",
+      "summaryJa": "Billboardの報道によると、Spotifyのファンによるリミックスやカバー曲用のAIツールは、ミュージシャン（およびその権利者）に3つの方法で報酬を支払うことになります。この詳細は、ストリーミングサービスによって確認されています。",
+      "score": 19
+    },
+    {
+      "id": "7060969567b33e4c",
+      "title": "Native Instruments opens up Maschine+ to custom firmware, third-party plugins and AI control",
+      "url": "https://www.musicradar.com/music-tech/native-instruments-opens-up-maschine-to-custom-firmware-third-party-plugins-and-ai-control",
+      "summary": "The \"biggest software update\" in the Maschine+'s history could completely reimagine what this standalone groovebox can do",
+      "published": "2026-12-17T13:29:14.000Z",
+      "source": "MusicRadar",
+      "sourceId": "musicradar",
+      "via": null,
+      "category": "global",
+      "lang": "en",
+      "coverage": 1,
+      "titleJa": "Native InstrumentsがMaschine+をカスタムファームウェア、サードパーティ製プラグイン、AIコントロールに対応",
+      "summaryJa": "Maschine+の歴史における「最大のソフトウェアアップデート」により、このスタンドアローン・グルーブボックスの可能性が完全に生まれ変わるかもしれません",
+      "score": 23
+    },
+    {
+      "id": "b298ee206997053d",
+      "title": "Sony, Universal, Warner, and T-Series seek to overturn Indian court ruling that favored OpenAI on AI training (report)",
+      "url": "https://www.musicbusinessworldwide.com/sony-universal-warner-and-t-series-seek-to-overturn-indian-court-ruling-that-favored-openai-on-ai-training-report/",
+      "summary": "The companies argue in court filings that the ruling threatens the licensing revenues of music companies and the incomes of artists in India",
+      "published": "2026-12-17T12:16:46.000Z",
+      "source": "Music Business Worldwide",
+      "sourceId": "mbw",
+      "via": null,
+      "category": "global",
+      "lang": "en",
+      "coverage": 1,
+      "titleJa": "ソニー、ユニバーサル、ワーナー、T-Seriesが、AIトレーニングに関してOpenAIに有利なインドの裁判所の判決を覆そうとしている（報道）",
+      "summaryJa": "両社は裁判所に提出した書類の中で、この判決が音楽会社のライセンス収入とインドのアーティストの収入を脅かすものであると主張しています。",
+      "score": 12
+    },
+    {
       "id": "804083125bde33f5",
       "title": "曲を作るだけじゃない。Googleの音楽生成AI「Lyria 4」で創作が変わる？",
       "url": "https://www.gizmodo.jp/article/google-lyria-4-ai-music-editing/",
@@ -307,8 +387,8 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 2,
-      "score": 32
+      "coverage": 3,
+      "score": 40
     },
     {
       "id": "7035649ca35915b5",
@@ -399,7 +479,7 @@
       "coverage": 1,
       "titleJa": "Anthropicでは、AIエージェントが人間のスタッフを「大幅に上回る」ようになった",
       "summaryJa": "今後数年間、AIエージェントが音楽業界の企業でどのような役割を果たすのか疑問に思っていますか？Anthropicは、エージェントをどのように活用しているかについて詳細な記事を公開しています。ただし、その情報源を考えると、これは明らかに超早期導入の事例であることは明らかです。この記事はMusic Allyによるものです。",
-      "score": 12
+      "score": 7
     },
     {
       "id": "69183106be968205",
@@ -415,7 +495,7 @@
       "coverage": 1,
       "titleJa": "Apple Musicが「Selfie Sing」機能を展開し、AI検索をテスト",
       "summaryJa": "Appleは、2022年12月に導入したカラオケモード「Apple Music Sing」に新機能を追加しました。「Selfie Sing」は、ユーザーが楽曲に合わせて歌っている自分自身を撮影できるようにする機能で、現在利用可能です。",
-      "score": 23
+      "score": 18
     },
     {
       "id": "c63858111d8f6b36",
@@ -431,7 +511,7 @@
       "coverage": 1,
       "titleJa": "GoogleのLyria 4は、ミュージシャンのスタジオパートナーとして売り出されています。",
       "summaryJa": "Googleは、AI音楽モデルの最新バージョンであるLyria 4をリリースし、これを人間のミュージシャンやプロデューサーにとって「スタジオでのコラボレーター」として強く位置づけています。",
-      "score": 21
+      "score": 16
     },
     {
       "id": "30e475db40713674",
@@ -444,10 +524,10 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 5,
+      "coverage": 6,
       "titleJa": "Sunoが「こもった音」に関するユーザーの苦情を受け、AI音楽モデルv6.1をリリース",
       "summaryJa": "Sunoによると、v6.1はより長い楽曲において品質をより安定させ、プロンプトにより忠実に従うとのことです。サブスクリプション会員への追加料金は発生しません。",
-      "score": 56
+      "score": 51
     },
     {
       "id": "0dce57b80556a64c",
@@ -461,7 +541,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 15
+      "score": 10
     },
     {
       "id": "bb4c2805ee3ee136",
@@ -502,7 +582,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 7,
+      "coverage": 8,
       "score": 54
     },
     {
@@ -544,7 +624,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 7,
+      "coverage": 8,
       "score": 54
     },
     {
@@ -558,7 +638,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 13,
+      "coverage": 15,
       "score": 54
     },
     {
@@ -572,7 +652,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 13,
+      "coverage": 14,
       "score": 54
     },
     {
@@ -586,7 +666,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 10,
+      "coverage": 12,
       "score": 54
     },
     {
@@ -614,7 +694,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 14,
+      "coverage": 16,
       "score": 64
     },
     {
@@ -701,7 +781,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 14,
+      "coverage": 16,
       "score": 54
     },
     {
@@ -715,10 +795,10 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 2,
+      "coverage": 3,
       "titleJa": "GoogleがLyria 4を発表：スタジオでコラボレーターのように機能するように構築されたAI音楽モデル",
       "summaryJa": "Googleの最新の音楽モデルは、音符を生成する前に各楽曲を計画するため、ユーザーは最初からやり直すことなく、1つの歌詞を書き直したり、1つの楽器をリワークしたりできます。",
-      "score": 35
+      "score": 43
     },
     {
       "id": "fd803ee44b47d641",
@@ -931,7 +1011,7 @@
       "coverage": 1,
       "titleJa": "BBCのチャート番組は、AIによる抗議ソング「Touched by the BBC」を流さない",
       "summaryJa": "英国の放送局BBCは、動画ストリーミングサービスにライセンス料を拡大する可能性のある提案を批判する、AIが生成した風刺的な楽曲を毎週のチャート番組で流さないという決定に対する批判をかわしています。",
-      "score": 7
+      "score": 3
     },
     {
       "id": "ef7a1f80268fd81e",
@@ -947,7 +1027,7 @@
       "coverage": 1,
       "titleJa": "PNK Audioは、韓国の楽器のバーチャルAIバージョンを制作しています",
       "summaryJa": "韓国のスタートアップ企業PNK Audioは、AIを興味深い用途に活用しています。それは、世界中のプロデューサーが使用できる、韓国の伝統楽器のバーチャル版を作成することです。",
-      "score": 7
+      "score": 3
     },
     {
       "id": "9a82d20fadc0a558",
@@ -963,7 +1043,7 @@
       "coverage": 1,
       "titleJa": "ElevenLabsがAIで復元したアーティストの声を集めた「Impact Album」をリリース",
       "summaryJa": "AI企業ElevenLabsが最新のコンピレーションアルバムをリリースしました。今回は、同社のテクノロジーを使用して歌声を復元または作成した7人のアーティストが収録されています。",
-      "score": 27
+      "score": 23
     },
     {
       "id": "86b8be76cd388890",
@@ -979,7 +1059,7 @@
       "coverage": 1,
       "titleJa": "LANDRがフェアトレードAIプログラムを開始 – アーティストがAIトレーニングに参加し、楽曲に対して公正な報酬を得られるように",
       "summaryJa": "LANDRは、対象となる楽曲1曲につき10ドルの前払い金を提供しています。この記事「LANDRがフェアトレードAIプログラムを開始 – アーティストがAIトレーニングに参加し、楽曲に対して公正な報酬を得られるように」は、MusicTechに最初に掲載されました。",
-      "score": 7
+      "score": 3
     },
     {
       "id": "82c7a71f1f010abe",
@@ -992,7 +1072,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 15,
+      "coverage": 16,
       "score": 77
     },
     {
@@ -1008,6 +1088,21 @@
       "lang": "ja",
       "coverage": 1,
       "score": -1
+    },
+    {
+      "id": "ed261166b351ab5f",
+      "title": "All the latest in AI ‘music’",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaXl2XzVuUmRDck92VFVjRTNRSkthcnZiakEzMnY0T01qMHpmMGduS2ZaUHJiOVFETy12SHBGelNCZlpRN2twVFJRaDM1ZzROWGJkcHhUNUFJUWU1Z1Y4bFBQRzIyeU1EVjdieDhNWXNPdUZaR0Y4VlVZTHJqcFdfU0NXVF9kUWF4NzBIMjNpbHRXQUE?oc=5",
+      "summary": "",
+      "published": "2026-12-13T20:57:22.000Z",
+      "source": "The Verge",
+      "sourceId": "gnews-en-aimusic",
+      "via": "Googleニュース",
+      "category": "global",
+      "lang": "en",
+      "coverage": 1,
+      "titleJa": "AI「音楽」の最新情報",
+      "score": 3
     },
     {
       "id": "a4cc316e0afaefad",
@@ -1047,7 +1142,7 @@
       "summary": "",
       "published": "2026-12-12T05:46:55.000Z",
       "source": "伊賀タウン情報 YOU",
-      "sourceId": "gnews-ja-suno",
+      "sourceId": "gnews-ja-aimusic",
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
@@ -1093,7 +1188,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 11,
+      "coverage": 12,
       "titleJa": "メジャーレーベルがスノとイレブンラボにひざまずく中、インディーレーベルは権利を求めて戦う",
       "summaryJa": "「私たちは、それがどのようなものになるか、少なくとも、どのようなものになるかという基礎を築こうとしているのです。」",
       "score": 43
@@ -1233,7 +1328,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 6
+      "score": -3
     },
     {
       "id": "fa04dc6adf7c0a73",
@@ -1249,7 +1344,7 @@
       "coverage": 1,
       "titleJa": "AI最新情報：Neutuneの契約、IFPIスウェーデンの調査、米国の姿勢",
       "summaryJa": "本日お届けするAI音楽に焦点を当てたまとめは、韓国のスタートアップ企業Neutuneから始まります。同社は、そのMixAudioおよびmusicDNAプラットフォームに関するいくつかの新規契約とパイロットプロジェクトを発表しました。",
-      "score": 3
+      "score": -6
     },
     {
       "id": "bc07ef39b7ccc162",
@@ -1265,7 +1360,7 @@
       "coverage": 1,
       "titleJa": "Stochastic Labがクセナキスに触発された生成作曲をiOSに導入",
       "summaryJa": "Martin AdlerのStochastic Labは、イアニス・クセナキスに触発されたiOSの生成作曲ツールで、確率ベースの音符生成、サンプリングされたオーケストラ音、編集可能なグラフィックスコア、シーケンシング、およびAUv3サポートを組み合わせています。…続きを読む Stochastic Labがクセナキスにインスパイアされたジェネレーティブ・コンポジションをiOSに導入",
-      "score": 3
+      "score": -6
     },
     {
       "id": "95e1a91183a33228",
@@ -1281,7 +1376,7 @@
       "coverage": 1,
       "titleJa": "LANDRが、どの配信業者を利用しているアーティストにもフェアトレードAIライセンスプログラムを提供開始。楽曲1曲あたり10ドルの前払いを提供",
       "summaryJa": "AIライセンスプログラムを利用するアーティストに対する制限の解除",
-      "score": 21
+      "score": 12
     },
     {
       "id": "cd2e5281bd779d0e",
@@ -1297,7 +1392,7 @@
       "coverage": 1,
       "titleJa": "ディストリビューターはAI音楽にどのように取り組んでいますか？3社に尋ねてみました",
       "summaryJa": "AIが生成した膨大な量の音楽がストリーミングサービスに押し寄せている。Deezerによると、1日あたり約9万曲にのぼるという。",
-      "score": 3
+      "score": -6
     },
     {
       "id": "0f32f8e977470374",
@@ -1311,7 +1406,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 15
+      "score": 6
     },
     {
       "id": "5b2e221db1331142",
@@ -1519,7 +1614,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 63,
+      "coverage": 64,
       "score": 48
     },
     {
@@ -1579,7 +1674,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 123,
+      "coverage": 125,
       "score": 30
     },
     {
@@ -1750,7 +1845,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 39,
+      "coverage": 40,
       "titleJa": "Sunoは、新しいレーベルでAI生成音楽の定義を見直したいと考えています",
       "summaryJa": "新しいラベルは、作成プロセスにおいてAIが使用されなかった、または最小限しか使用されなかったことを示すものではありません。",
       "score": 27
@@ -1782,7 +1877,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 28,
+      "coverage": 29,
       "titleJa": "意外な展開：Sunoが、AI生成音楽を100%収益化停止とするYouTubeの動きを支持",
       "summaryJa": "Sunoの投稿には、「意図の低い音楽の収益化を停止することが、音楽エコシステムにとって有益である理由」というサブタイトルがついています。",
       "score": 34
@@ -2138,25 +2233,10 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 38,
+      "coverage": 39,
       "titleJa": "YouTubeがAI音楽の収益化を停止",
       "summaryJa": "YouTubeは、自社のプラットフォーム全体でAIが生成した音楽の収益化を停止しています。この動きは、TidalやDeezerなどの他のストリーミングプラットフォームが、AIによって完全に生成された音楽のほとんどをロイヤリティプールから削除する措置を講じた後に続くものです。また、アーティストの声を盗用するAIによる模倣者をフラグ付けするための、新しい類似性検出ツールも導入されます。YouTubeにはすでに動画の類似性検出機能がありましたが、",
       "score": 25
-    },
-    {
-      "id": "ed261166b351ab5f",
-      "title": "All the latest in AI ‘music’",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaXl2XzVuUmRDck92VFVjRTNRSkthcnZiakEzMnY0T01qMHpmMGduS2ZaUHJiOVFETy12SHBGelNCZlpRN2twVFJRaDM1ZzROWGJkcHhUNUFJUWU1Z1Y4bFBQRzIyeU1EVjdieDhNWXNPdUZaR0Y4VlVZTHJqcFdfU0NXVF9kUWF4NzBIMjNpbHRXQUE?oc=5",
-      "summary": "",
-      "published": "2026-12-06T16:21:15.000Z",
-      "source": "The Verge",
-      "sourceId": "gnews-en-aimusic",
-      "via": "Googleニュース",
-      "category": "global",
-      "lang": "en",
-      "coverage": 1,
-      "titleJa": "AI「音楽」の最新情報",
-      "score": -6
     },
     {
       "id": "2f2aca7081aa90da",
@@ -2385,7 +2465,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 48,
+      "coverage": 49,
       "score": 21
     },
     {
@@ -2455,7 +2535,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 96,
+      "coverage": 97,
       "score": 32
     },
     {
@@ -2485,7 +2565,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 47,
+      "coverage": 48,
       "titleJa": "YouTubeがAI音楽の収益化を停止し、音声のAIディープフェイク検出システムを導入",
       "summaryJa": "YouTubeのワリード・ディアブ氏が、同社のプラットフォームにおけるAIの有害な使用を規制するための新たな取り組みについて、新しいインタビューで説明しています。",
       "score": 25
@@ -2790,7 +2870,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 26,
+      "coverage": 27,
       "titleJa": "PRS for Musicが、a-ha、Coldplay、Oasis、Wham!の楽曲を挙げて、KodaがデンマークでSunoを相手取って起こした著作権訴訟に参加",
       "summaryJa": "Sunoのデンマークにおける法廷闘争が拡大、英国のPRSがKodaの訴訟に参加",
       "score": 34
@@ -2980,10 +3060,10 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 3,
+      "coverage": 4,
       "titleJa": "テイラー・スウィフトがAIについて語る：「自分の音楽を守るために必要なことは何でもする」",
       "summaryJa": "The Hollywood Reporterの表紙を飾った貴重なインタビューで、世界で最も有名なアーティストの一人が音楽業界におけるAIの立場について語りました。",
-      "score": 10
+      "score": 18
     },
     {
       "id": "835e79af6a8f8403",
@@ -3054,7 +3134,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 57,
+      "coverage": 58,
       "score": 38,
       "titleJa": "SunoがホリデーミュージックのAIリミックスをリリース",
       "summaryJa": "Sunoのユーザーは、パブリックドメインの楽曲を使用して、生成AIで「ジングルベル」、「ひいらぎ飾ろう」、「きよしこの夜」などのクリスマス定番曲を新たにアレンジできるようになりました。"
@@ -3070,10 +3150,10 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 2,
+      "coverage": 3,
       "titleJa": "Udioは、12月18日までに「プロンプトと出力ログ」のサンプルをSony Musicに提出するよう命じられました",
       "summaryJa": "ユーザープロンプトの記録とAIプラットフォームが生成したトラックは、ソニー・ミュージックがUdioと繰り広げる著作権訴訟における最新の証拠です。",
-      "score": 18
+      "score": 26
     },
     {
       "id": "2b0731142170c192",
@@ -4055,7 +4135,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 63,
+      "coverage": 64,
       "score": 30
     },
     {
@@ -4111,7 +4191,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 38,
+      "coverage": 39,
       "titleJa": "The Chicksが、Sunoに対するジェイソン・イズベルの集団訴訟に参加。修正された訴状には16人の原告が追加され、v6を対象としている。",
       "summaryJa": "イズベルは8月31日に、デビッド・ロウリー、ガイ・フォーサイス、エドゥアルド・カレーとともに最初の訴訟を起こしました。",
       "score": 27
@@ -4413,7 +4493,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 50,
+      "coverage": 51,
       "score": 39
     },
     {
@@ -4894,7 +4974,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 18,
+      "coverage": 19,
       "titleJa": "SunoのAIビデオへの参入、DistroKidの文書、v6を巡る争いについて知っておくべき5つのこと",
       "summaryJa": "Sunoは今週ビデオ分野に進出し、DistroKidはAI検出に関する文書を提出し、UMGとソニーは2回目の訴訟を継続するために闘っています。",
       "score": 27
@@ -5027,7 +5107,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 10,
+      "coverage": 11,
       "titleJa": "The Binding of Isaacの開発者がRepentance PlusからAI音楽を削除",
       "summaryJa": "『The Binding of Isaac: Repentance Plus』は、ゲームの特定のセクションでAI音楽が使用されていることが判明した後、ここ数日間Steamでレビュー爆撃を受けています。RedditユーザーのShweetsStuffさんが、グランド・セフト・オートをテーマにしたセクションで使用されている楽曲を発見しました。Sunoのメタデータを含む複数の音声ファイルが見つかり、それらは",
       "score": 27
@@ -5485,7 +5565,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 124,
+      "coverage": 125,
       "score": 41
     },
     {
@@ -5499,7 +5579,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 106,
+      "coverage": 107,
       "titleJa": "UMGとソニーが、Sunoの訴訟でディストリビューターがAI検出文書を提出した後、DistroKidに対する召喚状請求を撤回",
       "summaryJa": "レーベルは、AI生成とフラグ付けされたDistroKidの楽曲の数、Sunoに帰属された楽曲の数、およびそれらの楽曲がどれだけの収益を上げたかに関するデータを求めていました。",
       "score": 27
@@ -5723,7 +5803,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 202,
+      "coverage": 203,
       "score": 41
     },
     {
@@ -6152,82 +6232,6 @@
       "lang": "en",
       "coverage": 1,
       "titleJa": "Deezer-Ipsos調査： 80%の人がAI音楽のラベル表示を希望",
-      "score": -6
-    },
-    {
-      "id": "7b5da3adfd0aeaca",
-      "title": "韓国のAI楽曲が初の音楽チャート1位に！ILLIT、RESCENEらの新曲を抑え首位に（Kstyle）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PY3VCdGV0Y0sySllrYkU2ZUJiTHg3V1hTLVB0OHhScHc3a3VyRUVTZlhCVEkxbEpjUUQ1Wm5zT0trUEZfempWWU5Ed1pLZHVheVdjMENhQ01jc0FKQTdaSC02MXJyWTJDa1BBb0E4R3JxWDRmMmdKSW9yamVaa1E?oc=5",
-      "summary": "",
-      "published": "2026-11-17T07:18:18.000Z",
-      "source": "Yahoo!ニュース",
-      "sourceId": "gnews-ja-aimusic",
-      "via": "Googleニュース",
-      "category": "jp",
-      "lang": "ja",
-      "coverage": 1,
-      "score": -3
-    },
-    {
-      "id": "56692bf7d31efcf8",
-      "title": "TuneArt is an indie AI-music-video maker with a pay-as-you-go model",
-      "url": "https://musically.com/2026/11/17/tuneart-ai-music-video-maker/",
-      "summary": "Alongside our coverage of the AI-music space, Music Ally tries to keep up with developments in adjacent GenAI areas. The post is from Music Ally .",
-      "published": "2026-11-17T06:00:00.000Z",
-      "source": "Music Ally",
-      "sourceId": "musically",
-      "via": null,
-      "category": "global",
-      "lang": "en",
-      "coverage": 1,
-      "titleJa": "TuneArtは、従量課金制モデルのインディーAIミュージックビデオメーカーです",
-      "summaryJa": "Music Allyは、AI音楽分野の報道に加え、隣接する生成AI分野の動向にも注目しています。この記事はMusic Allyによるものです。",
-      "score": -6
-    },
-    {
-      "id": "09d22677f5bade97",
-      "title": "シンセアプリのリジェクトが続出。Appleが審査にAIを使ってるせい？",
-      "url": "https://www.gizmodo.jp/article/2611-apple-app-store-synth-app-rejection-ai/",
-      "summary": "シンセアプリの度重なるリジェクトや審査遅延について解説。AIを活用したApp Storeの審査プロセスと開発者が直面する課題をお伝えします。",
-      "published": "2026-11-17T06:00:00.000Z",
-      "source": "ギズモード・ジャパン",
-      "sourceId": "gizmodo-jp",
-      "via": null,
-      "category": "jp",
-      "lang": "ja",
-      "coverage": 1,
-      "score": 11
-    },
-    {
-      "id": "b5b8d555e0a14eb4",
-      "title": "IDOL’s Labelcamp launches AI Connector, letting distributors and labels run supply chain operations through Claude and ChatGPT",
-      "url": "https://www.musicbusinessworldwide.com/idols-labelcamp-launches-ai-connector-letting-distributors-and-labels-run-supply-chain-operations-through-claude-and-chatgpt/",
-      "summary": "Labelcamp is owned by Paris-headquartered distributor IDOL, and has handled IDOL's own distribution for more than 15 years.",
-      "published": "2026-11-16T16:00:18.000Z",
-      "source": "Music Business Worldwide",
-      "sourceId": "mbw",
-      "via": null,
-      "category": "global",
-      "lang": "en",
-      "coverage": 1,
-      "titleJa": "IDOLのLabelcampがAIコネクターをリリース。ディストリビューターやレーベルがClaudeやChatGPTを通じてサプライチェーン業務を運営できるように",
-      "summaryJa": "Labelcampは、パリに本社を置くディストリビューターIDOLが所有しており、15年以上IDOL自身のディストリビューションを担当してきました。",
-      "score": 5
-    },
-    {
-      "id": "8a48c3fe91b7a782",
-      "title": "ByteDance sued by automotive photography firm EVOX, alleging TikTok parent copied 7,095 images to train its Seedream AI image generator",
-      "url": "https://www.musicbusinessworldwide.com/bytedance-sued-by-automotive-photography-firm-evox-alleging-tiktok-parent-copied-7095-images-to-train-its-seedream-ai-image-generator/",
-      "summary": "EVOX, based in California, says it has spent more than 30 years building a library of photographs covering several thousand vehicle makes and models.",
-      "published": "2026-11-16T15:41:07.000Z",
-      "source": "Music Business Worldwide",
-      "sourceId": "mbw",
-      "via": null,
-      "category": "global",
-      "lang": "en",
-      "coverage": 1,
-      "titleJa": "自動車写真撮影会社EVOXがByteDanceを提訴。TikTokの親会社がSeedream AI画像ジェネレーターのトレーニングに7,095枚の画像をコピーしたと主張",
-      "summaryJa": "カリフォルニア州に拠点を置くEVOXは、数千種類の自動車メーカーとモデルを網羅する写真ライブラリーの構築に30年以上を費やしてきたと述べている。",
       "score": -6
     }
   ]
