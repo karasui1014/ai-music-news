@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-20T17:34:45.423Z",
+  "generatedAt": "2026-12-21T00:00:08.493Z",
   "count": 400,
-  "newCount": 43,
-  "translatedCount": 1,
+  "newCount": 46,
+  "translatedCount": 2,
   "ranking": [
     "82c7a71f1f010abe",
     "6433a18fce0f80c8",
@@ -10,10 +10,10 @@
     "30e475db40713674",
     "8ea6b39fa0245417",
     "6b48cccbbe97a7d6",
+    "756634b54c4dfebd",
     "bf9187e4c035fc3e",
     "9a82d20fadc0a558",
-    "a4cc316e0afaefad",
-    "2a5963fe58e2702e"
+    "6d8a0e15250ce3a4"
   ],
   "sources": [
     {
@@ -76,7 +76,7 @@
       "category": "global",
       "ok": true,
       "fetched": 15,
-      "matched": 0,
+      "matched": 2,
       "error": null
     },
     {
@@ -256,7 +256,7 @@
       "category": "jp",
       "ok": true,
       "fetched": 30,
-      "matched": 1,
+      "matched": 0,
       "error": null
     },
     {
@@ -265,7 +265,7 @@
       "category": "jp",
       "ok": true,
       "fetched": 20,
-      "matched": 0,
+      "matched": 1,
       "error": null
     }
   ],
@@ -297,6 +297,52 @@
   ],
   "items": [
     {
+      "id": "756634b54c4dfebd",
+      "title": "【エンタメGO】キューブリックのムチャぶりに翻弄された作家たち。初4Kブルーレイ化『A.I.』の知られざる脚本開発史",
+      "url": "https://av.watch.impress.co.jp/docs/series/entamego/2164723.html",
+      "summary": "公開25周年を記念して、スティーヴン・スピルバーグ監督のSF大作『A.I.』(2001)が、初4K UHD化された。これはスタンリー・キューブリック監督が、長期に渡り構想を練っていた企画だったが、自身の死によって映画化を実現できなかった。だが生前、バトンタッチを約束されていたのが、スピルバーグだったのである。",
+      "published": "2026-12-20T23:00:00.000Z",
+      "source": "AV Watch",
+      "sourceId": "av-watch",
+      "via": null,
+      "category": "jp",
+      "lang": "ja",
+      "coverage": 1,
+      "score": 26
+    },
+    {
+      "id": "e3c4bd2bd567c51c",
+      "title": "FM-AI Puts A Trained Neural Network Inside The M-VAVE FM-1",
+      "url": "https://www.synthtopia.com/content/2026/12/20/fm-ai-trained-neural-network-m-vave-fm-1/",
+      "summary": "DanZai’s FM-AI firmware puts a trained neural network on the M-VAVE FM-1, generating music live and developing ideas from a player’s own phrases. The firmware and developer model files are out now.…",
+      "published": "2026-12-20T19:15:35.000Z",
+      "source": "Synthtopia",
+      "sourceId": "synthtopia",
+      "via": null,
+      "category": "global",
+      "lang": "en",
+      "coverage": 1,
+      "titleJa": "FM-AIがM-VAVE FM-1に学習済みのニューラルネットワークを搭載",
+      "summaryJa": "DanZaiのFM-AIファームウェアは、M-VAVE FM-1に学習済みのニューラルネットワークを搭載し、ライブで音楽を生成し、演奏者のフレーズからアイデアを展開します。ファームウェアと開発者モデルファイルが公開されました。…",
+      "score": 12
+    },
+    {
+      "id": "cf40389e06e367fc",
+      "title": "HAUTLLE’s Plains Signal Turns Wetland Conditions Into Generative Music",
+      "url": "https://www.synthtopia.com/content/2026/12/20/hautlle-plains-signal-generative-field-instrument/",
+      "summary": "HAUTLLE’s Plains Signal is a browser-based generative field instrument that uses weather, seasonal data and wildlife information from Kansas’ Baker Wetlands to shape evolving music and visuals.… Read More HAUTLLE’s Plains Signal Turns Wetland Conditions Into Generative Music",
+      "published": "2026-12-20T18:44:20.000Z",
+      "source": "Synthtopia",
+      "sourceId": "synthtopia",
+      "via": null,
+      "category": "global",
+      "lang": "en",
+      "coverage": 1,
+      "titleJa": "HAUTLLEのPlains Signalが湿地の状態を生成音楽に変える",
+      "summaryJa": "HAUTLLEのPlains Signalは、カンザス州のベイカー湿地帯の気象、季節データ、野生生物情報を使用して、進化する音楽とビジュアルを形作るブラウザベースのジェネレーティブフィールド楽器です。…続きを読む HAUTLLEのPlains Signalが湿地の状態をジェネレーティブミュージックに変える",
+      "score": 12
+    },
+    {
       "id": "8ea6b39fa0245417",
       "title": "韓国チャート4週連続1位の楽曲はAI作曲「騙された気分」…なぜAI音楽にモヤるのか？（ABEMA TIMES）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1majJaR0VyWTZiUTBKZjh1dVQyM3BWRnpxMkFhb1BiS1NFS0o0TFlMNjRsNkRvUTlqVTJlQWpIRkxoQlpTY0E5OXdUV2x2TjlYRGY5cUZiaEZ0OVhkdUNJVmtBM2VwcVJmSzhfVjhWSXRUTkJEMUZIU0h6TGMwTTQ?oc=5",
@@ -307,7 +353,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 7,
+      "coverage": 9,
       "score": 39
     },
     {
@@ -321,7 +367,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 8,
+      "coverage": 11,
       "score": 59
     },
     {
@@ -336,7 +382,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 35
+      "score": 30
     },
     {
       "id": "2a5963fe58e2702e",
@@ -350,7 +396,7 @@
       "category": "global",
       "lang": "en",
       "coverage": 1,
-      "score": 21,
+      "score": 16,
       "titleJa": "iHeartは「確実に人間による対応」を約束しました。Sunoがその意味を検証しようとしています"
     },
     {
@@ -484,7 +530,7 @@
       "lang": "en",
       "coverage": 1,
       "titleJa": "SunoがYouTubeのベテランを政策・政府関係業務の責任者に任命",
-      "score": 16
+      "score": 12
     },
     {
       "id": "5e007fdb511d4a66",
@@ -498,7 +544,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 30
+      "score": 26
     },
     {
       "id": "65e8ee8eab5c7c5a",
@@ -511,7 +557,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 14,
+      "coverage": 15,
       "titleJa": "Sunoの新しいSpin機能により、ユーザーはプロンプトを入力せずにAI音楽をリミックスできるようになりました",
       "summaryJa": "Spinを使用すると、ユーザーは楽器、テンポ、音楽スタイル、歌詞を試しながら、ほぼリアルタイムでフィードバックを得ることができます。",
       "score": 36
@@ -527,7 +573,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 13,
+      "coverage": 14,
       "titleJa": "Sunoで400曲を作ったソングライターが、Suno、RIAA、A2IM、YouTube、Tidalなどを相手取り、AIレーベルに関する独占禁止法違反による損害賠償として1億8,000万ドルを請求",
       "summaryJa": "アラバマ州のソングライターが歌詞を書き、ボーカルと楽器にはSunoを使用しました。彼は、自分の楽曲カタログが「AI生成」と烙印を押されるべきではないと言います。",
       "score": 36
@@ -638,7 +684,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 16,
+      "coverage": 17,
       "score": 39
     },
     {
@@ -775,7 +821,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 19,
+      "coverage": 20,
       "titleJa": "Sunoが「こもった音」に関するユーザーの苦情を受け、AI音楽モデルv6.1をリリース",
       "summaryJa": "Sunoによると、v6.1はより長い楽曲において品質をより安定させ、プロンプトにより忠実に従うとのことです。サブスクリプション会員への追加料金は発生しません。",
       "score": 47
@@ -833,7 +879,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 23,
+      "coverage": 25,
       "score": 50
     },
     {
@@ -875,7 +921,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 21,
+      "coverage": 22,
       "score": 50
     },
     {
@@ -889,7 +935,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 41,
+      "coverage": 43,
       "score": 50
     },
     {
@@ -903,7 +949,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 39,
+      "coverage": 41,
       "score": 50
     },
     {
@@ -917,7 +963,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 38,
+      "coverage": 40,
       "score": 50
     },
     {
@@ -945,7 +991,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 42,
+      "coverage": 44,
       "score": 60
     },
     {
@@ -1032,7 +1078,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 42,
+      "coverage": 44,
       "score": 50
     },
     {
@@ -1337,7 +1383,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 29,
+      "coverage": 30,
       "score": 77
     },
     {
@@ -1352,7 +1398,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": -1
+      "score": -10
     },
     {
       "id": "ed261166b351ab5f",
@@ -1367,7 +1413,7 @@
       "lang": "en",
       "coverage": 1,
       "titleJa": "AI「音楽」の最新情報",
-      "score": 3
+      "score": -6
     },
     {
       "id": "a4cc316e0afaefad",
@@ -1383,7 +1429,7 @@
       "coverage": 1,
       "titleJa": "Tensorpunkがサウンドデザイン、DJパフォーマンス用のVAELIS Neural Resamplerをリリース",
       "summaryJa": "TensorpunkのVAELISは、Stable Audio 3.0モデルを使用してサンプルと完全なトラックを変換するニューラルリサンプラーで、潜在的なエフェクト、演奏可能な楽器モード、ビート同期DJワークフローを備えています。…続きを読む TensorpunkがサウンドデザインやDJパフォーマンス用のニューラルリサンプラーVAELISをリリース",
-      "score": 23
+      "score": 14
     },
     {
       "id": "6dc40dfb9ffea5ea",
@@ -1439,7 +1485,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 25,
+      "coverage": 26,
       "titleJa": "メジャーレーベルがスノとイレブンラボにひざまずく中、インディーレーベルは権利を求めて戦う",
       "summaryJa": "「私たちは、それがどのようなものになるか、少なくとも、どのようなものになるかという基礎を築こうとしているのです。」",
       "score": 34
@@ -1579,6 +1625,20 @@
       "lang": "ja",
       "coverage": 1,
       "score": -3
+    },
+    {
+      "id": "ade877704dff2038",
+      "title": "【楽曲制作9,800円（税込）】㈱メディアエクシード、AIオリジナルソング制作サービス「カイシャのうた」を提供開始",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6eXlfTjFtbFJDRU1hM2FXZ0N1Z0lWYmJJaVJSeGRBVzlnSWtGRVdYMDg2alhlNi0tNTNDYWhVcTNmLVduVkhCUU9YNHYxOGFya2dlNlZseURFc3FRX0NsdTlBMFc5UUpWaXlj?oc=5",
+      "summary": "",
+      "published": "2026-12-11T08:00:00.000Z",
+      "source": "PR TIMES",
+      "sourceId": "gnews-ja-aimusic",
+      "via": "Googleニュース",
+      "category": "jp",
+      "lang": "ja",
+      "coverage": 1,
+      "score": 8
     },
     {
       "id": "b726ef9ac0c15088",
@@ -1816,7 +1876,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 30,
+      "coverage": 31,
       "titleJa": "Sunoが、ジェイソン・イスベルとザ・チックスの集団訴訟の拡大を却下するよう裁判所に要請。これは「影の州法知的財産権制度」を生み出すことになる、と主張",
       "summaryJa": "Sunoによると、20人の原告は、すでにレーベルや出版社を通じてライセンス供与済みの楽曲に対して、州法に基づく拒否権を求めているとのことです。",
       "score": 27
@@ -1907,7 +1967,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 77,
+      "coverage": 78,
       "score": 48
     },
     {
@@ -1967,7 +2027,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 151,
+      "coverage": 153,
       "score": 30
     },
     {
@@ -2109,7 +2169,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 53,
+      "coverage": 54,
       "titleJa": "Sunoは、新しいレーベルでAI生成音楽の定義を見直したいと考えています",
       "summaryJa": "新しいラベルは、作成プロセスにおいてAIが使用されなかった、または最小限しか使用されなかったことを示すものではありません。",
       "score": 27
@@ -2141,7 +2201,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 42,
+      "coverage": 43,
       "titleJa": "意外な展開：Sunoが、AI生成音楽を100%収益化停止とするYouTubeの動きを支持",
       "summaryJa": "Sunoの投稿には、「意図の低い音楽の収益化を停止することが、音楽エコシステムにとって有益である理由」というサブタイトルがついています。",
       "score": 34
@@ -2512,7 +2572,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 52,
+      "coverage": 53,
       "titleJa": "YouTubeがAI音楽の収益化を停止",
       "summaryJa": "YouTubeは、自社のプラットフォーム全体でAIが生成した音楽の収益化を停止しています。この動きは、TidalやDeezerなどの他のストリーミングプラットフォームが、AIによって完全に生成された音楽のほとんどをロイヤリティプールから削除する措置を講じた後に続くものです。また、アーティストの声を盗用するAIによる模倣者をフラグ付けするための、新しい類似性検出ツールも導入されます。YouTubeにはすでに動画の類似性検出機能がありましたが、",
       "score": 25
@@ -2842,7 +2902,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 109,
+      "coverage": 110,
       "score": 32
     },
     {
@@ -2872,7 +2932,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 61,
+      "coverage": 62,
       "titleJa": "YouTubeがAI音楽の収益化を停止し、音声のAIディープフェイク検出システムを導入",
       "summaryJa": "YouTubeのワリード・ディアブ氏が、同社のプラットフォームにおけるAIの有害な使用を規制するための新たな取り組みについて、新しいインタビューで説明しています。",
       "score": 25
@@ -3177,7 +3237,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 40,
+      "coverage": 41,
       "titleJa": "PRS for Musicが、a-ha、Coldplay、Oasis、Wham!の楽曲を挙げて、KodaがデンマークでSunoを相手取って起こした著作権訴訟に参加",
       "summaryJa": "Sunoのデンマークにおける法廷闘争が拡大、英国のPRSがKodaの訴訟に参加",
       "score": 34
@@ -3309,7 +3369,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 33,
+      "coverage": 34,
       "score": 41
     },
     {
@@ -3367,7 +3427,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 13,
+      "coverage": 14,
       "titleJa": "テイラー・スウィフトがAIについて語る：「自分の音楽を守るために必要なことは何でもする」",
       "summaryJa": "The Hollywood Reporterの表紙を飾った貴重なインタビューで、世界で最も有名なアーティストの一人が音楽業界におけるAIの立場について語りました。",
       "score": 18
@@ -3441,7 +3501,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 71,
+      "coverage": 72,
       "score": 38,
       "titleJa": "SunoがホリデーミュージックのAIリミックスをリリース",
       "summaryJa": "Sunoのユーザーは、パブリックドメインの楽曲を使用して、生成AIで「ジングルベル」、「ひいらぎ飾ろう」、「きよしこの夜」などのクリスマス定番曲を新たにアレンジできるようになりました。"
@@ -3457,7 +3517,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 16,
+      "coverage": 17,
       "titleJa": "Udioは、12月18日までに「プロンプトと出力ログ」のサンプルをSony Musicに提出するよう命じられました",
       "summaryJa": "ユーザープロンプトの記録とAIプラットフォームが生成したトラックは、ソニー・ミュージックがUdioと繰り広げる著作権訴訟における最新の証拠です。",
       "score": 34
@@ -3614,7 +3674,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 9,
+      "coverage": 10,
       "titleJa": "ドイツ、EUに対し、SunoのようなAI企業がAI生成音楽に対して権利保有者に支払うよう求める（報道）",
       "summaryJa": "ドイツ政府は、AI企業に対し、そのシステムが生成するコンテンツに対して権利保有者に支払いを行うことを求めています。",
       "score": 34
@@ -4456,7 +4516,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 77,
+      "coverage": 78,
       "score": 30
     },
     {
@@ -4498,7 +4558,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 52,
+      "coverage": 53,
       "titleJa": "The Chicksが、Sunoに対するジェイソン・イズベルの集団訴訟に参加。修正された訴状には16人の原告が追加され、v6を対象としている。",
       "summaryJa": "イズベルは8月31日に、デビッド・ロウリー、ガイ・フォーサイス、エドゥアルド・カレーとともに最初の訴訟を起こしました。",
       "score": 27
@@ -4800,7 +4860,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 63,
+      "coverage": 64,
       "score": 39
     },
     {
@@ -6158,70 +6218,6 @@
       "titleJa": "Sunoが、MiniMaxのモデルをベースにしたAIミュージックビデオツールをリリース。MiniMaxは、ディズニーやその他のハリウッドスタジオから訴えられている中国のAI企業",
       "summaryJa": "「ビジュアル」は、Sunoのプラットフォームで作成された楽曲に添える動画や画像を生成します",
       "score": 38
-    },
-    {
-      "id": "cca6144e6cde4ecf",
-      "title": "Tencent Music says AI content streams are ‘negligible’ – as it takes legal action over AI infringement",
-      "url": "https://www.musicbusinessworldwide.com/tencent-music-says-ai-content-streams-are-negligible-as-it-takes-legal-action-over-ai-infringement/",
-      "summary": "TME says streams of AI-generated content are declining as a share of listening",
-      "published": "2026-11-17T20:05:40.000Z",
-      "source": "Music Business Worldwide",
-      "sourceId": "mbw",
-      "via": null,
-      "category": "global",
-      "lang": "en",
-      "coverage": 1,
-      "titleJa": "テンセント・ミュージック、AIコンテンツのストリーミングは「ごくわずか」と主張。AIによる著作権侵害に対して法的措置を講じる",
-      "summaryJa": "TMEによると、リスニングにおけるAI生成コンテンツのストリーミングの割合は減少しているとのことです。",
-      "score": 1
-    },
-    {
-      "id": "2627170b333d9f78",
-      "title": "AI Threatens the Value We Put on Creativity",
-      "url": "https://www.musicbusinessworldwide.com/ai-threatens-the-value-we-put-on-creativity/",
-      "summary": "The following MBW op/ed comes from Joel Goodman, an Emmy-winning composer",
-      "published": "2026-11-17T18:23:41.000Z",
-      "source": "Music Business Worldwide",
-      "sourceId": "mbw",
-      "via": null,
-      "category": "global",
-      "lang": "en",
-      "coverage": 1,
-      "titleJa": "AIは私たちが創造性に置く価値を脅かしている",
-      "summaryJa": "以下のMBWの論説は、エミー賞受賞作曲家のジョエル・グッドマン氏によるものです。",
-      "score": -6
-    },
-    {
-      "id": "b7b12b56dea39bed",
-      "title": "Berlin’s largest electronic music venue, now a stage for debuting military AI",
-      "url": "https://cdm.link/berlin-clarity-launch-at-kraftwerk/",
-      "summary": "Berlin Kraftwerk, the former power plant in Berlin Mitte associated with Tresor and Ohm, was the venue last week for Helsing's launch of new agentic technology, Clarity. This platform uses the same controversial AI-driven approach implicated in accelerating the use of flawed intelligence and killing civilians in Palestine, Lebanon, and Iran. Kraftwerk's Head of Sales has taken sole responsibility…",
-      "published": "2026-11-17T18:19:34.000Z",
-      "source": "CDM",
-      "sourceId": "cdm",
-      "via": null,
-      "category": "global",
-      "lang": "en",
-      "coverage": 1,
-      "titleJa": "ベルリン最大の電子音楽会場が、軍事AIのデビューの舞台に",
-      "summaryJa": "ベルリン・ミッテにあるかつての発電所であり、TresorやAtonal Festivalと関連するベルリン・クラフトヴェルクは、先週、Helsingが新しいエージェンティックテクノロジー「Clarity」を発表した会場となりました。このプラットフォームは、誤った諜報情報の使用を加速し、パレスチナ、レバノン、イランで民間人を殺害したとされる、同じく物議を醸すAI主導のアプローチを採用しています。Kraftwerkのセールス責任者が単独で…",
-      "score": 5
-    },
-    {
-      "id": "45d62703254a4ff8",
-      "title": "How Each Music Listening Platform Is Treating AI Music (Updating)",
-      "url": "https://www.billboard.com/lists/how-each-music-listening-platform-treats-ai-music/",
-      "summary": "From Bandcamp's outright ban of AI music to Spotify's \"AI Personas\" approach, here's how all the music platforms are dealing with the flood of AI-generated content.",
-      "published": "2026-11-17T18:11:00.000Z",
-      "source": "Billboard",
-      "sourceId": "billboard",
-      "via": null,
-      "category": "global",
-      "lang": "en",
-      "coverage": 111,
-      "titleJa": "各音楽聴取プラットフォームがAI音楽をどのように扱っているか（更新中）",
-      "summaryJa": "BandcampのAI音楽の全面禁止からSpotifyの「AIペルソナ」アプローチまで、すべての音楽プラットフォームがAI生成コンテンツの氾濫にどのように対処しているかをご紹介します。",
-      "score": 18
     }
   ]
 }
