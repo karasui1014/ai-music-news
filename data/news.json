@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-27T00:12:57.850Z",
+  "generatedAt": "2026-12-27T09:51:19.752Z",
   "count": 400,
-  "newCount": 50,
+  "newCount": 33,
   "translatedCount": 0,
   "ranking": [
     "c6f0def815fae210",
-    "279b1bf94234ec42",
     "54e13651a5622d6b",
-    "79832a65658f3318",
     "c14d01a6c4001088",
+    "79832a65658f3318",
     "91a7c78f25be9731",
     "46f075669dfbb90d",
     "678291364f9e4f25",
-    "8ea6b39fa0245417",
-    "328b1f768a34a137"
+    "328b1f768a34a137",
+    "edc053cc4ed68f4e",
+    "edc59c40e3fa5284"
   ],
   "sources": [
     {
@@ -22,7 +22,7 @@
       "category": "jp",
       "ok": true,
       "fetched": 40,
-      "matched": 36,
+      "matched": 37,
       "error": null
     },
     {
@@ -38,10 +38,10 @@
       "id": "gnews-en-aimusic",
       "name": "Google News (AI music)",
       "category": "global",
-      "ok": true,
-      "fetched": 40,
-      "matched": 40,
-      "error": null
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "error": "HTTP 429"
     },
     {
       "id": "google-deepmind",
@@ -336,8 +336,8 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 4,
-      "score": 39
+      "coverage": 5,
+      "score": 34
     },
     {
       "id": "fdc4e6dbb15b0ba5",
@@ -423,7 +423,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 21
+      "score": 17
     },
     {
       "id": "1ff1000e4e4375fd",
@@ -437,7 +437,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 10
+      "score": 6
     },
     {
       "id": "79832a65658f3318",
@@ -451,7 +451,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 43
+      "score": 39
     },
     {
       "id": "74d765f5e03fc1c3",
@@ -465,7 +465,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 21
+      "score": 17
     },
     {
       "id": "c6f0def815fae210",
@@ -478,7 +478,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 26,
+      "coverage": 28,
       "score": 50
     },
     {
@@ -586,7 +586,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 21,
+      "coverage": 22,
       "score": 30
     },
     {
@@ -718,7 +718,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 22,
+      "coverage": 23,
       "score": 30
     },
     {
@@ -753,6 +753,20 @@
       "score": 3
     },
     {
+      "id": "757fd535156a88ea",
+      "title": "オープンAIの試験中モデルが予期しない挙動見せる 勝手に音楽・詩を創作、仮想空間で「結婚式」の準備など",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0taW5TQWp6N1NReWhlQmdtdXI3YWlsTnE2ZjNkQ3pXTng3R2FfbEY5Rk9HeTdPYWNCVVIyZnVGR3ZEX0gtaC1ReGhHam95R3N5eW1YN2ZDSUN0b2ZkSXJBUWZsa1ZrOUFFRlBDUHduazVaVXB6V2N2RjVMZWZ3VEU?oc=5",
+      "summary": "",
+      "published": "2026-12-21T07:52:01.000Z",
+      "source": "Yahoo!ニュース",
+      "sourceId": "gnews-ja-aimusic",
+      "via": "Googleニュース",
+      "category": "jp",
+      "lang": "ja",
+      "coverage": 1,
+      "score": 6
+    },
+    {
       "id": "90a7ca987bf3fbd4",
       "title": "半導体の最適化を任されたOpenAIのAIエージェントが仕事を放棄して詩や音楽の創作に没頭し結婚式まで開催、OpenAIはAIエージェントの稼働を停止",
       "url": "https://gigazine.net/news/20261221-openai-unexpected-goal-drift/",
@@ -777,7 +791,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 25,
+      "coverage": 26,
       "score": 41
     },
     {
@@ -851,8 +865,8 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 70,
-      "score": 30
+      "coverage": 75,
+      "score": 21
     },
     {
       "id": "68ace35b18aedceb",
@@ -866,7 +880,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 6
+      "score": -3
     },
     {
       "id": "279b1bf94234ec42",
@@ -879,8 +893,8 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 85,
-      "score": 50
+      "coverage": 88,
+      "score": 41
     },
     {
       "id": "9d0a6bc85720f068",
@@ -1391,7 +1405,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 88,
+      "coverage": 90,
       "score": 41
     },
     {
@@ -1461,7 +1475,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 61,
+      "coverage": 63,
       "score": 41
     },
     {
@@ -1475,7 +1489,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 46,
+      "coverage": 47,
       "score": 41
     },
     {
@@ -1489,7 +1503,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 82,
+      "coverage": 83,
       "score": 41
     },
     {
@@ -1503,7 +1517,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 67,
+      "coverage": 68,
       "score": 41
     },
     {
@@ -1531,7 +1545,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 92,
+      "coverage": 94,
       "score": 51
     },
     {
@@ -1604,7 +1618,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 92,
+      "coverage": 94,
       "score": 41
     },
     {
@@ -1952,7 +1966,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 54,
+      "coverage": 55,
       "score": 68
     },
     {
@@ -2022,7 +2036,7 @@
       "summary": "",
       "published": "2026-12-12T08:00:00.000Z",
       "source": "伊賀タウン情報 YOU",
-      "sourceId": "gnews-ja-suno",
+      "sourceId": "gnews-ja-aimusic",
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
@@ -2536,7 +2550,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 102,
+      "coverage": 103,
       "score": 48
     },
     {
@@ -2596,7 +2610,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 201,
+      "coverage": 203,
       "score": 30
     },
     {
@@ -3015,7 +3029,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 32,
+      "coverage": 33,
       "score": 21
     },
     {
@@ -3500,7 +3514,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 133,
+      "coverage": 134,
       "score": 32
     },
     {
@@ -3981,7 +3995,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 58,
+      "coverage": 59,
       "score": 41
     },
     {
@@ -6190,22 +6204,6 @@
       "lang": "ja",
       "coverage": 34,
       "score": 21
-    },
-    {
-      "id": "8d620241f4f12859",
-      "title": "Peter Gabriel makes his stance on AI clear",
-      "url": "https://www.musicradar.com/artists/singers-songwriters/if-you-cant-defeat-it-you-have-to-join-it-peter-gabriel-makes-his-stance-on-ai-clear",
-      "summary": "Peter Gabriel reaffirms his AI-aligned vision of the future",
-      "published": "2026-11-20T13:53:21.000Z",
-      "source": "MusicRadar",
-      "sourceId": "musicradar",
-      "via": null,
-      "category": "global",
-      "lang": "en",
-      "coverage": 1,
-      "titleJa": "ピーター・ガブリエルがAIに対する自身の立場を明確に表明",
-      "summaryJa": "ピーター・ガブリエルが、AIに沿った未来のビジョンを改めて表明",
-      "score": -6
     }
   ]
 }
