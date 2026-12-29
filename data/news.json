@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-29T03:18:12.726Z",
+  "generatedAt": "2026-12-29T10:28:43.097Z",
   "count": 400,
-  "newCount": 46,
-  "translatedCount": 0,
+  "newCount": 49,
+  "translatedCount": 1,
   "ranking": [
     "c6f0def815fae210",
     "54e13651a5622d6b",
+    "ad80c9f0b52c3460",
     "79832a65658f3318",
+    "25e5d5ec3c462493",
     "91a7c78f25be9731",
     "46f075669dfbb90d",
-    "edc053cc4ed68f4e",
     "3eeb2de532dd2beb",
     "74d765f5e03fc1c3",
-    "8660562ec2c7b249",
-    "d602816dedf63f4f"
+    "8660562ec2c7b249"
   ],
   "sources": [
     {
@@ -297,6 +297,34 @@
   ],
   "items": [
     {
+      "id": "25e5d5ec3c462493",
+      "title": "グーグル、音楽生成AI「Lyria 4」リリース | ニュース | IT×エンタメの最前線を届ける",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1MTnlJTDVxcEF4bUJHNmkwVm93cFRmenpuSE1KUUU3bTVmNGZwWVFZTVBSc284d2ktcUJnbGdkYjhqUkdBLThj?oc=5",
+      "summary": "",
+      "published": "2026-12-29T08:37:30.000Z",
+      "source": "MEDIAMIXI",
+      "sourceId": "gnews-ja-suno",
+      "via": "Googleニュース",
+      "category": "jp",
+      "lang": "ja",
+      "coverage": 1,
+      "score": 35
+    },
+    {
+      "id": "ad80c9f0b52c3460",
+      "title": "Suno、「人間が作った」バッジを12月7日発表——基準非公開のまま、配信の壁は越せるか",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE8zMWJJZFlJVTdzbnNEMVk2ZmtPdGtmdGdfbXloUUNTNzZFOVRvaVg4UE5jeW53RG80dU5POEtuZ3lLUQ?oc=5",
+      "summary": "",
+      "published": "2026-12-29T03:15:50.000Z",
+      "source": "shiritomo",
+      "sourceId": "gnews-ja-suno",
+      "via": "Googleニュース",
+      "category": "jp",
+      "lang": "ja",
+      "coverage": 1,
+      "score": 42
+    },
+    {
       "id": "d602816dedf63f4f",
       "title": "ブルーレイ3D絶滅危機。高い時に買う羽目になったノートPC、AIエージェントの本格導入 by 西川善司",
       "url": "https://av.watch.impress.co.jp/docs/topic/pb2026/2167944.html",
@@ -351,7 +379,7 @@
       "lang": "en",
       "coverage": 1,
       "titleJa": "アリババは、新しいAI音楽モデル「HappyShrimp 2.0」が歌手の声やアクセントなどをすべてコピーできると発表しました。",
-      "score": 18
+      "score": 14
     },
     {
       "id": "91a7c78f25be9731",
@@ -364,8 +392,8 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 12,
-      "score": 34
+      "coverage": 13,
+      "score": 30
     },
     {
       "id": "fdc4e6dbb15b0ba5",
@@ -536,7 +564,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 42,
+      "coverage": 44,
       "score": 50
     },
     {
@@ -628,7 +656,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 23,
+      "coverage": 24,
       "score": 47,
       "titleJa": "SunoがSpinをリリース。ユーザーはプロンプトの代わりにスライダーを使ってAI生成楽曲を再構成できるようになりました",
       "summaryJa": "Spinは、ユーザーが「材料」を変えるたびに新しい曲を次々と再生します。Sunoにすでに存在する曲は、ゆるやかなインスピレーションやカバーのベースとして利用できます。"
@@ -644,7 +672,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 29,
+      "coverage": 30,
       "score": 30
     },
     {
@@ -720,7 +748,7 @@
       "lang": "en",
       "coverage": 1,
       "titleJa": "AI音楽とは何かを誰が決めるのか？",
-      "score": 3
+      "score": -6
     },
     {
       "id": "0297fb7a1141cf24",
@@ -734,7 +762,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": -1
+      "score": -10
     },
     {
       "id": "1705f15a28756164",
@@ -791,7 +819,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 30,
+      "coverage": 31,
       "score": 21
     },
     {
@@ -864,7 +892,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 33,
+      "coverage": 34,
       "score": 32
     },
     {
@@ -938,7 +966,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 105,
+      "coverage": 109,
       "score": 21
     },
     {
@@ -966,7 +994,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 104,
+      "coverage": 106,
       "score": 41
     },
     {
@@ -1155,7 +1183,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 46,
+      "coverage": 47,
       "titleJa": "Sunoの新しいSpin機能により、ユーザーはプロンプトを入力せずにAI音楽をリミックスできるようになりました",
       "summaryJa": "Spinを使用すると、ユーザーは楽器、テンポ、音楽スタイル、歌詞を試しながら、ほぼリアルタイムでフィードバックを得ることができます。",
       "score": 27
@@ -1171,7 +1199,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 45,
+      "coverage": 46,
       "titleJa": "Sunoで400曲を作ったソングライターが、Suno、RIAA、A2IM、YouTube、Tidalなどを相手取り、AIレーベルに関する独占禁止法違反による損害賠償として1億8,000万ドルを請求",
       "summaryJa": "アラバマ州のソングライターが歌詞を書き、ボーカルと楽器にはSunoを使用しました。彼は、自分の楽曲カタログが「AI生成」と烙印を押されるべきではないと言います。",
       "score": 27
@@ -1311,7 +1339,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 37,
+      "coverage": 38,
       "score": 30
     },
     {
@@ -1419,7 +1447,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 51,
+      "coverage": 52,
       "titleJa": "Sunoが「こもった音」に関するユーザーの苦情を受け、AI音楽モデルv6.1をリリース",
       "summaryJa": "Sunoによると、v6.1はより長い楽曲において品質をより安定させ、プロンプトにより忠実に従うとのことです。サブスクリプション会員への追加料金は発生しません。",
       "score": 38
@@ -1478,7 +1506,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 104,
+      "coverage": 106,
       "score": 41
     },
     {
@@ -1548,7 +1576,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 77,
+      "coverage": 78,
       "score": 41
     },
     {
@@ -1562,7 +1590,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 54,
+      "coverage": 55,
       "score": 41
     },
     {
@@ -1576,7 +1604,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 96,
+      "coverage": 98,
       "score": 41
     },
     {
@@ -1618,7 +1646,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 103,
+      "coverage": 105,
       "score": 51
     },
     {
@@ -1691,7 +1719,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 105,
+      "coverage": 106,
       "score": 41
     },
     {
@@ -1737,9 +1765,9 @@
       "via": null,
       "category": "official",
       "lang": "en",
-      "coverage": 1,
+      "coverage": 2,
       "titleJa": "Lyria 4：音楽生成を共同制作へと進化させる",
-      "score": 3
+      "score": 11
     },
     {
       "id": "eb06b7ef9536df04",
@@ -1836,7 +1864,7 @@
       "title": "Sunoが「v6.1」公開、こもった音質を改善と主張――検証数値は非公開のまま",
       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE13bThjRlNZUkxhZFAwb1NkT1ZJWWR2a2g3WGZSd21zZnIxMVJDMEtjQTlEeklITGJ6bzhPSl83TFZVUQ?oc=5",
       "summary": "",
-      "published": "2026-12-15T03:15:15.000Z",
+      "published": "2026-12-15T08:00:00.000Z",
       "source": "shiritomo",
       "sourceId": "gnews-ja-suno",
       "via": "Googleニュース",
@@ -2039,7 +2067,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 62,
+      "coverage": 63,
       "score": 68
     },
     {
@@ -2109,7 +2137,7 @@
       "summary": "",
       "published": "2026-12-12T08:00:00.000Z",
       "source": "伊賀タウン情報 YOU",
-      "sourceId": "gnews-ja-suno",
+      "sourceId": "gnews-ja-aimusic",
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
@@ -2121,7 +2149,7 @@
       "title": "YouTube、完全AI音楽を収益化から除外へ。人間のアーティストへの還元に優先対応。歌声をAIから検出するツールも提供開始",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObVdPd21iS3pzTkkxenJaQmFydW4wYW1fYzJjOGhxOHVGbi11VFh1bzZRNFFQOTVkdWEtbi01WGZwdlhDMjhlY0I3cDJpSWtNOGRVQTFJaHJfdlNNbkU3cWpLNzM3N2lHenNhU2IyejB5Tm05NWZGM3BtWGZZcEhFN3l1SnVGdTdPcnl6SDkxck5ZbkFhZHFOdm80dE1lRHdPX21QYzdqQmk4OU1KRHRJanFOVVI?oc=5",
       "summary": "",
-      "published": "2026-12-11T16:41:02.000Z",
+      "published": "2026-12-12T08:00:00.000Z",
       "source": "Music Ally Japan",
       "sourceId": "gnews-ja-aimusic",
       "via": "Googleニュース",
@@ -2141,7 +2169,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 57,
+      "coverage": 58,
       "titleJa": "メジャーレーベルがスノとイレブンラボにひざまずく中、インディーレーベルは権利を求めて戦う",
       "summaryJa": "「私たちは、それがどのようなものになるか、少なくとも、どのようなものになるかという基礎を築こうとしているのです。」",
       "score": 34
@@ -2532,7 +2560,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 57,
+      "coverage": 58,
       "titleJa": "Sunoが、ジェイソン・イスベルとザ・チックスの集団訴訟の拡大を却下するよう裁判所に要請。これは「影の州法知的財産権制度」を生み出すことになる、と主張",
       "summaryJa": "Sunoによると、20人の原告は、すでにレーベルや出版社を通じてライセンス供与済みの楽曲に対して、州法に基づく拒否権を求めているとのことです。",
       "score": 27
@@ -2623,7 +2651,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 110,
+      "coverage": 111,
       "score": 48
     },
     {
@@ -2683,7 +2711,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 217,
+      "coverage": 219,
       "score": 30
     },
     {
@@ -2728,6 +2756,21 @@
       "lang": "ja",
       "coverage": 1,
       "score": -3
+    },
+    {
+      "id": "7c6da61affcd8db9",
+      "title": "Carl Craig joins class action image rights lawsuit against Suno",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVGtPMFJEMGE5S2ZvSDF2dWJYMmhDc2s5a180RzZGLWszaGx2ZkJoVU9GN2Y2aWFraElQSnZJM2EyMElIRkJWRk1hZlc5QVVTMm5vNkRrQUd1V3F6TnFyUWlKU3ZQdWtHS1JWNF9UUzEyWGV1eTlGbUs2dUN6Z2JCLVNWZGx0cThGaUR0MGxuWklTdDBJQ0hYWA?oc=5",
+      "summary": "",
+      "published": "2026-12-08T08:00:00.000Z",
+      "source": "Mixmag",
+      "sourceId": "gnews-en-aimusic",
+      "via": "Googleニュース",
+      "category": "global",
+      "lang": "en",
+      "coverage": 1,
+      "titleJa": "カール・クレイグが、Sunoに対する肖像権訴訟の集団訴訟に参加",
+      "score": 10
     },
     {
       "id": "a88d9d3c5f75b355",
@@ -2825,7 +2868,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 85,
+      "coverage": 86,
       "titleJa": "Sunoは、新しいレーベルでAI生成音楽の定義を見直したいと考えています",
       "summaryJa": "新しいラベルは、作成プロセスにおいてAIが使用されなかった、または最小限しか使用されなかったことを示すものではありません。",
       "score": 27
@@ -2857,7 +2900,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 74,
+      "coverage": 75,
       "titleJa": "意外な展開：Sunoが、AI生成音楽を100%収益化停止とするYouTubeの動きを支持",
       "summaryJa": "Sunoの投稿には、「意図の低い音楽の収益化を停止することが、音楽エコシステムにとって有益である理由」というサブタイトルがついています。",
       "score": 34
@@ -3102,7 +3145,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 40,
+      "coverage": 41,
       "score": 21
     },
     {
@@ -3215,7 +3258,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 23,
+      "coverage": 24,
       "score": 32
     },
     {
@@ -3257,7 +3300,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 84,
+      "coverage": 85,
       "titleJa": "YouTubeがAI音楽の収益化を停止",
       "summaryJa": "YouTubeは、自社のプラットフォーム全体でAIが生成した音楽の収益化を停止しています。この動きは、TidalやDeezerなどの他のストリーミングプラットフォームが、AIによって完全に生成された音楽のほとんどをロイヤリティプールから削除する措置を講じた後に続くものです。また、アーティストの声を盗用するAIによる模倣者をフラグ付けするための、新しい類似性検出ツールも導入されます。YouTubeにはすでに動画の類似性検出機能がありましたが、",
       "score": 25
@@ -3587,7 +3630,7 @@
       "via": null,
       "category": "jp",
       "lang": "ja",
-      "coverage": 141,
+      "coverage": 142,
       "score": 32
     },
     {
@@ -3617,7 +3660,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 93,
+      "coverage": 94,
       "titleJa": "YouTubeがAI音楽の収益化を停止し、音声のAIディープフェイク検出システムを導入",
       "summaryJa": "YouTubeのワリード・ディアブ氏が、同社のプラットフォームにおけるAIの有害な使用を規制するための新たな取り組みについて、新しいインタビューで説明しています。",
       "score": 25
@@ -3922,7 +3965,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 72,
+      "coverage": 73,
       "titleJa": "PRS for Musicが、a-ha、Coldplay、Oasis、Wham!の楽曲を挙げて、KodaがデンマークでSunoを相手取って起こした著作権訴訟に参加",
       "summaryJa": "Sunoのデンマークにおける法廷闘争が拡大、英国のPRSがKodaの訴訟に参加",
       "score": 34
@@ -4068,7 +4111,7 @@
       "via": "Googleニュース",
       "category": "jp",
       "lang": "ja",
-      "coverage": 66,
+      "coverage": 67,
       "score": 41
     },
     {
@@ -4126,7 +4169,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 45,
+      "coverage": 46,
       "titleJa": "テイラー・スウィフトがAIについて語る：「自分の音楽を守るために必要なことは何でもする」",
       "summaryJa": "The Hollywood Reporterの表紙を飾った貴重なインタビューで、世界で最も有名なアーティストの一人が音楽業界におけるAIの立場について語りました。",
       "score": 18
@@ -4200,7 +4243,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 103,
+      "coverage": 104,
       "score": 38,
       "titleJa": "SunoがホリデーミュージックのAIリミックスをリリース",
       "summaryJa": "Sunoのユーザーは、パブリックドメインの楽曲を使用して、生成AIで「ジングルベル」、「ひいらぎ飾ろう」、「きよしこの夜」などのクリスマス定番曲を新たにアレンジできるようになりました。"
@@ -4216,7 +4259,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 48,
+      "coverage": 49,
       "titleJa": "Udioは、12月18日までに「プロンプトと出力ログ」のサンプルをSony Musicに提出するよう命じられました",
       "summaryJa": "ユーザープロンプトの記録とAIプラットフォームが生成したトラックは、ソニー・ミュージックがUdioと繰り広げる著作権訴訟における最新の証拠です。",
       "score": 34
@@ -4373,7 +4416,7 @@
       "via": null,
       "category": "global",
       "lang": "en",
-      "coverage": 35,
+      "coverage": 36,
       "titleJa": "ドイツ、EUに対し、SunoのようなAI企業がAI生成音楽に対して権利保有者に支払うよう求める（報道）",
       "summaryJa": "ドイツ政府は、AI企業に対し、そのシステムが生成するコンテンツに対して権利保有者に支払いを行うことを求めています。",
       "score": 34
@@ -6155,51 +6198,6 @@
       "summary": "",
       "published": "2026-11-22T17:53:11.000Z",
       "source": "Meteora Web",
-      "sourceId": "gnews-ja-aimusic",
-      "via": "Googleニュース",
-      "category": "jp",
-      "lang": "ja",
-      "coverage": 1,
-      "score": -3
-    },
-    {
-      "id": "03999c6aca691f00",
-      "title": "Binding of Isaac developer removes AI music from Repentance Plus",
-      "url": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
-      "summary": "The Binding of Isaac: Repentance Plus has spent the last few days getting review-bombed on Steam after it was discovered that a particular segment of the game used AI music. Reddit user ShweetsStuff discovered the songs used during a Grand Theft Auto-themed section. They found several audio files with Suno metadata that pointed back to",
-      "published": "2026-11-22T17:25:20.000Z",
-      "source": "The Verge",
-      "sourceId": "theverge",
-      "via": null,
-      "category": "global",
-      "lang": "en",
-      "coverage": 21,
-      "titleJa": "The Binding of Isaacの開発者がRepentance PlusからAI音楽を削除",
-      "summaryJa": "『The Binding of Isaac: Repentance Plus』は、ゲームの特定のセクションでAI音楽が使用されていることが判明した後、ここ数日間Steamでレビュー爆撃を受けています。RedditユーザーのShweetsStuffさんが、グランド・セフト・オートをテーマにしたセクションで使用されている楽曲を発見しました。Sunoのメタデータを含む複数の音声ファイルが見つかり、それらは",
-      "score": 27
-    },
-    {
-      "id": "34db7e6c1f0a0254",
-      "title": "Why I Switched to AI Music for My YouTube Videos",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbndyMVFBMng5TFl0U0liNDcwaE1qaUdMa0hPUVg5Z2VWOHFueGMyRUhzWEZSSVIzWmktbnY1NmRpdktjeURCUkUwSDZranJ3X1cwS29BX1NFRzNjM0dXZG92aVlFZGRja3JmYXJZcFpKY1Zvbm1ha2hna0JZQUJweG5UNUtzNkhZVmJsNEZnQ3ZialdJcnBWN2xvdW1SNGlQVjZQYUxXV0hHVkU?oc=5",
-      "summary": "",
-      "published": "2026-11-22T17:15:40.000Z",
-      "source": "Fstoppers",
-      "sourceId": "gnews-en-aimusic",
-      "via": "Googleニュース",
-      "category": "global",
-      "lang": "en",
-      "coverage": 1,
-      "titleJa": "YouTube動画にAI音楽を採用した理由",
-      "score": -6
-    },
-    {
-      "id": "f2b3f422046ae417",
-      "title": "PLAVEをAI音楽グループと誤認したユニセフ韓国事務所は、緊急に謝罪すべきである。",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTTVaaVIxcUlvSEN3UU42WEhkMXVPaE1sVml1THZydHlYS0hoWlhud1YxN0NVR3l0TkVpRXBtTDZmbjZpNEJ5LTJCU2RrMjRRX3BZUzc2TEVxNUo4b3ZMaU9sVk9hSzhDWkdLaTVVb3VJZXJVR1hoeEFCTGExNVdSazF4dE5pdmhYUURueXk2bXdDbm8?oc=5",
-      "summary": "",
-      "published": "2026-11-22T07:11:40.000Z",
-      "source": "Vietnam.vn",
       "sourceId": "gnews-ja-aimusic",
       "via": "Googleニュース",
       "category": "jp",
