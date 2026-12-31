@@ -1,47 +1,47 @@
 {
-  "generatedAt": "2026-12-31T10:15:00.547Z",
+  "generatedAt": "2026-12-31T17:01:11.926Z",
   "count": 400,
-  "newCount": 48,
+  "newCount": 1,
   "translatedCount": 1,
   "ranking": [
     "2135fc1421f9a3ad",
     "ad80c9f0b52c3460",
     "a4527eb82e550069",
-    "19a34f6b5d32539e",
     "25e5d5ec3c462493",
     "91a7c78f25be9731",
+    "19a34f6b5d32539e",
+    "fabe4af380475fac",
     "0e67328d3dcaeb02",
     "21cb886f265ac8f8",
-    "ea50237f9b980a14",
-    "edc59c40e3fa5284"
+    "ea50237f9b980a14"
   ],
   "sources": [
     {
       "id": "gnews-ja-aimusic",
       "name": "Googleニュース（AI音楽）",
       "category": "jp",
-      "ok": true,
-      "fetched": 40,
-      "matched": 37,
-      "error": null
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "error": "HTTP 429"
     },
     {
       "id": "gnews-ja-suno",
       "name": "Googleニュース（Suno/生成AI作曲）",
       "category": "jp",
-      "ok": true,
-      "fetched": 40,
-      "matched": 40,
-      "error": null
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "error": "HTTP 429"
     },
     {
       "id": "gnews-en-aimusic",
       "name": "Google News (AI music)",
       "category": "global",
-      "ok": true,
-      "fetched": 40,
-      "matched": 40,
-      "error": null
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "error": "HTTP 429"
     },
     {
       "id": "google-deepmind",
@@ -76,7 +76,7 @@
       "category": "global",
       "ok": true,
       "fetched": 15,
-      "matched": 3,
+      "matched": 4,
       "error": null
     },
     {
@@ -297,6 +297,22 @@
   ],
   "items": [
     {
+      "id": "fabe4af380475fac",
+      "title": "Chimera Adds Five Sound Engines And A Generative Sequencer To The PreenFM3",
+      "url": "https://www.synthtopia.com/content/2026/12/31/chimera-adds-five-sound-engines-and-a-generative-sequencer-to-the-preenfm3/",
+      "summary": "Chimera is free alternative firmware for the preenFM3, adding five sound engines, six multitimbral Parts, a generative sequencer, effects and a browser-based editor.… Read More Chimera Adds Five Sound Engines And A Generative Sequencer To The PreenFM3",
+      "published": "2026-12-31T11:22:23.000Z",
+      "source": "Synthtopia",
+      "sourceId": "synthtopia",
+      "via": null,
+      "category": "global",
+      "lang": "en",
+      "coverage": 1,
+      "titleJa": "ChimeraがPreenFM3に5つのサウンドエンジンとジェネレーティブシーケンサーを追加",
+      "summaryJa": "Chimeraは、preenFM3用の無料の代替ファームウェアで、5つのサウンドエンジン、6つのマルチティンブラルパート、ジェネレーティブシーケンサー、エフェクト、ブラウザベースのエディターを追加します。…続きを読む ChimeraがPreenFM3に5つのサウンドエンジンとジェネレーティブシーケンサーを追加",
+      "score": 24
+    },
+    {
       "id": "2135fc1421f9a3ad",
       "title": "「AIの曲は3曲ぐらい聴くとわかっちゃう」TMNETWORKが語る音作りの本質、iPhone Duo、38年ぶりの紅白",
       "url": "https://ascii.jp/elem/000/004/465/4465195/?rss",
@@ -338,7 +354,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 30
+      "score": 25
     },
     {
       "id": "0e67328d3dcaeb02",
@@ -352,7 +368,7 @@
       "category": "global",
       "lang": "en",
       "coverage": 1,
-      "score": 24,
+      "score": 19,
       "titleJa": "新しいソフトウェアシンセサイザー「Natal」が、星座をジェネレーティブミュージックに変えます",
       "summaryJa": "Natalは、iPhone、iPad、Mac用のジェネレーティブシンセサイザーで、太陽と月の星座を音楽に変えます。144の無料ペアリング、AUv3サポート、MIDIを含むオプションのPro機能が備わっています。…続きを読む 新しいソフトウェアシンセサイザー「Natal」が、星座をジェネレーティブミュージックに変えます"
     },
@@ -441,7 +457,7 @@
       "lang": "en",
       "coverage": 1,
       "titleJa": "私はAIの曲が好きです。だから何ですか？",
-      "score": 7
+      "score": 3
     },
     {
       "id": "ea50237f9b980a14",
@@ -6191,22 +6207,6 @@
       "titleJa": "エミネムの共同パブリッシャーであるEight Mile Styleが、Sunoに対する4,770万ドル（約75億円）の訴訟に、著作権を侵害しているとされるAI楽曲108曲を追加。Sunoの否認を「虚偽」と主張",
       "summaryJa": "修正された訴状では、Sunoがエミネム氏の声と肖像を盗んだと非難していますが、それらに関する請求は追加されておらず、Sunoが求める損害賠償額に変更はありません。",
       "score": 26
-    },
-    {
-      "id": "942383c947c69e66",
-      "title": "5 things to know about Suno’s move into AI video, the DistroKid documents, and the fight over v6",
-      "url": "https://www.musicbusinessworldwide.com/5-things-to-know-about-sunos-move-into-ai-video-the-distrokid-documents-and-the-fight-over-v6/",
-      "summary": "Suno moved into video this week, while DistroKid handed over AI-detection documents and UMG and Sony fought to keep their second lawsuit moving.",
-      "published": "2026-11-23T10:17:38.000Z",
-      "source": "Music Business Worldwide",
-      "sourceId": "mbw",
-      "via": null,
-      "category": "global",
-      "lang": "en",
-      "coverage": 23,
-      "titleJa": "SunoのAIビデオへの参入、DistroKidの文書、v6を巡る争いについて知っておくべき5つのこと",
-      "summaryJa": "Sunoは今週ビデオ分野に進出し、DistroKidはAI検出に関する文書を提出し、UMGとソニーは2回目の訴訟を継続するために闘っています。",
-      "score": 27
     }
   ]
 }
