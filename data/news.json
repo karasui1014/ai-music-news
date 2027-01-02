@@ -1,47 +1,47 @@
 {
-  "generatedAt": "2027-01-02T01:45:07.917Z",
+  "generatedAt": "2027-01-02T09:56:34.237Z",
   "count": 400,
-  "newCount": 43,
+  "newCount": 0,
   "translatedCount": 0,
   "ranking": [
     "2135fc1421f9a3ad",
+    "ad80c9f0b52c3460",
     "9eeb20b3c68008ee",
     "a4527eb82e550069",
-    "ad80c9f0b52c3460",
     "4112b51207614b59",
-    "91a7c78f25be9731",
     "25e5d5ec3c462493",
     "19a34f6b5d32539e",
     "fabe4af380475fac",
-    "0e67328d3dcaeb02"
+    "0e67328d3dcaeb02",
+    "ea50237f9b980a14"
   ],
   "sources": [
     {
       "id": "gnews-ja-aimusic",
       "name": "Googleニュース（AI音楽）",
       "category": "jp",
-      "ok": true,
-      "fetched": 40,
-      "matched": 37,
-      "error": null
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "error": "HTTP 503"
     },
     {
       "id": "gnews-ja-suno",
       "name": "Googleニュース（Suno/生成AI作曲）",
       "category": "jp",
-      "ok": true,
-      "fetched": 40,
-      "matched": 40,
-      "error": null
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "error": "HTTP 503"
     },
     {
       "id": "gnews-en-aimusic",
       "name": "Google News (AI music)",
       "category": "global",
-      "ok": true,
-      "fetched": 40,
-      "matched": 40,
-      "error": null
+      "ok": false,
+      "fetched": 0,
+      "matched": 0,
+      "error": "HTTP 503"
     },
     {
       "id": "google-deepmind",
@@ -308,7 +308,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 35
+      "score": 30
     },
     {
       "id": "fabe4af380475fac",
@@ -398,7 +398,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 1,
-      "score": 30
+      "score": 26
     },
     {
       "id": "a4527eb82e550069",
@@ -412,7 +412,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 19,
-      "score": 34
+      "score": 30
     },
     {
       "id": "21cb886f265ac8f8",
@@ -556,7 +556,7 @@
       "category": "jp",
       "lang": "ja",
       "coverage": 31,
-      "score": 30
+      "score": 21
     },
     {
       "id": "fdc4e6dbb15b0ba5",
